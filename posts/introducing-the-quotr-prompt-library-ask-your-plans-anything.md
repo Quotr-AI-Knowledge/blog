@@ -5,7 +5,7 @@ description: Ready-to-use AI prompts for construction takeoff and estimating.
   drawings.
 slug: ai-prompts-for-construction-estimating
 pubDate: 2026-11-03T08:07:00-08:00
-updatedDate: 2026-11-03T16:08:05.512Z
+updatedDate: 2026-12-02T00:00:00.000Z
 authors:
   - jati-ibloguen
 tags:
@@ -24,7 +24,7 @@ postBannerImageAlt: Quotr prompt library cards for scope review
 shareImage: ../images/posts/prompt-library-banner.png
 schemaJsonLd: >-
   {"@context":"https://schema.org","@graph":[
-   {"@type":"BlogPosting","@id":"https://quotr.ai/blog/quotr-prompt-library/#article","headline":"Introducing the Quotr Prompt Library: Ask Your Plans Anything","description":"41 ready-to-use AI prompts for construction takeoff and estimating, grouped by stage: review scope, find specs, count, build, and check, traced back to your drawings.","image":"../images/posts/prompt-library-banner.png","keywords":"AI Estimating, Takeoff, Estimating, Estimating Software, How-to","author":{"@type":"Person","name":"Jati Ibloguen","jobTitle":"Growth","worksFor":{"@type":"Organization","name":"Quotr.ai","url":"https://quotr.ai/"}},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/images/logos/quotr-logo.png"}},"datePublished":"2026-11-02","dateModified":"2026-11-02","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/quotr-prompt-library/"}},
+   {"@type":"BlogPosting","@id":"https://quotr.ai/blog/quotr-prompt-library/#article","headline":"Introducing the Quotr Prompt Library: Ask Your Plans Anything","description":"41 ready-to-use AI prompts for construction takeoff and estimating, grouped by stage: review scope, find specs, count, build, and check, traced back to your drawings.","image":"../images/posts/prompt-library-banner.png","keywords":"AI Estimating, Takeoff, Estimating, Estimating Software, How-to","author":{"@type":"Person","name":"Jati Ibloguen","jobTitle":"Growth","worksFor":{"@type":"Organization","name":"Quotr.ai","url":"https://quotr.ai/"}},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/images/logos/quotr-logo.png"}},"datePublished":"2026-11-02","dateModified":"2026-12-02","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/quotr-prompt-library/"}},
    {"@type":"FAQPage","@id":"https://quotr.ai/blog/quotr-prompt-library/#faq","mainEntity":[
     {"@type":"Question","name":"Can I use ChatGPT for construction estimating?","acceptedAnswer":{"@type":"Answer","text":"A general chatbot can't see your plan set, so it can't count quantities or point to a sheet. Quotr's AI agent reads your actual drawings and keeps every answer traceable."}},
     {"@type":"Question","name":"Do these prompts work for any trade?","acceptedAnswer":{"@type":"Answer","text":"Yes. The library covers masonry, roofing, site work, concrete, framing, drywall, and more. Fill in the bracketed placeholders like [trade] and [item] for your scope."}},
@@ -36,7 +36,7 @@ Authors: [Jati Ibloguen](../authors/jati-ibloguen.md)
 
 Meet the Quotr Prompt Library: **41 ready-to-use prompts** that turn your plan set into answers.
  
-Quotr's AI agent reads your drawings, so you can ask it anything, in plain English, and get an answer traced back to the exact sheet it came from. The prompt library is a running list of the questions our own estimators ask most, from "which trade covers exterior wall waterproofing?" to a full rebar extraction. Every one has a copy button, ready to drop into your project.
+Quotr's AI agent reads your drawings, so you can ask it anything, in plain English, then ask "Where is that on the plans?" to trace the answer back to the drawings. The prompt library is a set of example questions you can ask Quotr AI about drawings, specs, scope and pricing, from "which trade covers exterior wall waterproofing?" to a full rebar extraction. Every one has a copy button, ready to drop into your project.
  
 Here's a taste of what you can ask.
  
@@ -111,4 +111,4 @@ No. The AI does the fast first pass, reading, counting, and drafting prices. The
  
 ## About Quotr.ai
  
-Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform built for subcontractors, general contractors, and developers. Backed by Llama Ventures and based in San Francisco. Learn more at [quotr.ai](https://quotr.ai/). The platform has three parts: **Quotr Software** (AI takeoff, estimating, and bidding, including the AI agent that reads your plans), **Quotr Service** (done-for-you cost estimates, takeoffs, and pro formas), and **Quotr Procurement** (factory-direct materials delivered door-to-door).
+Quotr.ai is an AI-powered construction estimation and takeoff platform with a factory-direct material sourcing program, built for subcontractors, general contractors, and developers. Quotr.ai says it is currently backed by Llama Ventures and based in the San Francisco Bay Area. Learn more at [quotr.ai](https://quotr.ai/). The platform has three parts: **Quotr Software** (AI takeoff, estimating, and bidding, including the AI agent that reads your plans), **Quotr Service** (done-for-you cost estimates, takeoffs, and pro formas), and **Quotr Procurement** (factory-direct materials delivered door-to-door).

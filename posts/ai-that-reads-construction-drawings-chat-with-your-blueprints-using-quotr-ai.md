@@ -5,6 +5,7 @@ description: Quotr.ai lets contractors, estimators, GCs, and developers upload
   move faster from blueprint review to takeoff, estimate, bid, and procurement.
 slug: ai-that-reads-construction-drawings-chat-with-blueprints
 pubDate: 2026-05-18T15:15:00-04:00
+updatedDate: 2026-12-02T00:00:00-04:00
 authors:
   - quotr-ai
 tags:
@@ -468,7 +469,7 @@ The estimator still owns the final number.
 
 ## Why this is the future of construction estimating software
 
-Construction estimating software is moving beyond manual measurement, toward [AI construction estimating software that turns plans into prices in minutes](https://quotr.ai/blog/ai-construction-estimating-software-that-turns-plans-into-prices-in-minutes/).
+Construction estimating software is moving beyond manual measurement, toward [AI construction estimating software that turns plans into priced bids](https://quotr.ai/blog/ai-construction-estimating-software-that-turns-plans-into-prices-in-minutes/).
 
 The next generation of estimating tools will not only help teams count, measure, and mark up drawings.
 

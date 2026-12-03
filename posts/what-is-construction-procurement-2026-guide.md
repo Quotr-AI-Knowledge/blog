@@ -5,7 +5,7 @@ description: What is construction procurement? Clear definition, delivery
   changing it in 2026.
 slug: What-Is-Construction-Procurement-2026-Guide
 pubDate: 2026-07-07T12:05:00-07:00
-updatedDate: 2026-07-15T03:18:46.871Z
+updatedDate: 2026-12-02T00:00:00.000Z
 authors:
   - quotr-ai
 tags:
@@ -42,9 +42,9 @@ It's distinct from estimating (figuring out what something should cost) and from
 
 ## Why Procurement Matters More Than Most Contractors Think
 
-Most construction cost overruns don't happen because the estimate was wrong. They happen because the buyout didn't match the estimate. A GC prices a drywall scope at $85/sheet, wins the job, then buys out at $94/sheet because the market moved or a supplier relationship wasn't in place. That gap — between estimate and actual procurement cost — is where margin goes to die.
+Most construction cost overruns don't happen because the estimate was wrong. They happen because the buyout didn't match the estimate. A GC prices a drywall scope, wins the job, then buys out at a higher price per sheet because the market moved or a supplier relationship wasn't in place. That gap — between estimate and actual procurement cost — is where margin goes to die.
 
-Procurement discipline is what closes that gap. And in 2026, with material pricing volatility still elevated across most trades, the contractors who treat procurement as a strategic function — not an admin task — are the ones protecting their margins.
+Procurement discipline is what closes that gap. And in 2026, with input prices for new nonresidential construction up 13.3% from October 2025 to October 2026 (AGC's analysis of government data), led by fuel and metals, the contractors who treat procurement as a strategic function — not an admin task — are the ones protecting their margins.
 
 - - -
 
@@ -131,7 +131,7 @@ The estimate used budgetary pricing; the actual buyout came in higher. This is t
 A trade scope was bought out, but inclusions and exclusions weren't leveled carefully. The sub shows up thinking certain work is out of scope; the GC thinks it's in. The dispute that follows is expensive for everyone.
 
 **Long-lead item misses**
-A critical piece of equipment — a transformer, an elevator, a custom curtainwall system — wasn't ordered early enough. The project is ready to install it; the lead time is 24 weeks. Schedule delay follows.
+A critical piece of equipment — a transformer, an elevator, a custom curtainwall system — wasn't ordered early enough. The project is ready to install it; the lead time on a pad-mount transformer alone now runs 40 to 65 weeks. Schedule delay follows.
 
 **Poor supplier relationship management**
 Procurement done entirely on spot-buy terms — no preferred suppliers, no volume leverage, no advance pricing agreements — leaves contractors paying market rate on every purchase and getting deprioritized when materials are tight.
@@ -148,7 +148,7 @@ The shift matters for a few reasons:
 When the takeoff, the estimate, and the procurement workflow live in the same platform, the gap between estimated cost and actual buyout cost becomes visible — and manageable — in real time. A sub can see immediately when a supplier quote comes in above the estimated material cost and adjust before the job starts.
 
 **Factory-direct sourcing**
-Platforms like Quotr.ai connect contractors directly to manufacturers and factory-direct suppliers, bypassing traditional distribution markups. On high-volume material trades — drywall, framing, roofing, electrical — the savings compound quickly.
+Quotr Procurement describes its service as factory-direct, with one door-to-door price covering factory cost, export packing, ocean freight, US customs clearance and delivery to the jobsite. Quotr lists windows, doors, cabinetry, flooring and bath among the categories it sources factory-direct.
 
 **Supplier bid management**
 Digital procurement tools let contractors send quote requests to multiple suppliers simultaneously, receive bids in a structured format, and compare them side by side — replacing the phone-and-spreadsheet process with something faster and more auditable.
@@ -178,7 +178,7 @@ Getting it right is what separates a project that performs from one that bleeds 
 
 - - -
 
-*Quotr.ai connects AI-powered takeoff directly to procurement — supplier quotes, factory-direct pricing, and bid comparison in one platform. [See how it works](https://quotr.ai) or start a free trial.*
+*Quotr.ai pairs AI-powered takeoff with in-app supplier quote requests and side-by-side bid comparison, and Quotr says its Procurement service sources windows, doors, cabinetry, flooring and bath factory-direct at door-to-door pricing. [See how it works](https://quotr.ai) or start a free trial.*
 
 - - -
 

@@ -5,7 +5,7 @@ description: "A step-by-step HVAC takeoff workflow: measure ductwork, count
   plan."
 slug: how-to-estimate-hvac-sheet-metal-mechanical-plan
 pubDate: 2026-06-12T13:23:00-04:00
-updatedDate: 2026-10-02T00:40:51.941Z
+updatedDate: 2026-12-02T00:00:00.000Z
 authors:
   - xian-li
 tags:
@@ -252,7 +252,7 @@ A complete HVAC estimate rolls up into clean cost categories so a reviewer can f
  
 When you're ready to compare tools that automate the takeoff-to-price steps above, our [HVAC estimating software buyer's guide](/blog/hvac-estimating-software-2026-buyers-guide/) breaks down what to look for.
  
-> From Quotr.ai's data: Across 300+ trade takeoffs run on Quotr.ai each month, HVAC duct and device measurement averages roughly 1 minute per sheet with AI assist. By hand, the same scope is a half-day to a full day of work — following the standard estimating process of reading equipment schedules and notes, then measuring linear footage and counting diffusers, grilles, and fittings one by one.
+> AI takeoff on Quotr.ai counts symbols, measures lengths and calculates areas across every sheet of an uploaded plan set, and your estimator reviews the output. By hand, an estimator follows the standard estimating process of reading equipment schedules and notes, then measuring linear footage and counting diffusers, grilles, and fittings one by one.
  
 ## Worked example: a small commercial HVAC takeoff
  
@@ -285,7 +285,7 @@ The expensive misses are rarely the ductwork — they're the small line items an
  
 AI-assisted takeoff reads a mechanical set and surfaces duct runs, sizes, equipment tags, diffusers, grilles, VAV boxes, dampers, and schedule data — so you review more scope in less time and catch the misses listed above. It doesn't make the bid; it does the repetitive extraction so you can spend your time on judgment calls, site conditions, and buyout.
  
-That's the gap Quotr.ai is built for: moving HVAC and sheet metal contractors from a mechanical drawing to estimate-ready quantities and a procurement-aware bid, instead of stopping at a pile of measurements.
+That's the gap Quotr.ai is built for: AI takeoff that measures duct runs, counts diffusers, and scopes mechanical equipment from your HVAC sheets in one pass, so your estimator reviews and adjusts the output instead of measuring every run by hand.
  
 ## HVAC estimating checklist
  

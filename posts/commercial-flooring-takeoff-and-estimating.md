@@ -5,7 +5,7 @@ description: "A practical commercial flooring takeoff workflow: index the
   scope before you bid."
 slug: commercial-flooring-takeoff/
 pubDate: 2026-11-19T18:04:00-05:00
-updatedDate: 2026-11-30T21:52:47.948Z
+updatedDate: 2026-12-02T00:00:00.000Z
 authors:
   - lvping-yang
 tags:
@@ -30,7 +30,7 @@ schemaJsonLd: >-
         "description": "A practical commercial flooring takeoff workflow: index the drawings, trace real boundaries, price substrate and edge work, and check scope before you bid.",
         "image": "https://quotr.ai/blog/commercial-flooring-takeoff/og-image.png",
         "datePublished": "YYYY-MM-DD",
-        "dateModified": "YYYY-MM-DD",
+        "dateModified": "2026-12-02",
         "author": { "@type": "Person", "name": "Siya Liang", "jobTitle": "Cost Estimator", "url": "https://quotr.ai/blog/authors/siya-liang/" },
         "publisher": { "@type": "Organization", "name": "Quotr", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.png" } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/commercial-flooring-takeoff/" }
@@ -54,7 +54,7 @@ Authors: [Lvping Yang](../authors/lvping-yang.md)
  
 If you have priced flooring for more than a season, you already know the number that wins the job and the number that makes money on the job are not always the same. The gap usually lives in the work that isn't floor area — demolition, substrate repair, moisture mitigation, base, transitions, stairs — and in rooms that got measured but never got their related scope priced.
  
-This article follows the bidding sequence for a commercial flooring takeoff and estimate: define the client's scope, locate the drawings and finish requirements, measure areas, lengths, and counts, link each record to an assembly, check for omissions, and complete pricing. In Quotr, drawing queries, takeoff markups, and estimate reviews stay tied to the same item, so measurements and estimate lines don't drift apart. Keeping those links reduces repeated drawing searches, re-entry, and the rebuilding of calculations after a revision.
+This article follows the bidding sequence for a commercial flooring takeoff and estimate: define the client's scope, locate the drawings and finish requirements, measure areas, lengths, and counts, link each record to an assembly, check for omissions, and complete pricing. In Quotr, line items link to editable markups on the drawing, so takeoff and pricing stay tied together and measurements and estimate lines don't drift apart. Keeping those links reduces repeated drawing searches and re-entry.
  
 *(This is the takeoff-and-measurement companion to our pricing guide, [How to Quote Flooring Jobs and Win More Work](/blog/flooring-trades-how-to-quote-flooring-jobs-and-win-more-work/) — read that one for waste factors, labor rates by material, and bid strategy.)*
  
@@ -62,13 +62,13 @@ This article follows the bidding sequence for a commercial flooring takeoff and 
  
 **Step 1 — Clarify the client's requirements and confirm the estimating scope.** Review the bid documents, client instructions, and supplementary documents, and establish who owns site demolition, debris removal, site protection, moisture testing, moisture mitigation, and related work. These boundaries decide what belongs in your number.
  
-**Step 2 — Build a flooring drawing index.** Give the client's requirements and the full document set to the Quotr AI Agent and ask it to locate the demolition plans, proposed floor plans, flooring material schedules, enlarged plans, stair details, elevations, sections, and anything else the flooring estimate touches. Click the page numbers it returns to jump straight to the relevant sheets.
+**Step 2 — Build a flooring drawing index.** Give the client's requirements and the full document set to the Quotr AI Agent and ask it to locate the demolition plans, proposed floor plans, flooring material schedules, enlarged plans, stair details, elevations, sections, and anything else the flooring estimate touches. Use its answers to go straight to the relevant sheets.
  
 > [!info] Figure 1 — Locating drawings relevant to the flooring estimate in Quotr.
  
 A flooring estimate usually draws on several sheets. Demolition plans show what comes out. Proposed floor plans show the flooring boundaries. Flooring material schedules identify which material goes in which space. Interior elevations show the extent of base work; details define substrate preparation, material transitions, and wet-area assemblies. Specifications and addenda establish the approved products and installation requirements.
  
-**Step 3 — Create an initial estimate.** Ask the Quotr AI Agent to generate estimate categories and line items from the client's requirements, including units, material unit costs, and labor hours per unit. At this stage the estimate is a structure for the measurements that follow, not a finished bid; for items that need no measurement, the Agent can provide a preliminary number.
+**Step 3 — Create an initial estimate.** Set up estimate categories and line items from the client's requirements, with units, material unit costs, and labor hours per unit, using your own cost database or Quotr's average costs by US zip code. At this stage the estimate is a structure for the measurements that follow, not a finished bid.
  
 Then check whether the categories are substantially complete. Ask the Agent for the page with the Floor Finish Schedule and the location of its referenced specifications, and return to the original drawings to confirm each room's material code, manufacturer, product, size, color, installation method, and matching base.
  

@@ -5,7 +5,7 @@ description: "How to bid commercial electrical jobs: a go/no-go scorecard,
   final number check."
 slug: how-to-bid-electrical-jobs
 pubDate: 2026-11-27T00:00:00-08:00
-updatedDate: 2026-11-30T21:47:47.140Z
+updatedDate: 2026-12-02T00:00:00.000Z
 authors:
   - xian-li
 tags:
@@ -33,7 +33,7 @@ schemaJsonLd: >-
         "headline": "How to Bid Electrical Jobs: A Commercial Estimator's Guide",
         "description": "How to bid commercial electrical jobs: a go/no-go scorecard, Division 26 scope traps, crew-mix labor pricing, copper escalation, and a final number check.",
         "datePublished": "2026-11-26",
-        "dateModified": "2026-11-26",
+        "dateModified": "2026-12-02",
         "author": {"@type": "Person", "name": "Xian Li", "jobTitle": "Cost Estimator", "worksFor": {"@type": "Organization", "name": "Quotr.ai"}},
         "publisher": {"@type": "Organization", "name": "Quotr.ai", "logo": {"@type": "ImageObject", "url": "https://quotr.ai/quort_static/svgs/logo.ec757e3b.svg"}},
         "mainEntityOfPage": {"@type": "WebPage", "@id": "https://quotr.ai/blog/how-to-bid-electrical-jobs/"}
@@ -62,7 +62,7 @@ Authors: [Xian Li](../authors/xian-li.md)
 
 **Short answer:** To bid a commercial electrical job, decide first whether the job is worth bidding, read Division 26 and Division 01 for scope traps before you count anything, price labor with the crew you will actually send, protect copper and gear pricing in writing, exclude what you are not carrying, and check the final number against your own history before it goes to the GC.
 
-Most advice on how to bid electrical jobs is written for a service electrician quoting a homeowner. Commercial bidding is a different problem. You are one of four to eight electrical subs pricing the same drawings, the GC will level every number against a common scope, and the bids that lose money usually did not lose it on the takeoff. They lost it on a job that should not have been bid, a spec section nobody read, a crew that could not hit the labor units, or a copper price that moved before buyout. This guide covers those decisions, in the order you make them, from the invite to a number you can defend.
+Most advice on how to bid electrical jobs is written for a service electrician quoting a homeowner. Commercial bidding is a different problem. You are one of several electrical subs pricing the same drawings, the GC will level every number against a common scope, and the bids that lose money usually did not lose it on the takeoff. They lost it on a job that should not have been bid, a spec section nobody read, a crew that could not hit the labor units, or a copper price that moved before buyout. This guide covers those decisions, in the order you make them, from the invite to a number you can defend.
 
 If you need the step-by-step trade-agnostic process (finding invites, organizing the bid package, submission paperwork), see our guide on [how to bid commercial construction projects](https://quotr.ai/blog/how-to-bid-commercial-construction-projects-subcontractor-estimating-takeoff-guide/). This post is the electrical-specific strategy layer on top of it.
 
@@ -111,7 +111,7 @@ Every trap you find becomes one of three things: a line in the estimate, an RFI 
 
 Price labor on a commercial electrical bid by applying labor units to your quantities, adjusting them for job conditions, and then pricing the hours at the composite rate of the crew you will actually send, because a labor unit built for an average journeyman does not hold if the crew is mostly apprentices or the schedule forces overtime.
 
-Published labor units, including the NECA Manual of Labor Units, assume a journeyman working at average productivity. Most bids keep that assumption even when the crew, the schedule, or the building says otherwise, and that gap is where the labor number goes wrong.
+Published labor units, including the NECA Manual of Labor Units, are benchmarks of average, industry-wide productivity, not your crew's. Most bids keep those averages even when the crew, the schedule, or the building says otherwise, and that gap is where the labor number goes wrong.
 
 Two decisions matter more than the unit itself:
 
@@ -133,14 +133,14 @@ If you are still building the quantities, start with [how to estimate electrical
 
 Protect an electrical bid from copper price swings by pricing wire and copper-heavy gear from a dated quote, keeping the bid validity short, stating in the proposal which copper price your number assumes, and adding an escalation clause that adjusts in both directions, because copper can move more than 20% between bid day and buyout.
 
-Copper is not a one-way risk. Trading Economics reported copper reaching an all-time high of $6.83 per pound on September 22, 2026. By November 24, 2026, it had fallen below $5.40, an 11-month low. That is a drop of about 21% in roughly two months.
+Copper is not a one-way risk. Trading Economics reported copper reaching an all-time high of $6.83 per pound on September 22, 2026. By late November 2026, it had fallen below $5.40, an eleven-month low. That is a drop of about 21% in roughly two months.
 
 Run that against a real bid. If a job carries $40,000 of copper wire and cable priced at the September peak, and wire prices tracked COMEX copper one-to-one (they only roughly do), the same wire would cost about $8,400 less by late November. The sub who priced at the peak without a clause is now high on every bid it submitted that month. The sub who priced at the low in November and gets awarded in March is exposed the other way.
 
 What to put in the bid:
 
 - **A dated basis.** Price wire and cable from a distributor quote dated within a few days of bid day, and say so in the clarifications.
-- **A short validity.** Thirty days is common; tie it to the expiry on your wire and gear quotes rather than picking a number.
+- **A short validity.** Validity periods vary; tie it to the expiry on your wire and gear quotes rather than picking a number.
 - **A two-way escalation clause.** State the copper basis, a threshold (for example, 5%), that the adjustment runs both up and down, and whether it is net material cost or carries markup. A clause that can also lower the price is easier for a GC to accept than one that only raises it.
 - **Early release for gear.** Panelboard, switchgear, and transformer pricing usually depends on release by a date. Put that date in the proposal.
 
@@ -190,13 +190,13 @@ Use your own history, not industry averages. Published averages mix building typ
 
 ## Where does AI takeoff fit into bidding electrical jobs?
 
-AI takeoff fits into bidding electrical jobs at the quantity and scope-review stage: it counts devices and fixtures, links every quantity to the symbol on the sheet, and flags systems that have not been reviewed, which gives the estimator back the hours needed for the bid/no-bid call, the spec read, labor pricing, and the number check.
+AI takeoff fits into bidding electrical jobs at the quantity and scope-review stage: it counts devices and fixtures, links line items to editable markups on the drawing, and keeps every quantity editable for the estimator's review, which gives the estimator back the hours needed for the bid/no-bid call, the spec read, labor pricing, and the number check.
 
-Every step in this guide is a judgment call except one: counting. When counting takes most of the estimating week, the spec read and the number check are what get cut. Quotr Software takes the count off the estimator's plate, with per-item confidence scores and 95 to 99% accuracy on clean vector PDFs in Quotr internal benchmarking.
+Every step in this guide is a judgment call except one: counting. When counting takes most of the estimating week, the spec read and the number check are what get cut. Quotr Software takes the count off the estimator's plate; every extracted quantity stays editable, and your estimator reviews the output and adjusts where needed. Quotr.ai publishes no accuracy percentage.
 
-For the bid-day decisions in this guide, the more useful part is the Quotr AI agent, a feature inside Quotr Software. Before you commit estimating hours, ask it which electrical systems the plan set covers and which sheets carry fire alarm or low-voltage scope, which feeds the go/no-go call. Before bid day, it drafts a pre-bid RFI log from the plan set, cited to the sheet, for your review. The decisions about whether to bid, what crew to price, and what number to submit stay with you.
+For the bid-day decisions in this guide, the more useful part is the Quotr AI agent, a feature inside Quotr Software. Before you commit estimating hours, ask it which electrical systems the plan set covers and which sheets carry fire alarm or low-voltage scope, which feeds the go/no-go call. Before bid day, you can ask it questions about the plan set in plain language to help build your pre-bid RFI list for review. The decisions about whether to bid, what crew to price, and what number to submit stay with you.
 
-One commercial electrical contractor using Quotr Software reported that takeoffs that used to take 20 hours now take 1 to 2 hours. On a bid list of four to six jobs a week, that is the difference between reading the spec and skipping it.
+RL Electric, a Quotr.ai customer, says takeoffs that used to take 20 hours can now be completed in just 1–2 hours with Quotr.ai. On a bid list of four to six jobs a week, that is the difference between reading the spec and skipping it.
 
 <div class="post-block-card post-block-card--accent">
   <h4>Bidding more electrical work than your team can read?</h4>
@@ -231,4 +231,4 @@ Estimate electrical jobs for a bid by counting devices, fixtures, and equipment 
 1. Leslie Guajardo, "Bid-Hit Ratios Provide Valuable Road Map," ENR, January 1, 2010: [enr.com](https://www.enr.com/articles/23952-bid-hit-ratios-provide-valuable-road-map)
 2. U.S. Department of Labor, Wage and Hour Division, Fact Sheet #66: The Davis-Bacon and Related Acts (October 2023): [dol.gov](https://www.dol.gov/agencies/whd/fact-sheets/66-dbra)
 3. Trading Economics, "Copper Hits All-time High," September 22, 2026: [tradingeconomics.com](https://tradingeconomics.com/commodity/copper/news/585797)
-4. Trading Economics, copper news stream (accessed November 26, 2026), entry "Copper Falls to 11-Month Low," November 24, 2026: [tradingeconomics.com](https://tradingeconomics.com/commodity/copper/news/601397)
+4. Trading Economics, "Copper Rebounds as Tech Stocks Recover," November 26, 2026, on copper recovering from an eleven-month low (accessed December 2, 2026): [tradingeconomics.com](https://tradingeconomics.com/commodity/copper/news/604557); see also its copper news stream: [tradingeconomics.com](https://tradingeconomics.com/commodity/copper/news/601397)

@@ -6,6 +6,7 @@ description: Learn how to read the Q1 2026 construction cost index using PPI,
   estimators should watch in materials, labor, escalation, and procurement.
 slug: construction-cost-index-q1-2026-ppi-rsmeans-mortenson
 pubDate: 2026-06-03T10:30:00-04:00
+updatedDate: 2026-12-02T00:00:00-04:00
 authors:
   - quotr-ai
 tags:
@@ -183,12 +184,12 @@ In Q1 2026, construction materials PPI moved upward. The FRED series for the BLS
 | Month | Construction Materials PPI |
 | --- | --- |
 | December 2025 | 344.679 |
-| January 2026 | 347.906 |
-| February 2026 | 352.484 |
-| March 2026 | 355.106 |
-| April 2026 | 359.743 |
+| January 2026 | 347.872 |
+| February 2026 | 352.767 |
+| March 2026 | 355.488 |
+| April 2026 | 359.534 |
 
-From December 2025 to March 2026, the construction materials PPI increased by roughly 3.0%.
+From December 2025 to March 2026, the construction materials PPI increased by roughly 3.1%.
 
 That matters because PPI can signal upstream cost pressure before it fully shows up in subcontractor quotes or project budgets.
 
@@ -386,7 +387,7 @@ If the budget was created using older pricing, it may not reflect current market
 
 This is especially important for commercial real estate, multifamily, industrial, healthcare, data centers, and advanced manufacturing projects where equipment, electrical, steel, and labor can move quickly.
 
-For owner-side estimating workflows, see Quotr.ai’s article on underwriting-grade estimates in 72 hours.
+For owner-side estimating, the Quotr.ai Service says it gets in touch within 1 business day, and every project comes with project access to the Quotr.ai software.
 
 ---
 
