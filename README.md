@@ -4,10 +4,11 @@ A read-only copy of the Quotr blog so the articles can be read in this repo. Not
 
 Posts live in `posts/`. Each file keeps its original frontmatter. Image paths point at `images/` (copied from the blog's `public/images`), and the author line under the frontmatter points at `authors/`. The `authors` ids in frontmatter use the same filenames. Links to other articles still go to the published pages on quotr.ai.
 
-114 published posts, 5 drafts, 11 authors, 244 images.
+115 published posts, 5 drafts, 12 authors, 255 images.
 
 ## Posts
 
+- 2026-12-02 — [How to Test AI Electrical Takeoff Accuracy on Your Own Drawings](posts/test-ai-takeoff-accuracy-electrical-drawings.md) — [Hanyang Liu](authors/hanyang-liu.md)
 - 2026-11-27 — [How to Bid Electrical Jobs: A Commercial Estimator's Guide](posts/how-to-bid-electrical-jobs.md) — [Xian Li](authors/xian-li.md)
 - 2026-11-25 — [Electrical Estimate Template for Commercial Jobs: Labor Units, Exclusions, and a Bid Proposal You Can Send](posts/electrical-estimate-template.md) — [Xian Li](authors/xian-li.md)
 - 2026-11-20 — [How Quotr AI Prices a Construction Estimate: The Built-In Regional Cost Catalog](posts/how-quotr-prices-a-construction-estimate-the-built-in-regional-cost-catalog.md) — [Tianyi Zong](authors/tianyi-zong.md)
@@ -135,6 +136,7 @@ These were `draft: true` in the blog repo.
 
 ## Authors
 
+- [Hanyang Liu](authors/hanyang-liu.md) — Co-Founder & CEO @ Quotr.ai
 - [Jaron Erba](authors/jaron-erba.md)
 - [Jati Ibloguen](authors/jati-ibloguen.md) — Growth @ Quotr.ai
 - [Johnny You](authors/johnny-you.md) — Procurement Manager
