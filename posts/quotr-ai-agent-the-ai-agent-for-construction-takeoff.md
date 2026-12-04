@@ -1,11 +1,10 @@
 ---
 title: "Quotr.ai Agent: The AI Agent for Construction Takeoff"
-description: Quotr.ai's AI agent for construction reads your entire bid package,
-  flags the sheet series estimators miss, and answers plan questions instantly —
-  coverage ~10x faster.
+description: Quotr.ai's AI agent for construction reads your plans directly and answers
+  plan questions in plain language.
 slug: ai-agent-for-construction
 pubDate: 2026-07-14T20:10:00-04:00
-updatedDate: 2026-07-15T13:16:47.838Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - quotr-ai
 tags:
@@ -28,15 +27,15 @@ schemaJsonLd: >-
       {
         "@type": "Article",
         "headline": "The Quotr.ai Agent: An AI Agent for Construction That Reads Your Whole Bid Package",
-        "description": "Quotr.ai's AI agent for construction reads your entire bid package, flags the sheet series estimators miss, and answers plan questions instantly — coverage ~10x faster.",
+        "description": "Quotr.ai's AI agent for construction reads your plans directly and answers plan questions in plain language.",
         "image": "../images/posts/ai-agent-for-construction.jpg",
         "datePublished": "2026-07-06",
-        "dateModified": "2026-07-06",
+        "dateModified": "2026-12-03",
         "author": { "@type": "Organization", "name": "Quotr.ai" },
         "publisher": {
           "@type": "Organization",
           "name": "Quotr.ai",
-          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logos/quotr-logo.png" }
+          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" }
         },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/ai-agent-for-construction/" }
       },
@@ -48,7 +47,7 @@ schemaJsonLd: >-
             "name": "What is an AI agent in construction estimating?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "An AI agent in construction estimating is software that reads construction drawings and helps automate parts of the takeoff and bidding workflow. The Quotr.ai Agent specifically reads and classifies a full bid package on upload, flags sheet series that carry scope, and answers plain-English questions about the plans, so estimators start from the complete set."
+              "text": "An AI agent in construction estimating is software that reads construction drawings and helps automate parts of the takeoff and bidding workflow. The Quotr.ai Agent reads your plans directly and answers plain-English questions about them, such as symbol counts, room dimensions and openings, so estimators start from the complete set; the estimator reviews and adjusts what it finds."
             }
           },
           {
@@ -56,7 +55,7 @@ schemaJsonLd: >-
             "name": "Can an AI agent do a construction takeoff?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "An AI agent can do much of the setup and coverage work of a takeoff — reading the package, classifying sheets, locating schedules, and flagging missed scope — and Quotr.ai scores each quantity with per-item confidence. The final count is reviewed by a human, because non-standard details and obscured items still need judgment."
+              "text": "An AI agent can do much of the setup and coverage work of a takeoff — reading the package, organizing sheets, locating schedules, and helping you find missed scope — and every quantity Quotr.ai extracts stays editable for the estimator. The final count is reviewed by a human, because non-standard details and obscured items still need judgment."
             }
           },
           {
@@ -80,7 +79,7 @@ schemaJsonLd: >-
             "name": "Is there an AI platform for construction takeoff?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Quotr.ai is an AI platform for construction that pairs an AI agent — which reads your bid package, answers plan questions, and flags scope — with AI takeoff, estimating, and procurement in one workflow. It reads plan sets directly and scores each quantity, so estimators work from the complete set instead of hunting through sheets."
+              "text": "Yes. Quotr.ai is an AI platform for construction that pairs an AI agent — which reads your bid package, answers plan questions, and helps you find the scope in the set — with AI takeoff, estimating, and procurement in one workflow. It reads plan sets directly and keeps each quantity editable for the estimator, so estimators work from the complete set instead of hunting through sheets."
             }
           },
           {
@@ -88,15 +87,15 @@ schemaJsonLd: >-
             "name": "What is the best AI platform for construction estimating?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The best AI platform for construction estimating is the one that reads your actual plans and keeps every number defensible. Quotr.ai does this with an AI agent that classifies the full bid package and answers plan questions, plus AI takeoff with per-item confidence scoring and a full audit trail back to the source sheet."
+              "text": "The best AI platform for construction estimating is the one that reads your actual plans and keeps every number defensible. Quotr.ai does this with an AI agent that reads your plans directly and answers plan questions, plus AI takeoff where every extracted quantity stays editable for estimator review."
             }
           },
           {
             "@type": "Question",
-            "name": "How much time does AI coverage tracking save on a takeoff?",
+            "name": "How much time does an AI agent save on a takeoff?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "On large bid packages of roughly 175–180 sheets, the Quotr.ai Agent's coverage-tracking phase runs about 10× faster than doing it manually. It replaces the better part of a day spent paging through the sheet index, hunting for buried schedules, and cross-checking where one system's scope ends and another begins."
+              "text": "Quotr has not published a timed figure for the Agent's plan-reading step; the Quotr.ai Agent reads your plans directly and answers plain-language questions about them, so you don't have to hunt through the sheets yourself. It takes over the work of paging through the sheet index, hunting for buried schedules, and cross-checking where one system's scope ends and another begins."
             }
           },
           {
@@ -104,7 +103,7 @@ schemaJsonLd: >-
             "name": "How accurate is AI construction takeoff?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Quotr.ai's AI takeoff reaches 95–99% accuracy on counts and areas from clean vector PDFs, based on Quotr.ai internal benchmarking; accuracy is lower on low-resolution scans. That's why per-item confidence scoring and human review exist — the AI handles the repetitive counting, and the estimator resolves the flagged edge cases."
+              "text": "Quotr.ai's product and service pages state no takeoff accuracy percentage; your estimator reviews the output and adjusts where needed. That's why human review exists — the AI handles the repetitive counting, and the estimator reviews and adjusts the output."
             }
           },
           {
@@ -112,7 +111,7 @@ schemaJsonLd: >-
             "name": "What scope do estimators most often miss on a bid?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Estimators most often miss scope buried in secondary sheet series — fire-alarm (FA) series, mechanical equipment schedules, code and life-safety (G-series) plans, and site plans — rather than the obvious drawings. The Quotr.ai Agent flags these series on upload and tracks which systems have been reviewed, so nothing goes to bid unopened."
+              "text": "Estimators most often miss scope buried in secondary sheet series — fire-alarm (FA) series, mechanical equipment schedules, code and life-safety (G-series) plans, and site plans — rather than the obvious drawings. The Quotr.ai Agent reads your plans directly, so you can ask about these series and check them before you bid."
             }
           },
           {
@@ -134,27 +133,27 @@ llmsTxt: "- [The Quotr.ai Agent: An AI Agent for
 ---
 Authors: [Quotr.ai](../authors/quotr-ai.md)
 
-> **The Quotr.ai Agent is an AI agent for construction that reads your full bid package the moment you upload it — then answers plan questions, flags what you'd need to RFI before bidding, and pulls your trade's scope, all in plain English.** It's the reading, scoping, and coverage phase of takeoff, done in minutes instead of the better part of a day.
+> **The Quotr.ai Agent is an AI agent for construction that reads your full bid package once you upload it — then answers plan questions, flags what you'd need to RFI before bidding, and pulls your trade's scope, all in plain English.** It's the reading, scoping, and coverage phase of takeoff: the sheet-by-sheet paging you would otherwise do by hand.
 
 Here's the story every estimator knows. A 180-sheet package comes in. You page through the index, count off the obvious series, build your numbers, and submit. Weeks later — after you've won — someone opens the FA-series or the site and G-series code plans nobody reviewed, and there's a six-figure scope gap staring back at you. It wasn't a math error. It was a sheet you never opened.
 
-That's the problem the Quotr.ai Agent is built to kill. Before you count a single symbol, the Agent has already read the whole package and told you where the scope lives.
+That's the problem the Quotr.ai Agent is built to kill. Before you count a single symbol, Quotr.ai has organized every sheet, and you can ask the Agent where the scope lives instead of hunting through the set.
 
 ## What the Quotr.ai agent for construction actually does
 
-First, some naming, because it's easy to mix up. **Quotr.ai** is an AI construction platform with three parts: **Quotr.ai Software** (AI takeoff, estimating, and bidding for contractors), **Quotr.ai Service** (done-for-you estimates and pro formas for developers), and **Quotr.ai Procurement** (factory-direct materials). The **Quotr.ai agent is a feature inside [Quotr.ai Software](https://quotr.ai/software)** — the assistant that reads your plans — not a separate product.
+First, some naming, because it's easy to mix up. **Quotr.ai** is an AI construction platform with three parts: **Quotr.ai Software** (AI takeoff, estimating, and bidding for contractors), **Quotr.ai Service** (done-for-you estimates and pro formas for developers), and **Quotr.ai Procurement**, which Quotr.ai says is its factory-direct material sourcing program for windows, doors, cabinetry, flooring and bath. The **Quotr.ai agent is a feature inside [Quotr.ai Software](https://quotr.ai/software)** — the assistant that reads your plans — not a separate product.
 
-Inside Quotr.ai Software, the AI agent reads your plans directly, so instead of digging through dozens of sheets, you can ask plain-English questions — symbol counts, room dimensions, openings, schedule components, anything on the drawing — and get a direct answer. It's the reading and scoping layer on top of Quotr.ai's [AI construction estimating software](https://quotr.ai/blog/what-is-ai-construction-estimating-software/). But the Agent's real weight for takeoff is in three jobs it does the instant a package lands:
+Inside Quotr.ai Software, the AI agent reads your plans directly, so instead of digging through dozens of sheets, you can ask plain-English questions — symbol counts, room dimensions, openings, schedule components, anything on the drawing — and get a direct answer. It's the reading and scoping layer on top of Quotr.ai's [AI construction estimating software](https://quotr.ai/blog/what-is-ai-construction-estimating-software/). But the Agent's real weight for takeoff is in the jobs it does once a package is uploaded:
 
-* **Reads and classifies the full bid package.** On upload, the Agent reads the entire set and classifies the sheet index by system, identifying every sheet that carries scope for a given trade — not just the obvious series — and locating schedules, one-lines, and risers across the whole package automatically.
-* **Tracks coverage and flags what you'd miss.** It flags the separate sheet series that need review — FA-series, M-series equipment schedules, G-series code plans, site plans — and tracks which systems and series you've opened versus the ones still untouched.
+* **Reads and organizes the full bid package.** On upload, Quotr.ai organizes every sheet in the set, and the Agent reads your plans directly, so you can ask about schedules, one-lines, and risers instead of hunting through the sheets.
+* **Helps you check what you'd miss.** Ask it where the FA-series, M-series equipment schedules, G-series code plans and site plans are, and check them before you bid.
 * **Answers questions about the package.** Ask "Where is the electrical fixture schedule?" and the Agent points you to the sheets that carry it — E1, E4.0, and E5.0. Ask "Which sheets do I need for a full mechanical takeoff?" and it groups the relevant sheets by scope with its reasoning.
 * **Flags what you'd RFI before bidding.** Ask it to check the set and it returns missing details, drawing conflicts, and documentation gaps — the scope holes that become change orders — with the sheets they trace to, then offers to draft the RFI.
 * **Pulls your trade's scope.** Tell it your trade and it extracts just your scope from the set, organized and cited to the sheets, and turns it into a ready-to-use takeoff checklist.
 
 ### See the Quotr.ai agent in action
 
-These are real questions put to the Agent on a sample set — each answered in seconds, with every sheet reference linked so you can jump straight there.
+These are real questions put to the Agent on a sample set — each answered with every sheet reference linked so you can jump straight there.
 
 **"Is there anything here I'd need to RFI before I bid? Flag missing details, conflicts, and anything unclear."**
 
@@ -184,9 +183,9 @@ From that scope, the Agent generates a full takeoff checklist grouped by categor
 
 On the simpler asks, the Agent is just fast — and it finds scope even when it isn't labeled the way you searched. The fixture schedule lives across **E1, E4.0, and E5.0**; the window schedule sits on **Sheet A.2** with every field listed (ID, room, size, rough opening, header height, type, egress, glazing, fire rating); a full mechanical takeoff pulls from **A5, GN.2, A2.1, and A2.2**.
 
-![agent-answering-fixture-schedule](../images/posts/wheres-my-electrical.jpg "Figure 4: \\\"Where's the fixture schedule?\\\" — answered in seconds with linked sheet references, instead of paging through the set.")
+![agent-answering-fixture-schedule](../images/posts/wheres-my-electrical.jpg "Figure 4: \\\"Where's the fixture schedule?\\\" — answered with linked sheet references, instead of paging through the set.")
 
-*Figure 4: "Where's the fixture schedule?" — answered in seconds with linked sheet references, instead of paging through the set.*
+*Figure 4: "Where's the fixture schedule?" — answered with linked sheet references, instead of paging through the set.*
 
 **"List the insulation schedule from the drawings."**
 
@@ -196,27 +195,26 @@ And when something isn't there, the Agent says so. It reports there's **no dedic
 
 *Figure 5: Just as valuable — the Agent flags what a set doesn't contain instead of inventing it.*
 
-## Full coverage, roughly 10× faster
+## Full coverage of the bid package
 
-The single most defensible number here: on 175–180-sheet packages, the Agent's coverage-tracking phase runs about **10× faster than doing it by hand**. That's the reading and classification work — not the takeoff counting itself — but it's the phase that quietly eats the better part of a day: paging through the sheet index, hunting for buried schedules, and cross-checking where one system's scope ends and another's begins.
+Quotr has not published a timed figure for this phase, but the Agent reads your plans directly, so you don't have to hunt through the sheets yourself. That's the reading and coverage work — not the takeoff counting itself — but it's the slow, manual phase: paging through the sheet index, hunting for buried schedules, and cross-checking where one system's scope ends and another's begins.
 
-Industry data frames why that phase matters. Manual quantity extraction commonly runs [40–60 hours per project](https://miragemetrics.com/blog/ai-construction-takeoff-estimating-bid/), and the most expensive estimating mistakes aren't arithmetic — they're [missed scope items and outdated or overlooked drawings](https://oste.ai/blog/construction-estimating-mistakes/). The Agent attacks exactly that failure mode: it makes sure you're counting from the complete set before you start.
+Industry data frames why that phase matters. Manual quantity extraction on a bid set of hundreds of sheets [can take several estimators or several days](https://miragemetrics.com/blog/ai-construction-takeoff-estimating-bid/), and the most expensive estimating mistakes aren't arithmetic — they're [missed scope items and outdated or overlooked drawings](https://oste.ai/blog/construction-estimating-mistakes/). The Agent attacks exactly that failure mode: it makes sure you're counting from the complete set before you start.
 
-*Figure 6: Coverage tracking groups sheets by scope category and checks off which systems have been reviewed — power, lighting, low voltage, fire alarm, security, site electrical, mechanical connections, controls — so nothing goes to bid unopened.*
 
 ## Intelligence beyond a sheet index
 
-A plan-index tool can list sheets. The Agent goes further: it **groups sheets by scope category with reasoning**, separating (for a signage package) ADA from life-safety from fire-related from site-and-parking. And it confirms coverage at the system level — tracking whether every system in the package has been reviewed at least once. That's the "three checkpoints before submit" discipline built in: every sheet opened, every system checked, every addendum reconciled.
+A plan-index tool can list sheets. The Agent goes further: it **groups sheets by scope category with reasoning**, separating (for a signage package) ADA from life-safety from fire-related from site-and-parking. Quotr.ai organizes every sheet in the set, so you can check each series before you submit.
 
 The Agent also handles the specific asks that otherwise cost an estimator time: it answers window and door calculations, lists insulation, door, and window schedule components straight from the drawings, and — for electrical scope — an electrical-workflow button generates a full electrical works workflow from the sidebar. It'll even answer questions about the Quotr.ai UI and what the software can do, so onboarding doesn't stall.
 
 ## Every number stays defensible
 
-Reading the package is half the value; trusting the result is the other half. Quantities produced in Quotr.ai carry **per-item confidence scoring** (Smart Matching), so you see exactly which counts to trust and which to review, and a **full audit trail** links every number back to the exact symbol on the exact sheet that produced it — defensible to a GC, an owner, or a lender.
+Reading the package is half the value; trusting the result is the other half. Every extracted quantity stays editable for estimator review, and line items link to editable markups on the drawing, so takeoff and pricing stay tied together.
 
 ## For contractors and subs
 
-For estimators, the Agent is the difference between counting from what you happened to open and counting from the complete set. It flags the series that carry hidden scope, finds the schedules in seconds, and confirms system coverage before you commit a bid — so you win work on numbers that hold, not numbers that surprise you later. See how it fits the takeoff-to-bid workflow on the [Quotr.ai for Contractors](https://quotr.ai/contractors) page.
+For estimators, the Agent is the difference between counting from what you happened to open and counting from the complete set. It reads your plans directly, so you can ask where the series that carry hidden scope are and find the schedules before you commit a bid — so you win work on numbers that hold, not numbers that surprise you later. See how it fits the takeoff-to-bid workflow on the [Quotr.ai for Contractors](https://quotr.ai/contractors) page.
 
 ## For developers and preconstruction
 
@@ -224,17 +222,17 @@ For developers and owner-side teams, the same coverage layer means faster, bette
 
 ## Good to know
 
-The Agent is the knowledge and coverage layer that sits on top of your bid package — it reads, classifies, flags, and answers, and it feeds a takeoff you finish with human judgment and per-item confidence scoring. Like every AI tool in estimating, the last stretch is human review by design: the Agent surfaces what to check and Quotr.ai scores each item, so the review step is built in, not bolted on. Quotr.ai is cloud-native — fast to set up, continuously updated, no legacy desktop baggage.
+The Agent is the knowledge and coverage layer that sits on top of your bid package — it reads your plans and answers questions about them, and it feeds a takeoff you finish with human judgment. Like every AI tool in estimating, the last stretch is human review by design: the Agent surfaces what to check and your estimator reviews each item, so the review step is built in, not bolted on. Quotr describes Quotr.ai as a cloud-native web app, so confirm platform support with Quotr before you commit.
 
 Ready to see it on your own package? [Start a free Quotr.ai trial](https://quotr.ai/contact-us) or [talk to our team](https://quotr.ai/contact-us) and bring the hardest 180-sheet set you've got.
 
 ## Frequently asked questions
 
 **What is an AI agent in construction estimating?**
-An AI agent in construction estimating is software that reads construction drawings and helps automate parts of the takeoff and bidding workflow. The Quotr.ai Agent specifically reads and classifies a full bid package on upload, flags sheet series that carry scope, and answers plain-English questions about the plans, so estimators start from the complete set.
+An AI agent in construction estimating is software that reads construction drawings and helps automate parts of the takeoff and bidding workflow. The Quotr.ai Agent reads your plans directly and answers plain-English questions about them, such as symbol counts, room dimensions and openings, so estimators start from the complete set; the estimator reviews and adjusts what it finds.
 
 **Can an AI agent do a construction takeoff?**
-An AI agent can do much of the setup and coverage work of a takeoff — reading the package, classifying sheets, locating schedules, and flagging missed scope — and Quotr.ai scores each quantity with per-item confidence. The final count is reviewed by a human, because non-standard details and obscured items still need judgment.
+An AI agent can do much of the setup and coverage work of a takeoff — reading the package, organizing sheets, locating schedules, and helping you find missed scope — and every quantity Quotr.ai extracts stays editable for the estimator. The final count is reviewed by a human, because non-standard details and obscured items still need judgment.
 
 **Can an AI agent flag RFI items before I bid?**
 Yes. The Quotr.ai Agent reviews a bid package and flags likely RFI items — missing details, conflicting requirements, and gaps in documentation — with the sheets they trace to. Catching these before bidding is what prevents the missed-scope surprises that turn into change orders after you've won the job.
@@ -243,19 +241,19 @@ Yes. The Quotr.ai Agent reviews a bid package and flags likely RFI items — mis
 Yes. Tell the Quotr.ai Agent your trade — for example, electrical — and it extracts just your scope from the set, organized by category and cited to the sheets, then flags any gaps and can generate a takeoff checklist. It's a fast way to see exactly what you're responsible for bidding.
 
 **Is there an AI platform for construction takeoff?**
-Yes. Quotr.ai is an AI platform for construction that pairs an AI agent — which reads your bid package, answers plan questions, and flags scope — with AI takeoff, estimating, and procurement in one workflow. It reads plan sets directly and scores each quantity, so estimators work from the complete set instead of hunting through sheets.
+Yes. Quotr.ai is an AI platform for construction that pairs an AI agent — which reads your bid package, answers plan questions, and helps you find the scope in the set — with AI takeoff, estimating, and procurement in one workflow. It reads plan sets directly and keeps each quantity editable for the estimator, so estimators work from the complete set instead of hunting through sheets.
 
 **What is the best AI platform for construction estimating?**
-The best AI platform for construction estimating is the one that reads your actual plans and keeps every number defensible. Quotr.ai does this with an AI agent that classifies the full bid package and answers plan questions, plus AI takeoff with per-item confidence scoring and a full audit trail back to the source sheet.
+The best AI platform for construction estimating is the one that reads your actual plans and keeps every number defensible. Quotr.ai does this with an AI agent that reads your plans directly and answers plan questions, plus AI takeoff where every extracted quantity stays editable for estimator review.
 
-**How much time does AI coverage tracking save on a takeoff?**
-On large bid packages of roughly 175–180 sheets, the Quotr.ai Agent's coverage-tracking phase runs about 10× faster than doing it manually. It replaces the better part of a day spent paging through the sheet index, hunting for buried schedules, and cross-checking where one system's scope ends and another begins.
+**How much time does an AI agent save on a takeoff?**
+Quotr has not published a timed figure for the Agent's plan-reading step; the Quotr.ai Agent reads your plans directly and answers plain-language questions about them, so you don't have to hunt through the sheets yourself. It takes over the work of paging through the sheet index, hunting for buried schedules, and cross-checking where one system's scope ends and another begins.
 
 **How accurate is AI construction takeoff?**
-Quotr.ai's AI takeoff reaches 95–99% accuracy on counts and areas from clean vector PDFs, based on Quotr.ai internal benchmarking; accuracy is lower on low-resolution scans. That's why per-item confidence scoring and human review exist — the AI handles the repetitive counting, and the estimator resolves the flagged edge cases.
+Quotr.ai's product and service pages state no takeoff accuracy percentage; your estimator reviews the output and adjusts where needed. That's why human review exists — the AI handles the repetitive counting, and the estimator reviews and adjusts the output.
 
 **What scope do estimators most often miss on a bid?**
-Estimators most often miss scope buried in secondary sheet series — fire-alarm (FA) series, mechanical equipment schedules, code and life-safety (G-series) plans, and site plans — rather than the obvious drawings. The Quotr.ai Agent flags these series on upload and tracks which systems have been reviewed, so nothing goes to bid unopened.
+Estimators most often miss scope buried in secondary sheet series — fire-alarm (FA) series, mechanical equipment schedules, code and life-safety (G-series) plans, and site plans — rather than the obvious drawings. The Quotr.ai Agent reads your plans directly, so you can ask about these series and check them before you bid.
 
 **Can the Quotr.ai Agent answer questions about the plans?**
 Yes. The Quotr.ai Agent answers natural-language questions about the drawings — for example, "Where is the electrical fixture schedule?" returns the exact sheets (E1, E4.0, and E5.0), and scoping questions return the relevant sheets grouped by category. It can also answer questions about the Quotr.ai interface and what the software does.
@@ -271,10 +269,10 @@ Yes. The Quotr.ai Agent answers natural-language questions about the drawings �
 
 ## References
 
-* [AI-assisted estimating — manual takeoff 40–60 hrs per project](https://miragemetrics.com/blog/ai-construction-takeoff-estimating-bid/)
+* [AI-assisted estimating — manual takeoff on large bid sets can take several days](https://miragemetrics.com/blog/ai-construction-takeoff-estimating-bid/)
 * [Common construction estimating mistakes — missed scope and outdated drawings](https://oste.ai/blog/construction-estimating-mistakes/)
 * [Quotr.ai for Contractors — AI takeoff, estimating, bidding](https://quotr.ai/contractors)
 
 - - -
 
-*Published on the Quotr.ai blog. Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*
+*Published on the Quotr.ai blog. Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in the San Francisco Bay Area.*

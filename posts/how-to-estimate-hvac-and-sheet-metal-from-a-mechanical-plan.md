@@ -5,7 +5,7 @@ description: "A step-by-step HVAC takeoff workflow: measure ductwork, count
   plan."
 slug: how-to-estimate-hvac-sheet-metal-mechanical-plan
 pubDate: 2026-06-12T13:23:00-04:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - xian-li
 tags:

@@ -32,7 +32,7 @@ schemaJsonLd: >-
         "datePublished": "2026-10-14",
         "dateModified": "2026-12-02",
         "author": { "@type": "Person", "name": "Shunjiang Liu", "url": "https://quotr.ai/blog/authors/shunjiang-liu/" },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/quort_static/svgs/logo.ec757e3b.svg" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/commercial-hvac-takeoff-drawings-to-proposal/" },
         "keywords": "HVAC, Takeoff, Estimating, How-to"
       },

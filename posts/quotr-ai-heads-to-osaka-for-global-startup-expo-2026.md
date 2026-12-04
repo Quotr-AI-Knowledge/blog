@@ -4,7 +4,7 @@ description: Quotr.ai exhibited at Global Startup EXPO 2026 in Osaka (Oct 5–7)
   we learned about construction in Japan before the expo.
 slug: quotr-osaka-global-startup-expo-2026
 pubDate: 2026-10-02T07:01:00-07:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - tianyi-zong
 tags:
@@ -18,28 +18,28 @@ postBannerImage: ../images/posts/tianyi-at-osaka-1-.jpg
 postBannerImageAlt: quotr-osaka-card
 schemaJsonLd: >-
   { "@context":"https://schema.org","@graph":[
-   {"@type":"BlogPosting","@id":"https://quotr.ai/blog/quotr-osaka-global-startup-expo-2026/#article","headline":"Quotr.ai Heads to Osaka for Global Startup EXPO 2026","description":"Quotr.ai exhibited at Global Startup EXPO 2026 in Osaka (Oct 5–7). What we learned about construction in Japan before the expo.","image":"../images/posts/quotr-osaka-gse-2026.jpg","author":{"@type":"Organization","name":"Quotr.ai"},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/images/logos/quotr-logo.png"}},"datePublished":"2026-10-01","dateModified":"2026-12-02","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/quotr-osaka-global-startup-expo-2026/"}},
+   {"@type":"BlogPosting","@id":"https://quotr.ai/blog/quotr-osaka-global-startup-expo-2026/#article","headline":"Quotr.ai Heads to Osaka for Global Startup EXPO 2026","description":"Quotr.ai exhibited at Global Startup EXPO 2026 in Osaka (Oct 5–7). What we learned about construction in Japan before the expo.","image":"../images/posts/quotr-osaka-gse-2026.jpg","author":{"@type":"Organization","name":"Quotr.ai"},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/logo.svg"}},"datePublished":"2026-10-01","dateModified":"2026-12-03","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/quotr-osaka-global-startup-expo-2026/"}},
    {"@type":"Event","name":"Global Startup EXPO 2026","startDate":"2026-10-05","endDate":"2026-10-07","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Umekita and Nakanoshima areas, Osaka (several venues; Congrès Square Grand Green Osaka is one of them)","address":{"@type":"PostalAddress","addressLocality":"Osaka","addressCountry":"JP"}},"description":"Deep-tech startup event in Osaka's Umekita and Nakanoshima areas. Quotr.ai exhibited at the event.","performer":{"@type":"Organization","name":"Quotr.ai"}}
   ]}
 ---
 Authors: [Tianyi Zong](../authors/tianyi-zong.md)
 
-Quotr.ai exhibited at Global Startup EXPO 2026 in Osaka.
+Quotr.ai (listed as Quotr Labs, booth G-13, on the organiser's exhibitor list) exhibited at Global Startup EXPO 2026 in Osaka; Quotr says JETRO, the Japan External Trade Organization, invited it to the expo.
  
-Before the expo, we set out to learn as much as we could. We met with contractors and builders in Japan. We also met with the ANDPAD team in Japan. Together, these conversations gave us a much clearer picture of how construction works in Japan and what builders there need.
+Before the expo, we set out to learn as much as we could. We met with contractors and builders working in Japan and the US. We also met with the ANDPAD team in Japan. Together, these conversations gave us a much clearer picture of how construction works in Japan and what builders there need.
  
 ## Who we are
  
-Quotr.ai is an estimating platform built for construction professionals. We started at UC Berkeley and were part of Batch 19 at Berkeley SkyDeck, the university's startup accelerator.
+Quotr.ai is an estimating platform built for construction professionals. Quotr.ai was part of Batch 19 at Berkeley SkyDeck, UC Berkeley's startup accelerator.
  
 Estimating is one of the slowest, most manual parts of construction. Before they can price a bid, estimators spend hours measuring drawings and counting symbols. Quotr.ai helps in three ways:
  
 - **AI takeoff:** Teams upload PDF or image plan sets, and our AI counts symbols, measures lengths, and calculates areas across every sheet, in metric or imperial units. Estimators can ask questions about the drawings in plain language, apply their own cost data, and export marked-up plans, quantity sheets, and proposals from one workspace.
-- **Done-for-you estimating:** For teams short on capacity, our estimating desk combines AI with review by in-house estimators. Quotr.ai says it gets in touch within 1 business day of your submission, and every project comes with project access to the Quotr.ai software.
-- **Factory-direct procurement:** Quotr.ai Procurement sources windows, doors and garage systems, cabinetry, vanities and millwork, flooring, and bath fixtures, factory-direct at door-to-door pricing. Quotr says its door-to-door price is one number covering factory cost, export packing, ocean freight, US customs clearance and delivery to your jobsite.
+- **Done-for-you estimating:** For teams short on capacity, our estimating desk combines AI with review by in-house estimators. Quotr.ai's service page says turnaround can be as fast as 24 hours, depending on scope, and every project comes with access to the Quotr.ai software.
+- **Factory-direct procurement:** For US projects, Quotr Procurement sources windows, doors and garage systems, cabinetry, vanities and millwork, flooring, and bath fixtures, factory-direct at door-to-door pricing. Quotr says its door-to-door price is one number covering factory cost, export packing, ocean freight, US customs clearance and delivery to your jobsite.
 ## Doing our homework
  
-We wanted to understand how construction actually works in Japan, not how we assumed it worked. So we asked contractors and builders in Japan and the ANDPAD team to walk us through how a project moves from bid to build: who prepares estimates, how quotes move between the general contractor and its subcontractors, and where things slow down.
+We wanted to understand how construction actually works in Japan, not how we assumed it worked. So we asked contractors and builders in Japan, and the ANDPAD team to walk us through how a project moves from bid to build: who prepares estimates, how quotes move between the general contractor and its subcontractors, and where things slow down.
  
 A few things stood out:
  
@@ -60,7 +60,7 @@ These conversations made us more confident that Quotr.ai can help in two ways. W
  
 For a young foreign startup, Japan is hard to reach. Language, business culture, and the weight placed on trusted introductions are real barriers. JETRO, the government-affiliated organization that promotes trade and investment between Japan and the world, has been our way in.
  
-For Global Startup EXPO 2026, JETRO screened applicants and selected approximately 20 deep-tech startups to exhibit free of charge, and the organisers' matching system let exhibitors request meetings with Japanese corporations and investors.
+For Global Startup EXPO 2026, JETRO planned to select approximately 20 deep-tech startups through screening, and startups invited through JETRO could exhibit free of charge, subject to eligibility; the organisers' matching system let exhibitors request meetings with Japanese corporations and investors.
  
 ## What we brought to Osaka
  

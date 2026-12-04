@@ -5,7 +5,7 @@ description: What do AI agents actually do in construction procurement and
   material buyout works.
 slug: AI-Agents-for-Construction-Procurement-and-Buyout
 pubDate: 2026-07-14T13:31:00-07:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - quotr-ai
 tags:
@@ -33,12 +33,12 @@ schemaJsonLd: >-
         "description": "What do AI agents actually do in construction procurement and buyout? Honest 2026 breakdown of capabilities, limits, and how automated material buyout works.",
         "image": "../images/posts/ai-agents-construction-procurement-buyout.jpg",
         "datePublished": "2026-07-14",
-        "dateModified": "2026-12-02",
+        "dateModified": "2026-12-03",
         "author": { "@type": "Organization", "name": "Quotr.ai" },
         "publisher": {
           "@type": "Organization",
           "name": "Quotr.ai",
-          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logos/quotr-logo.png" }
+          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" }
         },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/ai-agents-for-construction-procurement-and-buyout/" }
       },
@@ -101,7 +101,7 @@ Honest assessment matters, because the gap between what AI is marketed to do and
  
 - **Scope judgment and supplier qualification.** Deciding whether a supplier is qualified — capacity, track record, financial stability — still needs human judgment. AI can surface data; it can't make the relationship call.
 - **Negotiation.** AI can create pricing pressure through transparency, but it can't negotiate the way experienced procurement pros do on complex, high-stakes packages.
-- **Autonomous markup and workflow execution.** The Quotr.ai agent answers questions about your plans in plain language, but it doesn't make the calls: every extracted quantity stays editable, and you review the takeoff, estimate and proposal before anything goes out.
+- **Autonomous markup and workflow execution.** The Quotr.ai agent answers questions about your plans in plain language. Quotr's November 2026 product update says further Agent-driven capabilities for creating takeoff markups, linking materials and generating proposals are still in development; every extracted quantity stays editable, and you review the takeoff, estimate and proposal before anything goes out.
 - **Procurement strategy.** An agent can assist with execution; it can't set strategy — which packages to bid competitively vs. negotiate, which supplier relationships to invest in, how to sequence buyout against the schedule.
 The contractors getting the most from AI in 2026 aren't removing humans from procurement. They're using AI to handle the execution so their teams can focus on strategy, relationships, and judgment.
  
@@ -110,7 +110,7 @@ The contractors getting the most from AI in 2026 aren't removing humans from pro
 The most concrete application of AI in construction procurement right now is compressing the time between takeoff and purchase order.
  
 1. **Takeoff to material list.** [Quotr.ai Software](https://quotr.ai/software)'s AI reads the plan set and extracts quantities — devices, fixtures, linear footage, areas, board counts — with the AI agent on hand to answer plan questions in plain language, and every extracted quantity stays editable, so you can review the count before it becomes your material list.
-2. **Material list to sourcing.** Quantities flow into [Quotr.ai Procurement](https://quotr.ai/procurement), which describes its service as factory-direct, with one door-to-door price covering factory cost, export packing, ocean freight, US customs clearance and delivery to the jobsite, and no distributor markup (Quotr's stated pricing model) — so the contractor prices against the full market, not just an existing vendor list. You can also send quote requests to your own suppliers and compare bids side by side in the app.
+2. **Material list to sourcing.** Quantities flow into [Quotr.ai Procurement](https://quotr.ai/procurement), which surfaces **factory-direct options** — Quotr.ai describes its service as factory-direct, with one door-to-door price covering factory cost, export packing, ocean freight, US customs clearance and delivery to the jobsite, and no distributor markup (Quotr's stated pricing model) — so the contractor prices against the full market, not just an existing vendor list. You can also send quote requests to your own suppliers and compare bids side by side in the app.
 3. **Buyout meets the estimate.** Because takeoff and sourcing live in one platform, the quantities from your takeoff can be used directly for sourcing — you're buying against a sourced price, not a last-year distributor sheet.
 4. **Delivered to the jobsite.** Materials arrive at the jobsite under the single door-to-door price Quotr quotes.
 The point: the gap between takeoff and buyout that used to run across multiple tools and multiple days compresses into a single connected workflow.

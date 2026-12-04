@@ -33,7 +33,7 @@ schemaJsonLd: >-
         "description": "Should you outsource construction estimating or hire in-house? The 2026 cost math, when to outsource, honest pros and cons, and how a done-for-you service works.",
         "image": "../images/posts/outsource-construction-estimating.jpg",
         "author": { "@type": "Person", "name": "Xian Li", "jobTitle": "Cost Estimator", "worksFor": { "@type": "Organization", "name": "Quotr.ai" } },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logos/quotr-logo.png" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "datePublished": "2026-08-11",
         "dateModified": "2026-08-11",
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/outsource-construction-estimating/" }

@@ -7,7 +7,7 @@ description: >+
 
 slug: how-subcontractors-bid-gcs-without-giving-away-margin
 pubDate: 2026-06-29T17:16:00-04:00
-updatedDate: 2026-07-14T00:21:04.945Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - junzhe-shi
   - xian-li
@@ -36,7 +36,7 @@ schemaJsonLd: >-
         "description": "How subcontractors win GC bids without giving away margin: scope leveling, pricing to the market, alternates, and a 6-habit playbook from real estimating work.",
         "image": "../images/posts/subcontractor-bid-gc-margin.jpg",
         "datePublished": "2026-06-28",
-        "dateModified": "2026-06-28",
+        "dateModified": "2026-12-03",
         "author": [
           { "@type": "Person", "name": "Junzhe Shi", "honorificSuffix": "PhD", "jobTitle": "Co-Founder", "worksFor": { "@type": "Organization", "name": "Quotr.ai" } },
           { "@type": "Person", "name": "Xian Li", "jobTitle": "Cost Estimator", "worksFor": { "@type": "Organization", "name": "Quotr.ai" } }
@@ -44,7 +44,7 @@ schemaJsonLd: >-
         "publisher": {
           "@type": "Organization",
           "name": "Quotr.ai",
-          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logos/quotr-logo.png" }
+          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" }
         },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/how-subcontractors-bid-gcs-without-giving-away-margin/" }
       }
@@ -67,7 +67,7 @@ The arithmetic is the easy part of a [commercial subcontractor bid](https://quot
 
 Westline came to us at Quotr.ai a few weeks before that email, right after the bid package dropped. The plan was simple: review the drawings, run a masonry takeoff, price material and labor, and help Marco put a proposal in front of Hartwell. The exterior showed brick veneer, stone veneer, cast stone bands and sills, thru-wall flashing, weeps, cavity ties, control joints, and the insulation sitting in the wall assembly. We measured roughly 14,800 square feet of brick veneer across four elevations and about 380 linear feet of cast stone.
 
-The quantities came together quickly. Then we got to the wall details, and the job stopped being a takeoff. In one section, you could see masonry, rigid insulation, an air and water barrier, sheathing, a steel lintel, and joint sealant all stacked into the same six inches. They touched on paper, which told us nothing about who owned each one. In many commercial sets, the rigid insulation and the air barrier fall under Division 07, and the sheathing under a separate framing or envelope contractor, unless the drawings specifically hand them to masonry. That was the moment the takeoff became a scope question.
+The quantities came together quickly. Then we got to the wall details, and the job stopped being a takeoff. In one section, you could see masonry, rigid insulation, an air and water barrier, sheathing, a steel lintel, and joint sealant all stacked into the same six inches. They touched on paper, which told us nothing about who owned each one. In MasterFormat-organized specs, thermal insulation (07 21 00) and air barriers (07 27 00) sit in Division 07, Thermal and Moisture Protection, so check which spec section and which trade the drawings assign the rigid insulation, air barrier and sheathing to; unless the drawings specifically hand them to masonry, don't assume they are in your scope. That was the moment the takeoff became a scope question.
 
 ### Four bids, a wide spread
 
@@ -79,7 +79,7 @@ The gap came from the scope. One sub had carried the cavity insulation, the join
 
 Our estimate changed several times before it was final, and that made Marco uneasy. The cast stone allowance became a firm quote once Acme Cast Stone sent their numbers. The labor reset when Marco walked me through how his crew actually runs, with lead masons working the wall while they supervise, laborers carried as direct hourly cost, and lead mason pay handled through his margin rather than a flat database rate. The insulation and a couple of sealant lines moved into exclusions and alternates after Hartwell's questions came back.
 
-Each of those changes had a reason, and we logged every one. Because we built each version in Quotr.ai as a copy of the one before it, Marco could see exactly which line moved the number and why. By the time Hartwell started asking questions, Marco could answer any of them from a single screen, with the assumption sitting right next to the figure.
+Each of those changes had a reason, and we logged every one. Quotr.ai links line items to editable markups on the drawing, so takeoff and pricing stay tied together as Marco revised the estimate. By the time Hartwell started asking questions, Marco could answer any of them from a single screen, with each line traced back to its markup on the drawing.
 
 ### Writing the proposal
 
@@ -141,11 +141,11 @@ Turn each bid into a record. For every job, keep the bid amount, the true cost, 
 
 A subcontractor estimate is a living bid position that keeps changing as scope, responsibility, vendor pricing, and GC questions become clearer.
 
-Keeping that position legible is its own discipline. Saving each version and comparing them line by line is what lets a sub explain why a number moved, the way Marco answered Hartwell from a single screen. Figure 5 shows that kind of comparison on a masonry estimate.
+Keeping that position legible is its own discipline. Saving each version and comparing them line by line is what lets a sub explain why a number moved, the way Marco answered Hartwell. Figure 5 shows that kind of comparison on a masonry estimate.
 
-![Quotr.ai version-compare view placing two saved estimate versions side by side and flagging every line that changed between bids, so a subcontractor can explain why the number moved. Figures illustrative.](../images/posts/quotr.ai_subcontractor_figure7.png "Quotr.ai — Version Compare on a Masonry Estimate")
+![Illustrative comparison of two saved estimate versions side by side, flagging every line that changed between bids, so a subcontractor can explain why the number moved. Figures illustrative.](../images/posts/quotr.ai_subcontractor_figure7.png "Illustrative Version Comparison on a Masonry Estimate")
 
-*\[Figure 5: Quotr.ai's version compare puts two saved versions of an estimate side by side and flags every line that moved, so a sub can explain exactly why a number changed between bids. Figures are illustrative.]*
+*\[Figure 5: An illustrative comparison of two saved estimate versions side by side, with every line that moved flagged, so a sub can explain exactly why a number changed between bids. Figures are illustrative.]*
 
 ### 6. Win the relationship, not every job
 
@@ -171,9 +171,9 @@ Know your cost cold, price to the market, draw your scope clearly, choose your j
 
 ## Bid your next GC job without giving away margin
 
-Quotr.ai is built for exactly this workflow: level scope cleanly, track every assumption next to the number, compare bid versions side by side, and learn from each job — so your bid is the easiest one to defend and the easiest one to award.
+Quotr.ai lets you send quote requests to your own suppliers and compare their bids side by side in-app, and links line items to editable markups on the drawing, so takeoff and pricing stay tied together as your bid changes — so your bid is the easiest one to defend and the easiest one to award.
 
-**[Start a free trial](https://quotr.ai/sign-up)** and run your next package through it, or **[book a walkthrough](https://quotr.ai/contact-us)** and we'll show you the version-compare and scope-leveling workflow on one of your own bids. See how it works for [Quotr.ai Software](https://quotr.ai/software).
+**[Start a free trial](https://quotr.ai/sign-up)** and run your next package through it, or **[book a walkthrough](https://quotr.ai/contact-us)** and we'll show you the takeoff, estimating and supplier quote-comparison workflow on one of your own bids. See how it works for [Quotr.ai Software](https://quotr.ai/software).
 
 ## Related reading
 
@@ -188,4 +188,4 @@ Names, company names, dollar figures, and project details in this article are il
 
 - - -
 
-*Published on the Quotr.ai blog. Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*
+*Published on the Quotr.ai blog. Quotr.ai offers Quotr Software, Quotr Service and Quotr Procurement (a factory-direct material sourcing program), and is based in the San Francisco Bay Area.*

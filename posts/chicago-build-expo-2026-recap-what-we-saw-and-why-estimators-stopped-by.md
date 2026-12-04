@@ -4,7 +4,7 @@ description: "Quotr's recap of Chicago Build Expo 2026 at McCormick Place: CEO H
   \ stage, and booth conversations about AI takeoff and cost estimation."
 slug: chicago-build-expo-2026-recap
 pubDate: 2026-10-30T07:10:00-07:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - jati-ibloguen
 tags:
@@ -15,7 +15,7 @@ showOn:
 bannerImage: ../images/posts/quotr_team_chicago2.jpg
 schemaJsonLd: >-
   {"@context":"https://schema.org","@graph":[
-   {"@type":"BlogPosting","@id":"https://quotr.ai/blog/chicago-build-expo-2026-recap/#article","headline":"Chicago Build Expo 2026 Recap: What We Saw, and Why Estimators Stopped By","description":"Quotr's recap of Chicago Build Expo 2026 at McCormick Place: CEO Hanyang Liu on stage, and booth conversations about AI takeoff and cost estimation.","image":"../images/posts/chicago-build-expo-2026-recap.jpg","author":{"@type":"Person","name":"Jati Ibloguen","jobTitle":"Growth","worksFor":{"@type":"Organization","name":"Quotr.ai","url":"https://quotr.ai/"}},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/images/logos/quotr-logo.png"}},"datePublished":"2026-10-30","dateModified":"2026-12-02","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/chicago-build-expo-2026-recap/"}},
+   {"@type":"BlogPosting","@id":"https://quotr.ai/blog/chicago-build-expo-2026-recap/#article","headline":"Chicago Build Expo 2026 Recap: What We Saw, and Why Estimators Stopped By","description":"Quotr's recap of Chicago Build Expo 2026 at McCormick Place: CEO Hanyang Liu on stage, and booth conversations about AI takeoff and cost estimation.","image":"../images/posts/chicago-build-expo-2026-recap.jpg","author":{"@type":"Person","name":"Jati Ibloguen","jobTitle":"Growth","worksFor":{"@type":"Organization","name":"Quotr.ai","url":"https://quotr.ai/"}},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/logo.svg"}},"datePublished":"2026-10-30","dateModified":"2026-12-03","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/chicago-build-expo-2026-recap/"}},
    {"@type":"Event","name":"Chicago Build Expo 2026","startDate":"2026-10-28","endDate":"2026-10-29","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"McCormick Place","address":{"@type":"PostalAddress","addressLocality":"Chicago","addressRegion":"IL","addressCountry":"US"}},"description":"Chicago Build is billed by its organizer as the Midwest's largest construction and design show. Quotr exhibited at Chicago Build Expo 2026, and CEO Hanyang Liu joined a panel on construction automation.","performer":{"@type":"Organization","name":"Quotr.ai"}}
   ]}
 ---
@@ -43,7 +43,7 @@ The organizer's program titled the session "Robots, AI & Reality: The Pros and C
 
 ## At the booth: the takeoff and estimating draw
 
-The best part of a show like this is the conversations, and we had a lot of them. People stopped by the **Quotr booth** to see what Quotr offers, and **AI takeoff and cost estimation** drew them in again and again.
+The best part of a show like this is the conversations, and we had a lot of them. People stopped by the Quotr booth to see what Quotr offers, and two things pulled them in over and over: **AI takeoff and cost estimation.**
 
 But if you ask why they stopped, almost all of them came back to the same thing: they have more bids than they can get to. That is the story we heard again and again on the floor. An estimator has a stack of invitations to bid, a calendar full of deadlines, and only so many hours in the day to read drawings and count quantities by hand. Good work gets turned down, not because the team can't win it, but because they can't get the takeoff done in time to bid it. More than one person described the exact same squeeze: the work is there, the hours are not.
 
@@ -89,4 +89,4 @@ See you at the next one.
 
 ## About Quotr.ai
 
-Quotr.ai is an AI-powered construction estimation and takeoff platform built for subcontractors, general contractors, and developers. Quotr.ai says it is currently backed by Llama Ventures and based in the San Francisco Bay Area. Learn more at [quotr.ai](https://quotr.ai/). The platform has three parts: **Quotr Software** (AI takeoff, estimating, and bidding, including the AI agent that reads your plans), **Quotr Service** (done-for-you cost estimates, takeoffs, and pro formas), and **Quotr Procurement** (factory-direct materials delivered door-to-door).
+Quotr.ai is an AI-powered construction estimation and takeoff platform built for subcontractors, general contractors, and developers. Quotr.ai says it is currently backed by Llama Ventures and based in the San Francisco Bay Area. Learn more at [quotr.ai](https://quotr.ai/). Quotr.ai offers three product lines: **Quotr Software** (AI takeoff, estimating, and bidding, including the AI agent that reads your plans), **Quotr Service** (done-for-you cost estimates, takeoffs, and pro formas), and **Quotr Procurement** (factory-direct materials delivered door-to-door).

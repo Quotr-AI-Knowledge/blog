@@ -34,7 +34,7 @@ schemaJsonLd: >-
         "datePublished": "2026-11-25",
         "dateModified": "2026-11-25",
         "author": {"@type": "Person", "name": "Xian Li", "jobTitle": "Cost Estimator", "worksFor": {"@type": "Organization", "name": "Quotr.ai"}},
-        "publisher": {"@type": "Organization", "name": "Quotr.ai", "logo": {"@type": "ImageObject", "url": "https://quotr.ai/quort_static/svgs/logo.ec757e3b.svg"}},
+        "publisher": {"@type": "Organization", "name": "Quotr.ai", "logo": {"@type": "ImageObject", "url": "https://quotr.ai/logo.svg"}},
         "mainEntityOfPage": {"@type": "WebPage", "@id": "https://quotr.ai/blog/electrical-estimate-template/"}
       },
       {

@@ -6,7 +6,7 @@ description: Learn how tariff-aware estimating helps contractors price steel, al
   procurement.
 slug: tariff-aware-estimating-material-escalation-every-bid
 pubDate: 2026-06-01T14:02:00-04:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - quotr-ai
 tags:
@@ -33,12 +33,12 @@ schemaJsonLd: >-
         "description": "Tariff-aware estimating helps contractors price steel, aluminum, copper, and other volatile materials into every bid. The workflow, by material category.",
         "image": "../images/posts/quotr.ai-tarrif-aware-estimating-2026.jpg",
         "datePublished": "2026-06-01",
-        "dateModified": "2026-12-02",
+        "dateModified": "2026-12-03",
         "author": { "@type": "Organization", "name": "Quotr.ai" },
         "publisher": {
           "@type": "Organization",
           "name": "Quotr.ai",
-          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logos/quotr-logo.png" }
+          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" }
         },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/tariff-aware-estimating-material-escalation-every-bid/" }
       },

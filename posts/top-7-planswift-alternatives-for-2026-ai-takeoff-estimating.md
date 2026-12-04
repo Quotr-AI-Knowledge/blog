@@ -31,7 +31,7 @@ schemaJsonLd: >-
         "description": "The 7 best PlanSwift alternatives in 2026 — cloud, Mac-friendly, AI takeoff and estimating tools compared, with pricing and who each is for.",
         "image": "../images/posts/best-planswift-alternatives-2026.jpg",
         "author": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/" },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logos/quotr-logo.png" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "datePublished": "2026-08-07",
         "dateModified": "2026-08-07",
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/best-planswift-alternatives-2026/" }

@@ -54,7 +54,7 @@ schemaJsonLd: >-
       "url": "https://quotr.ai",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://quotr.ai/logo.png"
+        "url": "https://quotr.ai/logo.svg"
       }
     },
     "mentions": [

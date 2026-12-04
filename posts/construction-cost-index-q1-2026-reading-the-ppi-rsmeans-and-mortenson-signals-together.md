@@ -6,7 +6,7 @@ description: Learn how to read the Q1 2026 construction cost index using PPI,
   estimators should watch in materials, labor, escalation, and procurement.
 slug: construction-cost-index-q1-2026-ppi-rsmeans-mortenson
 pubDate: 2026-06-03T10:30:00-04:00
-updatedDate: 2026-12-02T00:00:00-04:00
+updatedDate: 2026-12-03T00:00:00-04:00
 authors:
   - quotr-ai
 tags:
@@ -179,7 +179,7 @@ Each source answers a different question.
 
 The Producer Price Index, or PPI, measures average changes in selling prices received by domestic producers. For construction, estimators often look at PPI series related to construction materials, goods, and inputs.
 
-In Q1 2026, construction materials PPI moved upward. The FRED series for the BLS construction materials PPI showed:
+In Q1 2026, construction materials PPI moved upward. The FRED series for the BLS construction materials PPI (values as revised by BLS, retrieved December 2026) showed:
 
 | Month | Construction Materials PPI |
 | --- | --- |
@@ -189,7 +189,7 @@ In Q1 2026, construction materials PPI moved upward. The FRED series for the BLS
 | March 2026 | 355.488 |
 | April 2026 | 359.534 |
 
-From December 2025 to March 2026, the construction materials PPI increased by roughly 3.1%.
+From December 2025 to March 2026, the BLS producer price index for construction materials rose about 3.1%, from 344.679 to 355.488.
 
 That matters because PPI can signal upstream cost pressure before it fully shows up in subcontractor quotes or project budgets.
 
@@ -244,7 +244,7 @@ Mortenson’s Construction Cost Index tracks the cost of a representative nonres
 
 The most important Mortenson signal entering 2026 was continued escalation, but with moderation in some areas.
 
-Mortenson reported that Q4 2025 national nonresidential construction costs increased 1.05% quarter-over-quarter and 7.35% year-over-year. Regional increases varied, with some markets showing more modest quarterly gains and others experiencing stronger cost pressure.
+Mortenson reported that Q4 2025 national nonresidential construction costs increased 1.05% quarter-over-quarter and 7.35% year-over-year. For Q1 2026, Mortenson reported national costs up 1.69% quarter over quarter and 6.77% year over year. Regional increases varied, with some markets showing more modest quarterly gains and others experiencing stronger cost pressure.
 
 Mortenson also highlighted continued pressure from:
 
@@ -387,7 +387,7 @@ If the budget was created using older pricing, it may not reflect current market
 
 This is especially important for commercial real estate, multifamily, industrial, healthcare, data centers, and advanced manufacturing projects where equipment, electrical, steel, and labor can move quickly.
 
-For owner-side estimating, the Quotr.ai Service says it gets in touch within 1 business day, and every project comes with project access to the Quotr.ai software.
+For owner-side estimates, [Quotr.ai Service](https://quotr.ai/service) says it gets in touch within 1 business day, and every project includes access to the Quotr.ai software to review, adjust, and share the estimate.
 
 ---
 
@@ -466,8 +466,7 @@ Quotr.ai helps preconstruction teams:
 - Read construction drawings
 - Extract quantities from plan sets
 - Ask questions about blueprints in plain English
-- Compare drawing revisions
-- Identify scope changes
+- Keep takeoff and pricing tied together, with line items linked to editable markups on the drawing
 - Move from takeoff to pricing faster
 - Support contractor and developer estimating workflows
 - Reduce manual plan review time
@@ -484,7 +483,7 @@ For example, if material costs move after a drawing revision, the estimator need
 
 That is the gap between cost-index awareness and real estimating execution.
 
-Quotr.ai helps close that gap.
+Quotr.ai keeps the pricing side of that work tied to the drawings: line items link to editable markups on the drawing, so takeoff and pricing stay tied together.
 
 ---
 

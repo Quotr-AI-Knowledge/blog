@@ -4,7 +4,7 @@ description: "Quotr.ai's recap of NECA 2026 in Las Vegas — NECA's 125th, what 
   \ told us on the floor, and the AI takeoff we ran live at our booth"
 slug: neca-2026-recap
 pubDate: 2026-10-08T19:20:00-07:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - jati-ibloguen
 tags:
@@ -18,7 +18,7 @@ postBannerImage: ../images/posts/neca2026.jpg
 postBannerImageAlt: quotr-neca-2026 banner
 schemaJsonLd: >-
   { "@context":"https://schema.org","@graph":[
-   {"@type":"BlogPosting","@id":"https://quotr.ai/blog/neca-2026-recap/#article","headline":"NECA 2026 Recap: What We Saw, and What We Brought to Our Booth","description":"Quotr.ai's recap of NECA 2026 in Las Vegas — NECA's 125th anniversary, what electrical contractors told us on the floor, and the AI takeoff we ran live at our booth.","image":"../images/posts/neca-2026-recap.jpg","author":{"@type":"Organization","name":"Quotr.ai"},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/images/logos/quotr-logo.png"}},"datePublished":"2026-10-08","dateModified":"2026-12-02","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/neca-2026-recap/"}}
+   {"@type":"BlogPosting","@id":"https://quotr.ai/blog/neca-2026-recap/#article","headline":"NECA 2026 Recap: What We Saw, and What We Brought to Our Booth","description":"Quotr.ai's recap of NECA 2026 in Las Vegas — NECA's 125th anniversary, what electrical contractors told us on the floor, and the AI takeoff we ran live at our booth.","image":"../images/posts/neca-2026-recap.jpg","author":{"@type":"Organization","name":"Quotr.ai"},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/logo.svg"}},"datePublished":"2026-10-08","dateModified":"2026-12-03","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/neca-2026-recap/"}}
   ]}
 ---
 Authors: [Jati Ibloguen](../authors/jati-ibloguen.md)
@@ -37,7 +37,7 @@ The 125th-anniversary thread ran through everything: archival photos, milestone 
  
 ## Why we were there
  
-Electrical is one of the trades Quotr.ai knows best, so NECA is exactly the room we want to be in. We set up at our booth and did the thing we're most comfortable doing: putting a real electrical plan set on the screen and letting people watch the AI take it off live. It counts outlets, panels, conduit, and fixtures across every sheet, and every extracted quantity stays editable.
+Electrical is one of the trades Quotr.ai knows best, so NECA is exactly the room we want to be in. We set up a booth and did the thing we're most comfortable doing: putting a real electrical plan set on the screen and letting people watch the AI take it off live. It counts outlets, panels, conduit, and fixtures across every sheet, and every extracted quantity stays editable.
  
 We didn't keep a tally at the door, but a steady stream of estimators stopped to see what we were up to, and two reactions came up over and over. The first was the demo itself. "Can you show it to me?" usually turned into "that's impressive" right about the time the AI finished reading a sheet. The second was the price. More than a few did a genuine double-take when they saw what the software costs. They were pleasantly shocked that AI takeoff at this level doesn't come with an enterprise price tag. And the word we heard most for the product itself was *intuitive*, which, from people who've fought clunky estimating tools for years, we'll happily take.
  
@@ -51,7 +51,7 @@ The best part of a show like this isn't the pitch. It's the conversations. A few
  
 - **Not enough estimators, too many bids.** The capacity crunch is real. Teams want to chase more work but can't take off fast enough to bid it all.
 - **The count is where jobs are won or lost.** Everyone agreed the slab's easy. It's the device-by-device, homerun-by-homerun detail that eats the hours and hides the risk.
-- **Skepticism about AI accuracy, and fair skepticism at that.** The question we got most was some version of "okay, but how accurate is it, really?" Our answer was the honest one: Quotr.ai publishes no accuracy percentage, accuracy is lower on scanned, hand-marked or non-standard plans, and every extracted quantity stays editable, so your estimator reviews the output and adjusts where needed. ([We wrote the honest version here.](https://quotr.ai/blog/is-ai-takeoff-actually-accurate-yet/))
+- **Skepticism about AI accuracy, and fair skepticism at that.** The question we got most was some version of "okay, but how accurate is it, really?" Our answer was the honest one: Quotr.ai's product and service pages state no takeoff accuracy percentage; accuracy is lower on scanned, hand-marked or non-standard plans, which is why an estimator should review the output; and every extracted quantity stays editable, so the estimator reviews and adjusts it. ([We wrote the honest version here.](https://quotr.ai/blog/is-ai-takeoff-actually-accurate-yet/))
 And the reaction that stuck with us: a lot of the estimators we walked through a live takeoff had the same response, some version of *"okay, this is actually something I could use."* Not polite booth nodding. The kind where they pulled up a chair, asked how to run it on their own sets, and booked time to talk after the show. When people who do this work every day say they'd use it, that's the only review that counts.
  
 ## Thank you

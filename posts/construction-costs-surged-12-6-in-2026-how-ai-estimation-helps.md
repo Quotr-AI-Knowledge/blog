@@ -34,7 +34,7 @@ schemaJsonLd: >-
         "datePublished": "2026-03-31",
         "dateModified": "2026-07-22",
         "author": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/" },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logo.png" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/construction-costs-surged-12-6-in-2026-how-ai-estimation-helps/" }
       },
       {

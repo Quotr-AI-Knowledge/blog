@@ -5,7 +5,7 @@ description: Quotr.ai lets contractors, estimators, GCs, and developers upload
   move faster from blueprint review to takeoff, estimate, bid, and procurement.
 slug: ai-that-reads-construction-drawings-chat-with-blueprints
 pubDate: 2026-05-18T15:15:00-04:00
-updatedDate: 2026-12-02T00:00:00-04:00
+updatedDate: 2026-12-03T00:00:00-04:00
 authors:
   - quotr-ai
 tags:
@@ -404,7 +404,7 @@ That means teams can:
 - respond faster to bid deadlines
 - reduce missed details
 
-This matters even more as the [construction labor shortage pushes teams toward AI adoption](https://quotr.ai/blog/construction-labor-shortage-ai-adoption-2026/) and estimating teams are asked to review more work with the same headcount.
+This matters even more because contractors facing the [construction labor shortage](https://quotr.ai/blog/construction-labor-shortage-ai-adoption-2026/) see AI and technology as a possible solution (AGC 2025 Workforce Survey).
 
 For small subcontractors, this can help the owner or estimator protect nights and weekends.
 

@@ -5,7 +5,7 @@ description: This article uses a commercial masonry project to explain how I
   estimate that clients can review.
 slug: commercial-masonry-takeoff-and-cost-estimating
 pubDate: 2026-10-16T10:35:00-07:00
-updatedDate: 2026-10-16T17:35:44.616Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - lvping-yang
 tags:
@@ -31,9 +31,9 @@ schemaJsonLd: >-
         "description": "This article uses a commercial masonry project to explain how I work with Quotr.ai to turn wall systems and drawing quantities into a cost estimate that clients can review.",
         "image": "../images/posts/commercial-masonry-takeoff-and-cost-estimating.jpg",
         "datePublished": "2026-10-16",
-        "dateModified": "2026-10-16",
+        "dateModified": "2026-12-03",
         "author": { "@type": "Person", "name": "Lvping Yang", "url": "https://quotr.ai/blog/authors/lvping-yang/" },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/quort_static/svgs/logo.ec757e3b.svg" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/commercial-masonry-takeoff-and-cost-estimating/" },
         "keywords": "Masonry, Takeoff, Estimating, How-to"
       }
@@ -129,7 +129,7 @@ Site conditions also affect cost. Multi-story veneer involves intermediate suppo
 
 ## Trace Quantities and Review Estimates in Quotr.ai
 
-In Quotr.ai, line-item quantities can be traced to linked drawing markups to review boundaries, opening deductions and formulas. Changing the dimensions of linked markups updates the associated quantities. [3] Figure 3 shows the project’s elevation markups and line items, followed by a closer view of the BR-1 brick veneer formula and quantity. This project screenshot uses different quantities from the earlier teaching example.
+In Quotr.ai, line items link to editable markups on the drawing, so quantities and pricing stay in sync. [3] Figure 3 shows the project’s elevation markups and line items, followed by a closer view of the BR-1 brick veneer formula and quantity. This project screenshot uses different quantities from the earlier teaching example.
 
 ![Supplied project screenshot with elevation markups on the left and masonry line items, formulas and quantities on the right.](../images/posts/commercial-masonry-takeoff-elevation-items.png "Supplied project screenshot with elevation markups on the left and masonry line items, formulas and quantities on the right.")
 
@@ -145,9 +145,9 @@ Returning to the teaching example, changing the wall length from 30 ft to 31 ft 
 
 ## Deliver the Estimate and Prepare the Bid Proposal
 
-Quotr.ai Service is delivered by a team using Quotr.ai, with estimator review before handoff. The estimating package for a subcontractor client can include marked-up PDF drawings, an Excel estimate or bill of quantities (BOQ), material, labor and equipment breakdowns, and estimating assumptions and clarification items, as agreed. Include a bid proposal or client-specific template in the service scope when required. [5]
+Quotr.ai Service combines an AI-assisted estimating workflow with review by in-house estimators before anything is delivered. The Quotr.ai Service package can include marked-up PDF drawings, an Excel / BOQ takeoff and cost breakdown, a shared Quotr.ai project workspace, and proposal documents as required. Ask for a client-specific template in the service scope when one is needed. [5]
 
-A client receiving a shared Quotr.ai project can review drawings and items, adjust quantities or rates, and discuss the estimate within the assigned permissions. [5] For example, before updating a stone price, confirm the product, applicable areas, freight and tax treatment. This allows the client to reuse reviewed quantities and understand whether a cost change comes from quantities, prices or scope.
+A client receiving a Quotr.ai Service project gets access to the Quotr.ai software, where they can review and adjust the takeoff and estimate. [5] For example, before updating a stone price, confirm the product, applicable areas, freight and tax treatment. This allows the client to reuse reviewed quantities and understand whether a cost change comes from quantities, prices or scope.
 
 The subcontractor’s proposal to the general contractor (GC) should speak for the subcontracting company. Organize it by building or area, state the furnish-and-install scope with quantities and units, and identify exclusions, estimating notes, confirmation items and optional add or deduct alternates. Internal cost breakdowns and the bid proposal serve different purposes; agree on the information to be submitted with the client.
 
@@ -177,4 +177,4 @@ To have the team complete a masonry takeoff and estimate, submit the drawings, s
 
 [9] International Masonry Institute (IMI). Shelf Angle Detail - Anchored Brick Veneer. [https://imiweb.org/detailing-series/010300703/](https://imiweb.org/detailing-series/010300703/). Illustrates veneer support, anchorage, flashing, weeps and the movement joint at a shelf angle.
 
-The quantity calculations and waste allowance in this article are illustrative; actual material requirements, labor productivity and costs vary by project specifications, site conditions, supplier pricing and crew arrangements. The screenshots in Figures 1 and 2 are from a real project produced using Quotr.ai and illustrate scope review, drawing measurements and their links to estimate line items.
+The quantity calculations and waste allowance in this article are illustrative; actual material requirements, labor productivity and costs vary by project specifications, site conditions, supplier pricing and crew arrangements. The project screenshots illustrate scope review, drawing measurements and their links to estimate line items.

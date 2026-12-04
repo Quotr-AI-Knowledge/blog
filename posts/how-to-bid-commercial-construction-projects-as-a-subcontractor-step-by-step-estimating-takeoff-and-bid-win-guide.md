@@ -5,7 +5,7 @@ description: Learn how subcontractors bid commercial construction projects, from
   submission, and winning more GC work.
 slug: how-to-bid-commercial-construction-projects-subcontractor-estimating-takeoff-guide
 pubDate: 2026-05-28T09:46:00-04:00
-updatedDate: 2026-11-11T17:27:47.316Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - xian-li
 tags:
@@ -23,7 +23,7 @@ postBannerImage: ../images/posts/how-to-bid-commercial-construction-projects-sub
 postBannerImageAlt: quotr.ai How to Bid Commercial Construction Projects as a Subcontractor car
 schemaJsonLd: >-
   {"@context":"https://schema.org","@graph":[
-   {"@type":"Article","@id":"https://quotr.ai/blog/how-to-bid-commercial-construction-projects-subcontractor-estimating-takeoff-guide/#article","headline":"How to Bid Commercial Construction Projects as a Subcontractor","description":"A practitioner's step-by-step guide to bidding commercial construction work as a subcontractor: qualifying opportunities, reading the ITB and specs, takeoff, estimating, markup, proposals, submission, and follow-up.","image":"../images/posts/how-to-bid-commercial-construction-projects-subcontractor-estimating-takeoff-guide.jpg","author":{"@type":"Person","name":"Xian Li","jobTitle":"Cost Estimator","worksFor":{"@type":"Organization","name":"Quotr.ai","url":"https://quotr.ai/"}},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/images/logos/quotr-logo.png"}},"datePublished":"2026-05-28","dateModified":"2026-11-11","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/how-to-bid-commercial-construction-projects-subcontractor-estimating-takeoff-guide/"}},
+   {"@type":"Article","@id":"https://quotr.ai/blog/how-to-bid-commercial-construction-projects-subcontractor-estimating-takeoff-guide/#article","headline":"How to Bid Commercial Construction Projects as a Subcontractor","description":"A practitioner's step-by-step guide to bidding commercial construction work as a subcontractor: qualifying opportunities, reading the ITB and specs, takeoff, estimating, markup, proposals, submission, and follow-up.","image":"../images/posts/how-to-bid-commercial-construction-projects-subcontractor-estimating-takeoff-guide.jpg","author":{"@type":"Person","name":"Xian Li","jobTitle":"Cost Estimator","worksFor":{"@type":"Organization","name":"Quotr.ai","url":"https://quotr.ai/"}},"publisher":{"@type":"Organization","name":"Quotr.ai","logo":{"@type":"ImageObject","url":"https://quotr.ai/logo.svg"}},"datePublished":"2026-05-28","dateModified":"2026-12-03","mainEntityOfPage":{"@type":"WebPage","@id":"https://quotr.ai/blog/how-to-bid-commercial-construction-projects-subcontractor-estimating-takeoff-guide/"}},
    {"@type":"HowTo","name":"How to bid a commercial construction project as a subcontractor","description":"The end-to-end process a subcontractor runs to produce and submit a competitive commercial bid.","step":[
     {"@type":"HowToStep","position":1,"name":"Bid the right projects","text":"Qualify each opportunity by trade, service area, crew capacity, deadline, GC relationship, and likely profitability before spending time on takeoff."},
     {"@type":"HowToStep","position":2,"name":"Read the invitation to bid","text":"Confirm the deadline and the exact scope requested, and clarify any ambiguous trade edges early."},
@@ -159,7 +159,7 @@ Run this before every commercial bid goes out. It's the one place lists earn the
  
 ## Where the software fits
  
-The reason AI estimating has caught on with subs isn't novelty, it's throughput. When bid volume is low, manual takeoff and spreadsheets are fine. As volume grows, the manual takeoff becomes the bottleneck that caps how many jobs you can chase without hiring another estimator. Tools like Quotr compress the repetitive part, reading the drawings, extracting quantities, keeping everything traceable, and carrying the takeoff into a structured estimate and proposal, so your estimators spend their hours on scope and judgment instead of counting symbols. The judgment still has to be human. The counting doesn't.
+The reason AI estimating has caught on with subs isn't novelty, it's throughput. When bid volume is low, manual takeoff and spreadsheets are fine. As volume grows, the manual takeoff becomes the bottleneck that caps how many jobs you can chase without hiring another estimator. Tools like Quotr compress the repetitive part: Quotr says its AI counts symbols, measures lengths and calculates areas across the set, ties each line item to an editable markup on the drawing, and turns the finished estimate into a proposal PDF in one click, so your estimators spend their hours on scope and judgment instead of counting symbols. The judgment still has to be human. The counting doesn't.
  
 If you'd rather hand the takeoff off entirely rather than run software yourself, that's what [Quotr Service](https://quotr.ai/service) is for.
  

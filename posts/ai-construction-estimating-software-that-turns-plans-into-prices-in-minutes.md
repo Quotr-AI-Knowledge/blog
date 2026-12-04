@@ -41,7 +41,7 @@ schemaJsonLd: >-
       "publisher": {
         "@type": "Organization",
         "name": "Quotr.ai",
-        "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logos/quotr-logo.png" }
+        "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",

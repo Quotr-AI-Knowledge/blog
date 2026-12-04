@@ -5,7 +5,7 @@ description: "How to bid commercial electrical jobs: a go/no-go scorecard,
   final number check."
 slug: how-to-bid-electrical-jobs
 pubDate: 2026-11-27T00:00:00-08:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - xian-li
 tags:
@@ -33,9 +33,9 @@ schemaJsonLd: >-
         "headline": "How to Bid Electrical Jobs: A Commercial Estimator's Guide",
         "description": "How to bid commercial electrical jobs: a go/no-go scorecard, Division 26 scope traps, crew-mix labor pricing, copper escalation, and a final number check.",
         "datePublished": "2026-11-26",
-        "dateModified": "2026-12-02",
+        "dateModified": "2026-12-03",
         "author": {"@type": "Person", "name": "Xian Li", "jobTitle": "Cost Estimator", "worksFor": {"@type": "Organization", "name": "Quotr.ai"}},
-        "publisher": {"@type": "Organization", "name": "Quotr.ai", "logo": {"@type": "ImageObject", "url": "https://quotr.ai/quort_static/svgs/logo.ec757e3b.svg"}},
+        "publisher": {"@type": "Organization", "name": "Quotr.ai", "logo": {"@type": "ImageObject", "url": "https://quotr.ai/logo.svg"}},
         "mainEntityOfPage": {"@type": "WebPage", "@id": "https://quotr.ai/blog/how-to-bid-electrical-jobs/"}
       },
       {
@@ -109,9 +109,9 @@ Every trap you find becomes one of three things: a line in the estimate, an RFI 
 
 ## How should you price labor and crew mix on a commercial electrical bid?
 
-Price labor on a commercial electrical bid by applying labor units to your quantities, adjusting them for job conditions, and then pricing the hours at the composite rate of the crew you will actually send, because a labor unit built for an average journeyman does not hold if the crew is mostly apprentices or the schedule forces overtime.
+Price labor on a commercial electrical bid by applying labor units to your quantities, adjusting them for job conditions, and then pricing the hours at the composite rate of the crew you will actually send, because a labor unit built on average, industry-wide productivity does not hold if the crew is mostly apprentices or the schedule forces overtime.
 
-Published labor units, including the NECA Manual of Labor Units, are benchmarks of average, industry-wide productivity, not your crew's. Most bids keep those averages even when the crew, the schedule, or the building says otherwise, and that gap is where the labor number goes wrong.
+Published labor units, including the NECA Manual of Labor Units, are benchmarks of average, industry-wide productivity, not your crew's. Most bids keep that assumption even when the crew, the schedule, or the building says otherwise, and that gap is where the labor number goes wrong.
 
 Two decisions matter more than the unit itself:
 
@@ -119,11 +119,11 @@ Two decisions matter more than the unit itself:
 
 | Crew of six | Composite rate | Productivity risk |
 | --- | --- | --- |
-| 1 foreman, 4 journeymen, 1 apprentice | $93.33/hr | Close to the journeyman assumption in most labor units |
+| 1 foreman, 4 journeymen, 1 apprentice | $93.33/hr | Close to the average-productivity assumption in most labor units |
 | 1 foreman, 3 journeymen, 2 apprentices | $88.33/hr | Cheaper per hour; may need more hours than the units assume |
 | 1 foreman, 2 journeymen, 3 apprentices | $83.33/hr | Lowest rate; highest risk that the hours run over |
 
-The cheaper crew only wins if the hours hold. If you price an apprentice-heavy crew at a lower rate and keep journeyman labor units, you have counted the savings twice.
+The cheaper crew only wins if the hours hold. If you price an apprentice-heavy crew at a lower rate and keep labor units built on average productivity, you have counted the savings twice.
 
 **2. Conditions adjust the units.** Ceiling height, occupied space, phasing, and repetition all move productivity, and the bid-day decision is which of them apply to this job. A tenant improvement in an occupied building, worked in phases around tenants and priced at new-construction units, is a common way for an electrical bid to lose money. Note the factor you applied to each system in your estimate, so anyone reviewing the bid internally can see it was a decision, not a default.
 
@@ -192,15 +192,15 @@ Use your own history, not industry averages. Published averages mix building typ
 
 AI takeoff fits into bidding electrical jobs at the quantity and scope-review stage: it counts devices and fixtures, links line items to editable markups on the drawing, and keeps every quantity editable for the estimator's review, which gives the estimator back the hours needed for the bid/no-bid call, the spec read, labor pricing, and the number check.
 
-Every step in this guide is a judgment call except one: counting. When counting takes most of the estimating week, the spec read and the number check are what get cut. Quotr Software takes the count off the estimator's plate; every extracted quantity stays editable, and your estimator reviews the output and adjusts where needed. Quotr.ai publishes no accuracy percentage.
+Every step in this guide is a judgment call except one: counting. When counting takes most of the estimating week, the spec read and the number check are what get cut. Quotr Software takes the count off the estimator's plate, and every extracted quantity stays editable, so the estimator reviews and adjusts it.
 
 For the bid-day decisions in this guide, the more useful part is the Quotr AI agent, a feature inside Quotr Software. Before you commit estimating hours, ask it which electrical systems the plan set covers and which sheets carry fire alarm or low-voltage scope, which feeds the go/no-go call. Before bid day, you can ask it questions about the plan set in plain language to help build your pre-bid RFI list for review. The decisions about whether to bid, what crew to price, and what number to submit stay with you.
 
-RL Electric, a Quotr.ai customer, says takeoffs that used to take 20 hours can now be completed in just 1–2 hours with Quotr.ai. On a bid list of four to six jobs a week, that is the difference between reading the spec and skipping it.
+RL Electric, a Quotr.ai customer, says takeoffs that used to take 20 hours can now be completed in just 1 to 2 hours with Quotr.ai. On a bid list of four to six jobs a week, that is the difference between reading the spec and skipping it.
 
 <div class="post-block-card post-block-card--accent">
   <h4>Bidding more electrical work than your team can read?</h4>
-  <p>Upload a plan set to <a href="https://quotr.ai/software/">Quotr Software</a> and start from a counted, sheet-referenced takeoff. <a href="https://quotr.ai/contact-us/">Talk to our team</a> to see it on one of your own bids.</p>
+  <p>Upload a plan set to <a href="https://quotr.ai/software/">Quotr Software</a> and start from a counted takeoff linked to editable markups on the drawing. <a href="https://quotr.ai/contact-us/">Talk to our team</a> to see it on one of your own bids.</p>
 </div>
 
 ## FAQ
@@ -231,4 +231,4 @@ Estimate electrical jobs for a bid by counting devices, fixtures, and equipment 
 1. Leslie Guajardo, "Bid-Hit Ratios Provide Valuable Road Map," ENR, January 1, 2010: [enr.com](https://www.enr.com/articles/23952-bid-hit-ratios-provide-valuable-road-map)
 2. U.S. Department of Labor, Wage and Hour Division, Fact Sheet #66: The Davis-Bacon and Related Acts (October 2023): [dol.gov](https://www.dol.gov/agencies/whd/fact-sheets/66-dbra)
 3. Trading Economics, "Copper Hits All-time High," September 22, 2026: [tradingeconomics.com](https://tradingeconomics.com/commodity/copper/news/585797)
-4. Trading Economics, "Copper Rebounds as Tech Stocks Recover," November 26, 2026, on copper recovering from an eleven-month low (accessed December 2, 2026): [tradingeconomics.com](https://tradingeconomics.com/commodity/copper/news/604557); see also its copper news stream: [tradingeconomics.com](https://tradingeconomics.com/commodity/copper/news/601397)
+4. Trading Economics, "Copper Rebounds as Tech Stocks Recover," November 26, 2026, on copper recovering from an eleven-month low (accessed December 2, 2026): [tradingeconomics.com](https://tradingeconomics.com/commodity/copper/news/604557); see also Trading Economics, "Copper Sinks to Near Five-Month Low," November 16, 2026: [tradingeconomics.com](https://tradingeconomics.com/commodity/copper/news/601397)

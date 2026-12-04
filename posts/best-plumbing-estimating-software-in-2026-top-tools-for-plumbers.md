@@ -5,7 +5,7 @@ description: "The best plumbing estimating software in 2026, compared for
   pricing. See the top tools."
 slug: best-plumbing-estimating-software-2026
 pubDate: 2026-06-26T16:22:00-04:00
-updatedDate: 2026-07-14T16:10:01.033Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - quotr-ai
 tags:
@@ -31,22 +31,22 @@ schemaJsonLd: >-
         "description": "The best plumbing estimating software in 2026, compared for plumbers: AI takeoff, pipe and fixture assemblies, PHCC labor units, and pricing.",
         "image": "../images/posts/best-plumbing-estimating-software-2026.jpg",
         "datePublished": "2026-06-23",
-        "dateModified": "2026-06-23",
+        "dateModified": "2026-12-03",
         "author": { "@type": "Organization", "name": "Quotr.ai" },
         "publisher": {
           "@type": "Organization",
           "name": "Quotr.ai",
-          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logos/quotr-logo.png" }
+          "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" }
         },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/best-plumbing-estimating-software-2026/" }
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "What is the best plumbing estimating software in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "The best plumbing estimating software depends on your work mix, but the non-negotiables are pipe takeoff by material and size, fixture and fitting handling, customizable PHCC/MCAA labor units, current material pricing, and a way to test it on your own plans. Quotr.ai leads on AI takeoff speed and integrated sourcing, while FastPIPE, Trimble AutoBid, and McCormick remain strong pipe-specific choices." } },
-          { "@type": "Question", "name": "How much does plumbing estimating software cost?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing ranges widely. Cloud platforms like Quotr.ai publish per-seat software pricing from Lite at $79.90/seat/month ($828/seat/year), while dedicated desktop estimators run from roughly $1,500/year (McCormick) to $4,995 one-time (FastPIPE) and $3,000+/year per seat (Trimble). Confirm current pricing with each vendor." } },
-          { "@type": "Question", "name": "Can AI do plumbing takeoff?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. AI takeoff reads plan sets and extracts fixtures, rooms, and symbols automatically, returning quantities with per-item confidence scores for review. On clean vector PDFs, tools like Quotr.ai reach 95-99% accuracy on counts in internal benchmarking. Pipe runs and fitting-level detail still benefit from estimator review, especially on schematic risers." } },
-          { "@type": "Question", "name": "Does plumbing estimating software handle pipe takeoff by material?", "acceptedAnswer": { "@type": "Answer", "text": "The dedicated estimators (FastPIPE, AutoBid, QuoteSoft) are built around pipe-by-material-and-size takeoff with fitting assemblies and PHCC/MCAA labor units. If pipe-heavy industrial work is your core business, confirm depth of pipe and fitting handling before buying." } },
+          { "@type": "Question", "name": "What is the best plumbing estimating software in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "The best plumbing estimating software depends on your work mix, but the non-negotiables are pipe takeoff by material and size, fixture and fitting handling, customizable PHCC/MCAA labor units, current material pricing, and a way to test it on your own plans. Quotr.ai combines AI takeoff with estimating, bidding and sourcing in one workspace, while FastPIPE, Trimble AutoBid, and McCormick remain strong pipe-specific choices." } },
+          { "@type": "Question", "name": "How much does plumbing estimating software cost?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing ranges widely. Cloud platforms like Quotr.ai publish per-seat software pricing from Lite at $79.90/seat/month ($828/seat/year), while dedicated estimators vary: FastPIPE costs $4,995 one time (as of December 2026), Trimble's cloud Estimation MEP Pro is $1,950 per user per year, and Trimble's desktop estimators are priced through its sales team. Confirm current pricing with each vendor." } },
+          { "@type": "Question", "name": "Can AI do plumbing takeoff?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. AI takeoff reads plan sets and extracts fixtures, rooms, and symbols automatically. Quotr.ai's product and service pages state no takeoff accuracy percentage; your estimator reviews the output and adjusts where needed. Pipe runs and fitting-level detail still benefit from estimator review, especially on schematic risers." } },
+          { "@type": "Question", "name": "Does plumbing estimating software handle pipe takeoff by material?", "acceptedAnswer": { "@type": "Answer", "text": "The dedicated estimators (FastPIPE, AutoBid, QuoteSoft) are built around pipe-by-material-and-size takeoff with fitting assemblies and support for PHCC/MCAA labor units (built into AutoBid; optional tables in QuoteSoft and an add-on in FastPIPE). If pipe-heavy industrial work is your core business, confirm depth of pipe and fitting handling before buying." } },
           { "@type": "Question", "name": "What's the difference between plumbing estimating and takeoff software?", "acceptedAnswer": { "@type": "Answer", "text": "Takeoff software extracts quantities (fixture counts and pipe measurements) from the drawings. Estimating software adds material pricing and labor calculation on top to produce a fully burdened bid. The best platforms combine both so a quantity change flows automatically through to material and labor cost." } }
         ]
       }
@@ -69,66 +69,66 @@ For plumbing specifically, two capabilities separate real tools from generic one
  
 ### How we picked these tools
  
-We weighted plumbing-specific takeoff (pipe and fixtures, not just generic counts), labor-unit flexibility, material pricing freshness, deployment model (cloud vs. desktop), procurement, and transparent pricing. We build [Quotr.ai](https://quotr.ai/), an AI estimating platform used across the trades, so we're upfront about that — and we've kept the comparisons fair regardless of which tool you choose.
+We weighted plumbing-specific takeoff (pipe and fixtures, not just generic counts), labor-unit flexibility, material pricing freshness, deployment model (cloud vs. desktop), procurement, and transparent pricing. We build [Quotr.ai](https://quotr.ai/), an AI estimating platform built for contractors across specialty trades that supports both commercial and residential plans, so we're upfront about that — and we've kept the comparisons fair regardless of which tool you choose.
  
 ## The 6 best plumbing estimating software tools in 2026
  
 ### 1. Quotr.ai — Best for multi-trade AI-assisted takeoff and sourcing
  
-[Quotr.ai](https://quotr.ai/software) is an all-in-one, cloud-native platform that runs the full subcontractor workflow — takeoff, estimates, a pricing database, bids, and procurement — in one product. Upload a PDF plan set and Quotr.ai's AI takeoff detects rooms, fixtures, and symbols, **automatically counting every item with a per-item confidence score** (via Smart Matching) and a full audit trail back to the drawing, so you know exactly which items to review before the bid goes out. On clean vector PDFs, Quotr.ai's AI takeoff runs at 95–99% accuracy on counts in internal benchmarking, with a short human review of flagged items closing the gap on lower-quality scans. There's also a built-in AI Agent you can ask plain-English questions about the drawing — fixture counts, room dimensions, openings — without hunting through the sheets.
+[Quotr.ai](https://quotr.ai/software) is an all-in-one, cloud-native platform that runs the full subcontractor workflow — takeoff, estimates, a pricing database, bids, and procurement — in one product. Upload a PDF or image plan set and Quotr.ai's AI takeoff counts fixtures, traces risers, and scopes equipment from the plumbing sheets, and every extracted quantity stays editable so you can review it before the bid goes out. Quotr.ai's product and service pages state no takeoff accuracy percentage; your estimator reviews the output and adjusts where needed, and AI takeoff tools generally need more review on low-quality scans and unusual drawings. There's also a built-in AI Agent you can ask plain-English questions about the drawing — fixture counts, room dimensions, openings — without hunting through the sheets.
  
-On the sourcing side, Quotr.ai lets you **add your own suppliers and compare their quotes inside the app**, so existing trade relationships and deals carry in. When you want sharper material pricing, [Quotr.ai Procurement](https://quotr.ai/procurement) can act as a dedicated sourcing partner — factory-direct bath and plumbing fixtures delivered **door-to-door** to your jobsite, at an average 40–55% below dealer pricing. Either way, quantity accuracy becomes buyout accuracy in one workspace.
+On the sourcing side, Quotr.ai lets you **add your own suppliers and compare their quotes inside the app**, so existing trade relationships and deals carry in. When you want sharper material pricing, [Quotr.ai Procurement](https://quotr.ai/procurement) can act as a dedicated sourcing partner for factory-direct bath fixtures delivered **door-to-door** to your jobsite — Quotr describes its door-to-door price as covering factory cost, export packing, ocean freight, US customs clearance and delivery to the jobsite, with no distributor markup. Either way, quantity accuracy becomes buyout accuracy in one workspace.
  
-- **Best for:** plumbing and MEP subs who want AI takeoff speed plus integrated bidding and sourcing in one workspace.
-- **Pricing:** published and transparent — per seat: Lite $79.90/seat/month ($828/seat/year), Plus $299.90/seat/month ($2,999/seat/year), and Enterprise custom (SSO, custom contracts, dedicated support); 7-day free trial on every plan.
-- **Watch-out:** newer than the legacy pipe estimators; for deep, fitting-by-fitting pipe assemblies and decades-old PHCC/MCAA labor libraries, the specialist desktop tools below still go deeper. Quotr.ai is strongest on fixtures, quantities, speed, counting and sourcing.
+- **Best for:** plumbing and MEP subs who want AI takeoff plus integrated bidding and sourcing in one workspace.
+- **Pricing:** published and transparent — per seat: Lite $79.90/seat/month ($828/seat/year), Plus $299.90/seat/month ($2,999/seat/year), and Enterprise custom (priority support, a dedicated success manager, on-site onboarding and training, and custom features and workflows); a free trial is available.
+- **Watch-out:** newer than the legacy pipe estimators; for deep, fitting-by-fitting pipe assemblies and decades-old PHCC/MCAA labor libraries, the specialist desktop tools below still go deeper. Quotr.ai's focus is AI takeoff of fixture counts and quantities, plus sourcing.
 ### 2. FastEST (FastPIPE) — Best dedicated plumbing/mechanical estimator
  
-[FastEST's FastPIPE](https://www.fastest-inc.com/) is a long-standing favorite among plumbing and mechanical estimators, built specifically for pipe takeoff. It ships with a material and pricing database reported at 150,000+ items across major manufacturers, plus MCAA and PHCC labor standards, and on-screen digitizer takeoff. If pipe-by-material, fitting-heavy takeoff is the core of your work, FastPIPE is purpose-built for it.
+[FastEST's FastPIPE](https://www.fastest-inc.com/) is a long-standing favorite among plumbing and mechanical estimators, built specifically for pipe takeoff. It includes a catalog of over 150,000 items from major piping manufacturers and on-screen digitizer takeoff, with FastEST's own labor rates; PHCC and MCAA labor rates can be added for an additional cost. If pipe-by-material, fitting-heavy takeoff is the core of your work, FastPIPE is purpose-built for it.
  
 - **Best for:** plumbing/mechanical contractors who want a dedicated, pipe-specific estimator with a deep material library.
-- **Pricing:** reported at $4,995 one-time (or $225/month) for the first application, with additional apps (FastDUCT, FastWRAP) at $2,495 / $93 per month ([Software Advice](https://www.softwareadvice.com/construction/fastpipe-profile/)). Confirm with FastEST.
-- **Watch-out:** desktop-rooted workflow; manual on-screen takeoff rather than automated AI detection.
+- **Pricing:** FastPIPE costs $4,995 one time to purchase, or $250 per month to lease, for the first application (as of December 2026), with each additional FastEST application (such as FastDUCT or FastWRAP) at $2,495 one time to purchase, or $105 per month to lease ([FastEST pricing](https://fastest-inc.com/Pricing); third-party profile: [Software Advice](https://www.softwareadvice.com/construction/fastpipe-profile/)). Confirm with FastEST.
+- **Watch-out:** desktop-rooted workflow; manual on-screen takeoff rather than automated AI detection (as of December 2026).
 ### 3. Trimble AutoBid Mechanical — Best for large commercial and industrial
  
-Part of Trimble's [Estimation MEP](https://www.trimble.com/) line, AutoBid Mechanical is built for larger plumbing and mechanical contractors bidding complex commercial and industrial work, with deep assemblies and integration into the broader Trimble construction ecosystem. It's a category standard at the high end.
+Part of Trimble's MEP estimating portfolio, alongside (but separate from) the web-based [Estimation MEP](https://www.trimble.com/), AutoBid Mechanical is built for larger plumbing and mechanical contractors bidding complex commercial and industrial work, with deep assemblies and a connection to the Trimble Construction One suite. Trimble describes it as the leading mechanical estimating software for commercial mechanical, piping and plumbing contractors.
  
 - **Best for:** larger plumbing/mechanical contractors on complex commercial and industrial projects.
-- **Pricing:** quote-based; third-party aggregators report Trimble Estimation MEP / AccuBid Pro starting around $3,000/year per seat and scaling up. Confirm with Trimble.
-- **Watch-out:** steeper learning curve and higher total cost of ownership; more than a small service shop needs.
-### 4. QuoteSoft (Trimble) — Best for flexible pipe and ductwork takeoff
+- **Pricing:** AutoBid Mechanical is quote-based through Trimble sales; for comparison, Trimble's cloud Estimation MEP Pro costs $1,950 per user per year in the United States. Confirm current pricing with the vendor (as of December 2026).
+- **Watch-out:** Trimble publishes no AutoBid Mechanical price, so ask its sales team for a quote and budget time for setup and training; it is built for commercial mechanical, piping and plumbing contractors rather than small service shops.
+### 4. QuoteSoft (ConstructConnect) — Best for flexible pipe and ductwork takeoff
  
-[QuoteSoft Pipe](https://www.trimble.com/), also a Trimble product, is a well-regarded plumbing and mechanical estimating tool known for flexible on-screen pipe and fitting takeoff and a maintainable item database. It's a strong middle option for shops that want pipe-specific depth without the full AutoBid footprint.
+[QuoteSoft Pipe](https://www.trimble.com/), a ConstructConnect product, is a plumbing and mechanical estimating tool with on-screen pipe and fitting takeoff and a customizable item database. It's a strong middle option for shops that want pipe-specific depth without the full AutoBid footprint.
  
 - **Best for:** plumbing/mechanical contractors wanting flexible, pipe-specific takeoff.
-- **Pricing:** quote-based; aggregators report QuoteSoft Pipe starting around $2,500+/year. Confirm with Trimble.
+- **Pricing:** quote-based; ConstructConnect does not publish a QuoteSoft Pipe price. Confirm current pricing with the vendor (as of December 2026).
 - **Watch-out:** desktop-lineage workflow; AI automation is limited compared with cloud-native platforms.
 ### 5. McCormick (Plumbing) — Best for service and small-to-mid commercial shops
  
 [McCormick Systems](https://www.mccormicksys.com/) has long served plumbing contractors, especially service and small-to-mid commercial shops, with a comprehensive assembly library, PHCC labor units, and supplier price feeds from major plumbing distributors. Flexible labor costing is its hallmark.
  
 - **Best for:** service plumbers and small-to-mid commercial shops that prioritize labor control.
-- **Pricing:** quote-based; aggregators report McCormick Plumbing starting around $1,500/year ([Software Connect](https://softwareconnect.com/roundups/best-plumbing-estimating-software/)). Confirm with McCormick.
+- **Pricing:** quote-based; confirm current pricing with McCormick.
 - **Watch-out:** traditional desktop workflow; lighter on automated AI symbol detection.
 ### 6. Wendes Mechanical — Best for multi-trade mechanical/plumbing shops
  
 [Wendes](https://www.wendes.com/) is a mechanical estimating system used by HVAC and plumbing shops that bid across trades, with sheet-metal and piping takeoff and an established labor and material database. A practical fit for multi-trade mechanical contractors.
  
 - **Best for:** multi-trade mechanical/plumbing contractors.
-- **Pricing:** quote-based; aggregators report around $2,200/year for plumbing-mechanical shops. Confirm with Wendes.
+- **Pricing:** quote-based; Wendes does not publish pricing, so ask for a quote and a trial. Confirm with Wendes.
 - **Watch-out:** desktop-based; interface and workflow are more traditional than cloud platforms.
 ## Plumbing estimating software comparison (2026)
  
 | Tool | Best for | Deployment | AI takeoff | Sourcing built in | Pricing model |
 |---|---|---|---|---|---|
-| **Quotr.ai** | AI takeoff + bidding + sourcing | Cloud | Yes — AI detection + confidence scores | Bring-your-own suppliers + factory-direct | Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr |
-| FastEST (FastPIPE) | Dedicated pipe takeoff | Desktop | On-screen (manual) | No | $4,995 one-time / $225/mo |
-| Trimble AutoBid Mechanical | Large commercial/industrial | Desktop | Assembly-assisted | Limited | Quote (~$3,000/yr/seat) |
-| QuoteSoft (Trimble) | Flexible pipe/duct takeoff | Desktop | On-screen (manual) | No | Quote (~$2,500+/yr) |
-| McCormick (Plumbing) | Service & small-mid commercial | Desktop | Limited | No | Quote (~$1,500+/yr) |
-| Wendes Mechanical | Multi-trade mechanical/plumbing | Desktop | Limited | No | Quote (~$2,200/yr) |
+| **Quotr.ai** | AI takeoff + bidding + sourcing | Cloud | Yes — AI detection | Bring-your-own suppliers + factory-direct | Lite $79.90/seat/mo or $828/seat/yr; Plus $299.90/seat/mo or $2,999/seat/yr |
+| FastEST (FastPIPE) | Dedicated pipe takeoff | Desktop | On-screen (manual) | No | $4,995 one-time / $250/mo (as of December 2026) |
+| Trimble AutoBid Mechanical | Large commercial/industrial | Desktop | Assembly-assisted | Limited | Quote (pricing through Trimble sales) |
+| QuoteSoft (ConstructConnect) | Flexible pipe/duct takeoff | Desktop | On-screen (manual) | No | Quote |
+| McCormick (Plumbing) | Service & small-mid commercial | Desktop | Limited | No | Quote |
+| Wendes Mechanical | Multi-trade mechanical/plumbing | Desktop | Limited | No | Quote (no published price; ask for a quote and a trial) |
  
-*Pricing for the legacy vendors is largely quote-based or third-party-reported; confirm with each vendor. Quotr.ai pricing is published on the [pricing page](https://quotr.ai/pricing).*
+*Pricing for the legacy vendors is largely quote-based; the FastPIPE prices come from FastEST's own pricing page; confirm with each vendor. Quotr.ai pricing is published on the [pricing page](https://quotr.ai/pricing).*
  
 ## How to choose the right plumbing estimating software
  
@@ -141,16 +141,16 @@ When you're ready to pressure-test the shortlist, [Is AI Takeoff Actually Accura
 ## Frequently asked questions
  
 ### What is the best plumbing estimating software in 2026?
-The best plumbing estimating software depends on your work mix, but the non-negotiables are consistent: pipe takeoff by material and size, fixture and fitting handling, customizable PHCC/MCAA labor units, current material pricing, and a way to test it on your own plans. Quotr.ai leads on AI takeoff speed and integrated sourcing, while FastPIPE, Trimble AutoBid, and McCormick remain strong pipe-specific choices.
+The best plumbing estimating software depends on your work mix, but the non-negotiables are consistent: pipe takeoff by material and size, fixture and fitting handling, customizable PHCC/MCAA labor units, current material pricing, and a way to test it on your own plans. Quotr.ai combines AI takeoff with estimating, bidding and sourcing in one workspace, while FastPIPE, Trimble AutoBid, and McCormick remain strong pipe-specific choices.
  
 ### How much does plumbing estimating software cost?
-Pricing ranges widely. Cloud platforms like Quotr.ai publish transparent per-seat rates from Lite at $79.90/seat/month ($828/seat/year), while dedicated desktop estimators run from roughly $1,500/year (McCormick) to $4,995 one-time (FastPIPE) and $3,000+/year per seat (Trimble). Always confirm current pricing directly with each vendor.
+Pricing ranges widely. Cloud platforms like Quotr.ai publish transparent per-seat rates from Lite at $79.90/seat/month ($828/seat/year), while dedicated estimators vary: FastPIPE costs $4,995 one time (as of December 2026), Trimble's cloud Estimation MEP Pro is $1,950 per user per year, and Trimble's desktop estimators are priced through its sales team. Always confirm current pricing directly with each vendor.
  
 ### Can AI do plumbing takeoff?
-Yes. AI takeoff reads plan sets and extracts fixtures, rooms, and symbols automatically, returning quantities with per-item confidence scores for review. On clean vector PDFs, tools like Quotr.ai reach 95–99% accuracy on counts in internal benchmarking. Pipe runs and fitting-level detail still benefit from estimator review, especially on schematic risers.
+Yes. AI takeoff reads plan sets and extracts fixtures, rooms, and symbols automatically. Quotr.ai's product and service pages state no takeoff accuracy percentage; your estimator reviews the output and adjusts where needed. Pipe runs and fitting-level detail still benefit from estimator review, especially on schematic risers.
  
 ### Does plumbing estimating software handle pipe takeoff by material?
-The dedicated estimators (FastPIPE, AutoBid, QuoteSoft) are built around pipe-by-material-and-size takeoff with fitting assemblies and PHCC/MCAA labor units. If pipe-heavy industrial work is your core business, confirm depth of pipe and fitting handling before buying — it's where these tools differentiate most.
+The dedicated estimators (FastPIPE, AutoBid, QuoteSoft) are built around pipe-by-material-and-size takeoff with fitting assemblies and support for PHCC/MCAA labor units (built into AutoBid; optional tables in QuoteSoft and an add-on in FastPIPE). If pipe-heavy industrial work is your core business, confirm depth of pipe and fitting handling before buying — it's where these tools differentiate most.
  
 ### What's the difference between plumbing estimating and takeoff software?
 Takeoff software extracts quantities — fixture counts and pipe measurements — from the drawings. Estimating software adds material pricing and labor calculation on top to produce a fully burdened bid. The best platforms combine both so a quantity change flows automatically through to material and labor cost.
@@ -159,7 +159,7 @@ Takeoff software extracts quantities — fixture counts and pipe measurements �
  
 The plumbing contractors pulling ahead in 2026 aren't the ones who replaced their estimators — they're the ones who freed their estimators from counting fixtures and measuring pipe so they can focus on labor strategy, scope, and the bids worth chasing. Any tool on this list can move you in that direction; the right one depends on your work mix, your deployment preference, and how much of the takeoff-to-buyout workflow you want in one product.
  
-If you want AI takeoff, integrated bidding, and material sourcing under one roof — with pricing you can see before you talk to sales — [start a free trial of Quotr.ai](https://quotr.ai/sign-up) or [talk to our team](https://quotr.ai/contact-us) and bring the hardest plumbing plan set you've got. The audit is the point. Developers and owner-side teams who want costs handed off entirely can use [Quotr.ai Service](https://quotr.ai/service).
+If you want AI takeoff, integrated bidding, and material sourcing under one roof — with pricing you can see before you talk to sales — [start a free trial of Quotr.ai](https://quotr.ai/sign-up) or [talk to our team](https://quotr.ai/contact-us) and bring the hardest plumbing plan set you've got. Test it on your own drawings before you buy. Developers and owner-side teams who want costs handed off entirely can use [Quotr.ai Service](https://quotr.ai/service).
  
 ## Related reading
  
@@ -173,11 +173,11 @@ If you want AI takeoff, integrated bidding, and material sourcing under one roof
 1. Plumbing-Heating-Cooling Contractors Association (PHCC) — labor unit standards. https://www.phccweb.org/
 2. Mechanical Contractors Association of America (MCAA) — labor estimating standards. https://www.mcaa.org/
 3. FastEST, Inc. — FastPIPE plumbing estimating software. https://www.fastest-inc.com/
-4. Software Advice — FastPIPE profile and pricing. https://www.softwareadvice.com/construction/fastpipe-profile/
+4. FastEST, Inc. — FastPIPE pricing. https://fastest-inc.com/Pricing (third-party profile: Software Advice, https://www.softwareadvice.com/construction/fastpipe-profile/)
 5. Software Connect — best plumbing estimating software roundup and pricing. https://softwareconnect.com/roundups/best-plumbing-estimating-software/
-6. Trimble — Estimation MEP / AutoBid / QuoteSoft. https://www.trimble.com/
+6. Trimble — Estimation MEP / AutoBid. https://www.trimble.com/ (QuoteSoft Pipe: ConstructConnect, https://www.constructconnect.com/products/quotesoft)
 7. McCormick Systems — plumbing estimating. https://www.mccormicksys.com/
 
 ---
-*Published on the Quotr.ai blog. Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in Berkeley, California.*
+*Published on the Quotr.ai blog. Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in the San Francisco Bay Area.*
  

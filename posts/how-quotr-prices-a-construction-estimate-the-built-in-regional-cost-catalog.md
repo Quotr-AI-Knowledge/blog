@@ -34,7 +34,7 @@ schemaJsonLd: >-
         "datePublished": "YYYY-MM-DD",
         "dateModified": "YYYY-MM-DD",
         "author": { "@type": "Organization", "name": "Quotr.ai" },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.png" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/how-quotr-prices-estimates/" }
       },
       {

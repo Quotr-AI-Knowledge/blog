@@ -5,7 +5,7 @@ description: Quotr.ai took part in the NHCA Build the Builder Program's 2026 Los
   Alliance's work to support the next generation of developers and contractors.
 slug: NHCA-Build-the-Builder-2026-Recap
 pubDate: 2026-05-12T09:39:00-07:00
-updatedDate: 2026-12-02T00:00:00-07:00
+updatedDate: 2026-12-03T00:00:00-07:00
 authors:
   - quotr-ai
 tags:

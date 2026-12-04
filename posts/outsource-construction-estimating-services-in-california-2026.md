@@ -30,7 +30,7 @@ schemaJsonLd: >-
         "description": "Outsource construction estimating services in California — the cost math, prevailing wage and Title 24 factors, regions served, and how a CA-based service works.",
         "image": "../images/posts/construction-estimating-services-california.jpg",
         "author": { "@type": "Person", "name": "Xian Li", "jobTitle": "Cost Estimator", "worksFor": { "@type": "Organization", "name": "Quotr.ai" } },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logos/quotr-logo.png" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "datePublished": "2026-08-29",
         "dateModified": "2026-08-29",
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/construction-estimating-services-california/" }

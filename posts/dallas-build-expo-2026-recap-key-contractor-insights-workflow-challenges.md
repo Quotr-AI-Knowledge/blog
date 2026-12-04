@@ -4,7 +4,7 @@ description: A full Dallas Build Expo 2026 recap covering contractor insights,
   speaker takeaways, and what’s changing in construction workflows.
 slug: dallas-build-expo-2026-recap
 pubDate: 2026-04-28T19:03:00-04:00
-updatedDate: 2026-07-24T19:48:54.021Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - quotr-ai
 tags:
@@ -24,7 +24,7 @@ postBannerImageAlt: Contractors interacting at Quotr.ai booth during Dallas Buil
 ---
 Authors: [Quotr.ai](../authors/quotr-ai.md)
 
-It was an experience for **Quotr.ai** to be at the Dallas Build Expo 2026.
+**Quotr.ai** was at the Dallas Build Expo 2026.
 
 After two days at the event, the recap comes down to one thing:
 
@@ -50,9 +50,9 @@ The **Dallas Build Expo** is a regional construction trade show focused on:
 
 The **2026** event included:
 
-* around 2,000–5,000 attendees  
-* over 250 exhibitors  
-* approximately 28–30 seminars and workshops  
+* an audience billed as thousands of industry buyers  
+* an exhibit floor billed at over 300 exhibitors  
+* free workshops and expert-led seminars  
 
 This is not a trend-focused conference.
 
@@ -92,9 +92,9 @@ These are not early-stage questions.
 
 ### 3. Estimating Is Breaking at the Workflow Level
 
-One of the most relevant sessions at the event was led by Saleh Mubarak, titled *“Optimize your construction cost estimates.”*
+One of the most relevant estimating sessions we saw focused on optimizing construction cost estimates.
 
-![Saleh Mubarak presenting construction cost estimates session Dallas Build Expo 2026](../images/posts/saleh-mubarak-construction-cost-estimates-dallas-build-expo-2026.jpg "Saleh Mubarak presenting construction cost estimates session Dallas Build Expo 2026")
+![Construction cost estimates session, Dallas Build Expo 2026](../images/posts/saleh-mubarak-construction-cost-estimates-dallas-build-expo-2026.jpg "Construction cost estimates session, Dallas Build Expo 2026")
 
 Based on the session and slides, three points stood out:
 
@@ -221,6 +221,6 @@ Explore:
 Or book a walkthrough:\
 [Schedule a demo](https://quotr.ai/book-demo)
 
-*Published on the Quotr.ai blog. Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*
+*Published on the Quotr.ai blog. Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in the San Francisco Bay Area.*
  
 ***

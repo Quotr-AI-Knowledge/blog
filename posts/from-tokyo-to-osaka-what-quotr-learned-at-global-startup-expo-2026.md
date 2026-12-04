@@ -4,7 +4,7 @@ description: Quotr's recap of Global Startup EXPO 2026 in Osaka, from a visit to
   in Tokyo to conversations about AI on real construction job sites.
 slug: from-tokyo-to-osaka-what-quotr-learned-at-global-startup-expo-2026
 pubDate: 2026-10-20T15:39:00-07:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - tianyi-zong
 tags:
@@ -26,9 +26,9 @@ schemaJsonLd: >-
         "description": "Quotr's recap of Global Startup EXPO 2026 in Osaka, from a visit to ANDPAD in Tokyo to conversations about AI on real construction job sites.",
         "image": "../images/posts/gse-2026-quotr-labs-booth.jpg",
         "datePublished": "2026-10-19",
-        "dateModified": "2026-12-02",
+        "dateModified": "2026-12-03",
         "author": { "@type": "Person", "name": "Tianyi Zong", "url": "https://quotr.ai/blog/authors/tianyi-zong/" },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/quort_static/svgs/logo.ec757e3b.svg" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/from-tokyo-to-osaka-what-quotr-learned-at-global-startup-expo-2026/" },
         "keywords": "Company & Events, Industry Events"
       }
@@ -44,7 +44,7 @@ category:
 ---
 Authors: [Tianyi Zong](../authors/tianyi-zong.md)
 
-Earlier this month, Quotr exhibited at [Global Startup EXPO 2026](https://global-startup-expo.com/en/) (GSE 2026) in Osaka. During the show we talked with visitors about AI on real construction job sites, and came home with a much clearer picture of where Japan's construction and infrastructure industry is heading.
+Earlier this month, Quotr exhibited at [Global Startup EXPO 2026](https://global-startup-expo.com/en/) (GSE 2026), held October 5–7 in Osaka's Umekita and Nakanoshima areas. During the show we talked with visitors about AI on real construction job sites, and came home with a much clearer picture of where Japan's construction and infrastructure industry is heading.
 
 ## First stop: ANDPAD in Tokyo
 
@@ -67,12 +67,13 @@ We were also glad to meet government officials whose job is to help new technolo
   <img src="../images/posts/gse-2026-booth-visitor.jpg" alt="A visitor at the Quotr Labs booth during Global Startup EXPO 2026." title="Another conversation at the Quotr Labs booth during Global Startup EXPO 2026." />
 </div>
 
-## With Berkeley SkyDeck
+## With JETRO and Berkeley SkyDeck
 
+JETRO selected us to exhibit at GSE 2026, and we are grateful for the introductions it made along the way.
 
 ![Two people at the Quotr Labs booth during Global Startup EXPO 2026.](../images/posts/gse-2026-jetro-booth.jpg "At the Quotr Labs booth during Global Startup EXPO 2026.")
 
-Quotr.ai was part of Batch 19 at Berkeley SkyDeck, UC Berkeley's startup accelerator, and we were also lucky to represent the SkyDeck alumni community at the show. A highlight was watching Caroline take the stage to share how the startup ecosystem works in the States, a reminder of how much the US and Japanese ecosystems can learn from each other.
+As part of Batch 19 at Berkeley SkyDeck, UC Berkeley's startup accelerator, we were also lucky to represent the SkyDeck alumni community at the show. A highlight was watching Caroline take the stage to share how the startup ecosystem works in the States, a reminder of how much the US and Japanese ecosystems can learn from each other.
 
 ![The Quotr and Berkeley SkyDeck group at the Quotr Labs booth.](../images/posts/gse-2026-skydeck-group.jpg "Quotr and Berkeley SkyDeck at the Quotr Labs booth during Global Startup EXPO 2026.")
 
@@ -91,6 +92,6 @@ These are exactly the kinds of problems where AI can earn its place, not as a no
 
 We left Japan energized. The appetite for practical, field-ready AI is real, and the people we met are ready to have serious conversations about it.
 
-Thank you to ANDPAD for a generous and open exchange, to Berkeley SkyDeck for the community behind us, and to everyone who stopped by the Quotr booth. We look forward to continuing these conversations and to coming back to Japan soon.
+Thank you to JETRO for selecting us, to ANDPAD for a generous and open exchange, to Berkeley SkyDeck for the community behind us, and to everyone who stopped by the Quotr booth. We look forward to continuing these conversations and to coming back to Japan soon.
 
 If you met us at GSE 2026, or want to talk about AI in construction, we would love to hear from you.

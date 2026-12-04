@@ -30,7 +30,7 @@ schemaJsonLd: >-
         "datePublished": "2026-05-19",
         "dateModified": "2026-07-22",
         "author": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/" },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/images/logo.png" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/quotr-ai-vs-planswift-ai-takeoff-procurement-comparison-2026/" }
       },
       {

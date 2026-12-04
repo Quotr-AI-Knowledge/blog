@@ -5,7 +5,7 @@ description: Don't let workflow gaps sink your margin. Discover the 12
   AI-native tools like Quotr.ai
 slug: construction-estimating-mistakes-to-avoid
 pubDate: 2026-05-07T18:19:00-04:00
-updatedDate: 2026-12-02T00:00:00-04:00
+updatedDate: 2026-12-03T00:00:00-04:00
 authors:
   - quotr-ai
 tags:

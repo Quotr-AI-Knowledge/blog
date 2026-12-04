@@ -7,7 +7,7 @@ description: A field-tested, step-by-step method for estimating electrical work
   replacing estimator judgment.
 slug: how-to-estimate-electrical-work-from-drawings-conduit-devices-labor
 pubDate: 2026-05-20T10:01:00-04:00
-updatedDate: 2026-12-02T00:00:00-04:00
+updatedDate: 2026-12-03T00:00:00-04:00
 authors:
   - quotr-ai
 tags:
@@ -80,7 +80,7 @@ Break the scope into manageable sections by floor, zone, or system. On a three-s
 
 ## Step 3 — Count Devices, Fixtures, and Equipment Systematically
 
-Counting symbols is the most basic — and most error-prone — step in electrical estimating. EC&M's takeoff guidance is to mark every symbol with a colored pencil or pen once it is counted, so each one is counted only once, and to keep the same takeoff sequence from job to job.
+Counting symbols is the most basic — and most error-prone — step in electrical estimating. *EC&M*'s takeoff guidance is to mark every symbol with a colored pencil or pen once it is counted, so each one is counted only once, and to keep the same takeoff sequence from job to job.
 
 A reliable counting order looks like this:
 
@@ -99,7 +99,7 @@ Trace every counted symbol with a consistent color so you can verify your count 
 
 Conduit and wire represent the single largest material cost on most electrical projects, which makes accurate measurement non-negotiable.
 
-The standard sequence for measuring branch circuit wiring, as documented by *EC&M*'s long-running estimating guidance, is to take off 2-wire circuits first, then 3-wire circuits, then 4-wire circuits. Trace each measured circuit with a distinct color — yellow for 2-wire, blue for 3-wire, and so on. Consistency is what makes the takeoff reviewable later.
+*EC&M*'s estimating guidance is to take off 2-wire branch circuits first, then 3-wire circuits, then 4-wire circuits. Trace each measured circuit with a distinct color — yellow for 2-wire, blue for 3-wire, and so on. Consistency is what makes the takeoff reviewable later.
 
 For conduit specifically, the run length is not just the straight-line distance between two points. The full calculation is:
 
@@ -107,7 +107,7 @@ For conduit specifically, the run length is not just the straight-line distance 
 Conduit length = (Point A to Point B horizontal distance)
                + (Vertical rises)
                + (Horizontal offsets)
-               + (Bend allowances — approx. 5 in per 90° bend on 1/2" EMT, 6 in on 3/4", 8 in on 1")
+               + (Bend allowances for each 90° bend)
                + (Waste factor)
 ```
 
@@ -161,11 +161,11 @@ For a wider view on how to structure pricing and proposals, see our guide on [ho
 
 ## How AI Construction Takeoff Changes the Electrical Estimating Workflow
 
-The manual method described above is the proven foundation. It is also a slow process that ties up senior estimator time — most of it spent counting symbols and measuring runs.
+The manual method described above is the proven foundation. It is also, on a midsize commercial project, a slow process that ties up senior estimator time — most of it spent counting symbols and measuring runs.
 
 This is exactly the work that AI-powered takeoff is built to compress. Modern AI takeoff platforms detect electrical symbols across an entire plan set automatically — once an estimator identifies a fixture symbol or device tag, the system finds and counts every instance across every sheet in the project. Conduit and feeder runs can be measured digitally with linear measurement tools that follow the path of the run on screen rather than requiring a physical scale wheel.
 
-The estimator's role shifts from quantity technician to scope reviewer and judgment expert — validating ambiguous detections, interpreting scope notes, and pricing risk. For a documented case study on how this plays out in a real subcontractor's workflow, see [how RL Electric cut estimating time with AI-powered takeoffs](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/). Quotr.ai's homepage quotes RL Electric, a Quotr.ai customer: "Takeoffs that used to take us 20 hours can now be completed in just 1–2 hours with Quotr.ai."
+The estimator's role shifts from quantity technician to scope reviewer and judgment expert — validating ambiguous detections, interpreting scope notes, and pricing risk. Quotr.ai's homepage quotes RL Electric, a Quotr.ai customer: "Takeoffs that used to take us 20 hours can now be completed in just 1–2 hours with Quotr.ai." ([how RL Electric cut estimating time with AI-powered takeoffs](https://quotr.ai/blog/how-rl-electric-cut-estimating-time-with-ai-powered-takeoffs/))
 
 A realistic AI takeoff workflow for an electrical estimator looks like this:
 
@@ -213,5 +213,5 @@ For electrical contractors who want to compress takeoff time without losing the 
 - National Electrical Contractors Association — *NECA Manual of Labor Units*
 - *EC&M Magazine* — "Estimating Basics: The Takeoff"
 - Construction Specifications Institute — MasterFormat Division 26 (Electrical)
-- ELECTRI International research (labor share of electrical contract budgets); Gardner Bender, Hand Bender How-To Guide (EMT bend deducts)
-- Quotr.ai internal research and case studies, 2026
+- ELECTRI International research (labor share of electrical contract budgets)
+- Quotr.ai homepage — customer testimonial from RL Electric

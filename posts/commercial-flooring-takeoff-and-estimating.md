@@ -5,7 +5,7 @@ description: "A practical commercial flooring takeoff workflow: index the
   scope before you bid."
 slug: commercial-flooring-takeoff/
 pubDate: 2026-11-19T18:04:00-05:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - lvping-yang
 tags:
@@ -30,9 +30,9 @@ schemaJsonLd: >-
         "description": "A practical commercial flooring takeoff workflow: index the drawings, trace real boundaries, price substrate and edge work, and check scope before you bid.",
         "image": "https://quotr.ai/blog/commercial-flooring-takeoff/og-image.png",
         "datePublished": "YYYY-MM-DD",
-        "dateModified": "2026-12-02",
+        "dateModified": "2026-12-03",
         "author": { "@type": "Person", "name": "Siya Liang", "jobTitle": "Cost Estimator", "url": "https://quotr.ai/blog/authors/siya-liang/" },
-        "publisher": { "@type": "Organization", "name": "Quotr", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.png" } },
+        "publisher": { "@type": "Organization", "name": "Quotr", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/commercial-flooring-takeoff/" }
       },
       {

@@ -5,7 +5,7 @@ description: What is construction procurement? Clear definition, delivery
   changing it in 2026.
 slug: What-Is-Construction-Procurement-2026-Guide
 pubDate: 2026-07-07T12:05:00-07:00
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - quotr-ai
 tags:
@@ -116,7 +116,7 @@ The owner or GC negotiates directly with a preferred contractor or supplier with
 Award goes to the bid that offers the best combination of price and qualifications — not necessarily the low number. Common on public projects that have moved away from pure low-bid selection.
 
 **Direct purchase / factory-direct**
-The GC or sub bypasses the traditional supply chain and sources materials directly from the manufacturer or a direct procurement platform. Can reduce material costs significantly on high-volume trades, but requires more purchasing sophistication and lead time management.
+The GC or sub bypasses the traditional supply chain and sources materials directly from the manufacturer or a direct procurement platform. Can lower material costs on some purchases, but requires more purchasing sophistication and lead time management.
 
 - - -
 
@@ -131,7 +131,7 @@ The estimate used budgetary pricing; the actual buyout came in higher. This is t
 A trade scope was bought out, but inclusions and exclusions weren't leveled carefully. The sub shows up thinking certain work is out of scope; the GC thinks it's in. The dispute that follows is expensive for everyone.
 
 **Long-lead item misses**
-A critical piece of equipment — a transformer, an elevator, a custom curtainwall system — wasn't ordered early enough. The project is ready to install it; the lead time on a pad-mount transformer alone now runs 40 to 65 weeks. Schedule delay follows.
+A critical piece of equipment — a transformer, an elevator, a custom curtainwall system — wasn't ordered early enough. The project is ready to install it; the lead time on a pad-mount transformer alone runs 40 to 65 weeks in 2026, according to Terrapin Construction Group. Schedule delay follows.
 
 **Poor supplier relationship management**
 Procurement done entirely on spot-buy terms — no preferred suppliers, no volume leverage, no advance pricing agreements — leaves contractors paying market rate on every purchase and getting deprioritized when materials are tight.

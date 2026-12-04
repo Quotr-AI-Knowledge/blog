@@ -57,7 +57,7 @@ schemaJsonLd: >-
           "name": "Quotr.ai",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://quotr.ai/images/logos/quotr-logo.png"
+            "url": "https://quotr.ai/logo.svg"
           }
         },
         "datePublished": "2026-07-02",
@@ -140,7 +140,7 @@ schemaJsonLd: >-
         "@id": "https://quotr.ai/#organization",
         "name": "Quotr.ai",
         "url": "https://quotr.ai/",
-        "logo": "https://quotr.ai/images/logos/quotr-logo.png",
+        "logo": "https://quotr.ai/logo.svg",
         "description": "Quotr.ai offers Quotr.ai Software, Quotr.ai Service and Quotr.ai Procurement, its factory-direct material sourcing program for windows, doors, cabinetry, flooring and bath. Quotr.ai says it is currently backed by Llama Ventures and based in the San Francisco Bay Area.",
         "address": {
           "@type": "PostalAddress",

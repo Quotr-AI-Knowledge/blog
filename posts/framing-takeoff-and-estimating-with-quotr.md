@@ -5,7 +5,7 @@ description: A practical guide for wood framing contractors, framing
   scope, price materials and labor, and deliver bids.
 slug: framing-takeoff-and-estimating-with-quotr
 pubDate: 2026-10-29T08:58:00-05:00
-updatedDate: 2026-10-29T13:58:11.875Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - ruishan-gao
 tags:
@@ -30,16 +30,16 @@ schemaJsonLd: >-
         "description": "A practical guide for wood framing contractors, framing subcontractors, and estimators using Quotr.ai to read drawings, quantify scope, price materials and labor, and deliver bids.",
         "image": "../images/posts/framing-takeoff-and-estimating-with-quotr.jpg",
         "datePublished": "2026-10-16",
-        "dateModified": "2026-10-16",
+        "dateModified": "2026-12-03",
         "author": { "@type": "Person", "name": "Ruishan Gao", "url": "https://quotr.ai/blog/authors/ruishan-gao/" },
-        "publisher": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/quort_static/svgs/logo.ec757e3b.svg" } },
+        "publisher": { "@type": "Organization", "name": "Quotr.ai", "url": "https://quotr.ai/", "logo": { "@type": "ImageObject", "url": "https://quotr.ai/logo.svg" } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://quotr.ai/blog/framing-takeoff-and-estimating-with-quotr/" },
         "keywords": "Framing, Takeoff, Estimating, How-to"
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "Which Quotr.ai tools are used for framing takeoff?", "acceptedAnswer": { "@type": "Answer", "text": "Line, Area, and Count measure linear components, areas, and individual units. Symbol Detection helps identify consistent symbols. The Quotr.ai Agent supports drawing interpretation, scope organization, and estimate item preparation; the estimator verifies the details and final quantities." } },
+          { "@type": "Question", "name": "Which Quotr.ai tools are used for framing takeoff?", "acceptedAnswer": { "@type": "Answer", "text": "In Quotr.ai, AI counts symbols, measures lengths, and calculates areas across the plan set, and the Quotr AI Agent reads your plans and answers questions about symbol counts, room dimensions, and openings; every extracted quantity stays editable, so the estimator verifies the final quantities." } },
           { "@type": "Question", "name": "Which wall framing items are commonly missed?", "acceptedAnswer": { "@type": "Answer", "text": "Opening reinforcement, corners, variable-length gable studs, blocking, and connectors can all be overlooked. For shear walls, check sheathing, closer nail spacing, and anchorage as well. Link each wall type to an appropriate Assembly and list special details separately to include this work in the estimate." } },
           { "@type": "Question", "name": "How should truss quantities and supply responsibilities be handled?", "acceptedAnswer": { "@type": "Answer", "text": "Count truss types and quantities from the Truss Layout without recounting their internal components. Check bracing, blocking, hurricane ties, and roof sheathing separately as required. Where the client supplies the trusses, define the installation, lifting, and associated work covered by the subcontract." } },
           { "@type": "Question", "name": "How is the contractor's pricing database used?", "acceptedAnswer": { "@type": "Answer", "text": "Import the pricing template into Quotr.ai, verify specifications, units, and included scope, then link the appropriate Items or Assemblies. Identify whether materials, labor, waste, and equipment are included in each cost item to prevent omissions and duplication." } }
@@ -62,7 +62,7 @@ A complete framing bid covers exterior walls, interior walls, floors, roofs, sta
 
 In a manual workflow, estimators repeatedly cross-check structural notes, plans, and details, build component lists, and then organize quantities, material prices, and labor costs separately. When a revision adds a door opening, changes a wall height, or modifies the roof structure, the affected quantities and costs must be checked again. Repeated drawing searches, data entry, and updates take time away from reviewing complex connections.
 
-Quotr.ai brings these tasks into one project workflow. The Quotr.ai Agent helps interpret drawing requirements and organize a scope checklist. Estimators use Count, Line, and Area to measure quantities by category, then link them to Items and Assemblies in the pricing database. Standard walls can use suitable recurring assemblies, while special details are estimated separately. Once reviewed, the estimate can be used to generate a Proposal. Reducing repeated entry and bid preparation helps teams respond faster and spend more time checking construction details, pricing, and supply responsibilities.
+Quotr.ai brings these tasks into one project workflow. The Quotr.ai Agent answers questions about drawing and spec requirements and can summarize the scope and material list for a trade. Estimators count symbols and measure lengths and areas on the drawing, then link those quantities to estimate items from the pricing database. Standard walls can use suitable recurring assemblies, while special details are estimated separately. Once reviewed, the estimate can be used to generate a Proposal. Reducing repeated entry and bid preparation helps teams respond faster and spend more time checking construction details, pricing, and supply responsibilities.
 
 This guide focuses on wood framing and explains how to turn drawing requirements into quantities and cost items in Quotr.ai while preserving the connection between takeoff, materials, and labor.
 
@@ -74,7 +74,7 @@ Review the General Notes and Structural Notes for lumber species and grades, suc
 
 Next, review the Floor Framing Plan, Roof Framing Plan, Structural Details and Sections, Header, Beam, Post, and Shear Wall schedules, and the Truss Layout. Member ply counts, opening support, and fastening details change both material quantities and installation hours. Confirm at this stage whether the roof uses site-built rafters or prefabricated roof trusses.
 
-A useful request to the Quotr.ai Agent is: "Summarize the stud sizes and spacing, floor and roof framing systems, sheathing thicknesses, shear wall requirements, and connector models, and prepare a framing Scope Checklist." Use that checklist to cross-check the original drawings and record unclear details or conflicting notes for clarification.
+A useful request to the Quotr.ai Agent is: "Summarize the stud sizes and spacing, floor and roof framing systems, sheathing thicknesses, shear wall requirements, and connector models for the framing scope." Use that summary to cross-check the original drawings and record unclear details or conflicting notes for clarification.
 
 Confirm the scope boundaries as well: who supplies the trusses; whether installation, lifting, and bracing are included; whether sheathing is part of the subcontract; how stair substrates are separated from Finish Carpentry; and whether another trade installs the anchor bolts. Record these decisions in Quotr.ai and in the proposal so the measured quantities match the contractual responsibilities.
 
@@ -104,7 +104,7 @@ Typical interior partitions do not have the same exterior sheathing and PT plate
 
 ### Floor framing
 
-**Floor framing includes joists, I-joists or open-web trusses, rim joists or rim boards, beams or girders, posts, ledgers, blocking, bridging, subfloor, and joist hangers.** In Quotr.ai, measure the bearing line along the direction in which members are spaced, then use the on-center spacing to estimate the member count. Determine each member length from its span and bearing requirements. For complex layouts or varying spans, measure individual members with Line.
+**Floor framing includes joists, I-joists or open-web trusses, rim joists or rim boards, beams or girders, posts, ledgers, blocking, bridging, subfloor, and joist hangers.** In Quotr.ai, measure the bearing line along the direction in which members are spaced, then use the on-center spacing to estimate the member count. Determine each member length from its span and bearing requirements. For complex layouts or varying spans, measure individual member lengths.
 
 Measure rim joists and rim boards along the actual floor edges they close. List stair openings, cantilevers, double joists, header and trimmer joists, and intermediate supports separately. Count joist hangers at the actual connections. Measure subfloor by area, retaining panel thickness and installation requirements, and include blocking, bridging, fasteners, and adhesive in the relevant estimate items. For floor trusses, confirm whether the price includes supply and installation or installation labor only.
 
@@ -116,7 +116,7 @@ Measure rim joists and rim boards along the actual floor edges they close. List 
 
 **First, distinguish a rafter roof from a roof truss system.** Site-built roof framing may include rafters, ceiling joists, ridge beams or ridge boards, hip rafters, valley rafters, jack rafters, collar ties, purlins, and blocking. For prefabricated trusses, count types and quantities from the Truss Layout, then check gable end trusses, girder trusses, bracing, and connectors. Do not count components already included within a truss again. For a multi-ply girder truss, establish whether pricing is per ply or per complete assembly.
 
-Measure roof decking by its actual sloped surface area. After measuring the horizontal projection of each roof plane with Area in Quotr.ai, record its pitch and apply the appropriate slope factor. A 6:12 pitch, for example, has a factor of approximately 1.118: a regular roof plane with a 1,000 SF horizontal projection has about 1,118 SF of surface area before applicable waste. Treat different pitches separately.
+Measure roof decking by its actual sloped surface area. After measuring the horizontal projection of each roof plane in Quotr.ai, record its pitch and apply the appropriate slope factor. A 6:12 pitch, for example, has a factor of approximately 1.118: a regular roof plane with a 1,000 SF horizontal projection has about 1,118 SF of surface area before applicable waste. Treat different pitches separately.
 
 Use the actual sloped length of rafters, including the overhang. Calculate hip and valley lengths from their own geometry. Check the details for eaves, fascia and subfascia, purlin braces, hurricane ties, and eave blocking. Organizing roof systems and pitches separately in Quotr.ai helps reduce duplication and omissions.
 
@@ -140,7 +140,7 @@ Stair opening reinforcement may appear on both floor framing and stair drawings.
 
 For recurring construction, blocking quantities can be included in an Assembly using wall lengths, joist counts, and the specified layout. Measure shear wall areas, unusual long spans, concentrated load connections, and special backing separately from the details. Count hardware and connectors by model, including joist hangers, hurricane or rafter ties, post bases, post caps, hold-downs, straps, anchor bolts, washers, and shear transfer clips. Retain the specified connector models and verify actual connection counts, particularly where seismic or wind requirements are higher.
 
-Quotr.ai's Count and Symbol Detection tools can assist with categorized counts. The estimator then checks the number of pieces at each connection, required fasteners, and installation configuration. Connectors can be separate Items or part of a connection Assembly, but the estimate must include both materials and installation labor. Estimate structural nails, screws, and adhesive using the Nailing Schedule, package units, or verified usage factors.
+Quotr.ai's AI symbol detection can count symbols across the plan set, and every extracted quantity stays editable. The estimator then checks the number of pieces at each connection, required fasteners, and installation configuration. Connectors can be separate Items or part of a connection Assembly, but the estimate must include both materials and installation labor. Estimate structural nails, screws, and adhesive using the Nailing Schedule, package units, or verified usage factors.
 
 ![Connector and anchorage detail showing hangers, ties, and hold-downs.](../images/posts/framing-takeoff-connectors.png "Connector and anchorage detail showing hangers, ties, and hold-downs.")
 
@@ -152,35 +152,35 @@ Quotr.ai's Count and Symbol Detection tools can assist with categorized counts. 
 
 Framing is well suited to Assemblies for recurring construction. A "2×6 Wall @ 16 in. O.C." Assembly, for example, can include common studs, bottom plates, top plates, blocking, framing nails, and associated labor, linked to wall quantities in LF or SF. Define its reference wall height, lumber grade, spacing, top plate configuration, and included scope. A 9-ft wall and a 12-ft wall cannot use the same unit quantities without adjustment. State whether sheathing, opening reinforcement, and special connectors are included.
 
-The Quotr.ai Agent can use drawing information to help prepare priced Items and Assemblies and add them to Estimation. After checking specifications, units, quantity relationships, and price sources, the estimator links the measured quantities. Where a valid quote is unavailable, compare local material and labor prices and confirm that the region, specification, and pricing date are appropriate.
+The Quotr.ai Agent can use drawing information to help create assemblies and items for your estimate, which you review. After checking specifications, units, quantity relationships, and price sources, the estimator links the measured quantities. Where a valid quote is unavailable, compare local material and labor prices and confirm that the region, specification, and pricing date are appropriate.
 
-Set waste by material category. For lumber and sheathing, 5% to 10% can serve as an initial allowance; irregular roof panels may require more, such as 15%. Confirm the final allowance using stock lengths, panel layouts, cutting requirements, and historical project data. A 4×8-ft panel covers 32 SF; add applicable waste and round up to whole panels for purchasing. Do not add waste again if it is already included in the Assembly or unit price.
+Set waste by material category. For lumber and sheathing, start from the waste allowance your own past jobs support, and carry more for irregular roof panels with many cuts. Confirm the final allowance using stock lengths, panel layouts, cutting requirements, and historical project data. A 4×8-ft panel covers 32 SF; add applicable waste and round up to whole panels for purchasing. Do not add waste again if it is already included in the Assembly or unit price.
 
 Set labor by installation activity and site conditions, using hours per LF, SF, or EA multiplied by a fully burdened labor rate. Tall walls, closer nail spacing, complex roofs, handling materials between floors, and truss lifting should be reflected in the applicable cost items. The final bid also includes equipment, subcontracted work, overhead, and profit. Avoid duplicating costs for client-supplied materials or costs already included in the unit price.
 
-## What this workflow looks like on a real bid
+## What this workflow looks like on an example bid
 
-A two-story wood framing residence provides a practical example. The project documents contain 63 architectural sheets and 32 structural sheets, with a 12-page marked takeoff. Both drawing sets cover multiple elevation schemes and optional details. Work begins by confirming the selected scheme, then covering walls, floors, roofs, stairs, and shear walls so different alternatives are not mixed into one bid.
+A two-story wood framing residence provides a practical example. The project documents include both architectural and structural sheets, with a marked takeoff. Both drawing sets cover multiple elevation schemes and optional details. Work begins by confirming the selected scheme, then covering walls, floors, roofs, stairs, and shear walls so different alternatives are not mixed into one bid.
 
-In Quotr.ai, upload the architectural and structural drawings, verify revisions and scales, and use the Quotr.ai Agent to help organize General Notes, Floor and Roof Framing Plans, the Header Schedule, and shear wall details. Architectural drawings provide wall lines, openings, and pitches; structural drawings add sizes, spacing, and bearing requirements. This reduces page-by-page searches and separate checklist preparation, giving the takeoff a defined scope from the start.
+In Quotr.ai, upload the architectural and structural drawings, verify revisions and scales, and use the Quotr.ai Agent to help organize General Notes, Floor and Roof Framing Plans, the Header Schedule, and shear wall details. Architectural drawings provide wall lines, openings, and pitches; structural drawings add sizes, spacing, and bearing requirements. This reduces page-by-page searches and gives the takeoff a defined scope from the start.
 
-Use Line to group walls by floor, interior or exterior location, and 2×4 or 2×6 size, with headers listed separately. Measured second-floor quantities are 171.6 LF of 2×6 exterior wall, 180.9 LF of 2×4 interior wall, and 28.6 LF of 2×6 interior wall; LF means linear feet. Calculate component quantities using wall heights, the structural notes' 24-in. O.C. requirements, and exceptions shown for specific locations. Check opening supports against the Header Schedule. Quotr.ai displays each category directly on the drawings, allowing reviewers to locate individual wall segments with less manual indexing.
+Measure wall lengths and group walls by floor, interior or exterior location, and 2×4 or 2×6 size, with headers listed separately. Wall quantities are measured in linear feet (LF), separated by floor and wall type. Calculate component quantities using wall heights, the structural notes' 24-in. O.C. requirements, and exceptions shown for specific locations. Check opening supports against the Header Schedule. Quotr.ai links takeoff line items to editable markups on the drawing, so takeoff and pricing stay tied together.
 
 ![Second-floor plan in Quotr.ai with wall types color-coded by size and location.](../images/posts/framing-takeoff-second-floor-walls.png "Second-floor plan in Quotr.ai with wall types color-coded by size and location.")
 
-**Figure 6:** *Second-floor wall takeoff in Quotr.ai. Use Line to color-code wall types and sizes, with wall lengths and headers summarized separately. Drawing locations support component calculations and bid review.*
+**Figure 6:** *Second-floor wall takeoff in Quotr.ai. Color-code wall types and sizes, with wall lengths and headers summarized separately. Drawing locations support component calculations and bid review.*
 
-Next, check the engineered wood joists, LVL beams and headers, and posts on the structural plans. Organize the takeoff by size, length, and ply count. Use Area to measure subfloor zones: the measured second-floor area is 1,579.9 SF, and the stair landing is 63.8 SF; SF means square feet. Record rim boards, landing beams, and ledgers separately. Keeping member quantities associated with their decking areas makes it easier to link materials and installation labor individually.
+Next, check the engineered wood joists, LVL beams and headers, and posts on the structural plans. Organize the takeoff by size, length, and ply count. Measure subfloor zones, such as the second-floor area and the stair landing, in square feet (SF). Record rim boards, landing beams, and ledgers separately. Keeping member quantities associated with their decking areas makes it easier to link materials and installation labor individually.
 
-Group roof measurements by location and pitch. The main-roof 5:12 and 8:12 measurement items report 1,378.5 SF and 285.3 SF, respectively, with the garage, porch, and other roof areas listed separately. Before pricing Roof Deck, confirm each item's slope-conversion status, then apply the appropriate waste allowance. Check the structural layout alongside the areas: the takeoff lists 19 EA of Common Roof Trusses, where EA denotes individual units. Gable end trusses, girder trusses, and overframing still require separate checks against the structural plans. Color-coded zones and quantity summaries make reviewing multiple pitches more straightforward.
+Group roof measurements by location and pitch. Roof areas are measured in square feet (SF) for each roof pitch, with the garage, porch, and other roof areas listed separately. Before pricing Roof Deck, confirm each item's slope-conversion status, then apply the appropriate waste allowance. Check the structural layout alongside the areas: the takeoff counts common roof trusses as individual units (EA). Gable end trusses, girder trusses, and overframing still require separate checks against the structural plans. Color-coded zones and quantity summaries make reviewing multiple pitches more straightforward.
 
 ![Roof plan in Quotr.ai with sheathing areas colored by location and pitch.](../images/posts/framing-takeoff-roof-areas.png "Roof plan in Quotr.ai with sheathing areas colored by location and pitch.")
 
-**Figure 7:** *Roof area takeoff in Quotr.ai. Use Area to create measurement items by roof location and pitch, with colors tied to each area. Confirm slope conversion and waste before linking Roof Deck cost items.*
+**Figure 7:** *Roof area takeoff in Quotr.ai. Create area measurement items by roof location and pitch, with colors tied to each area. Confirm slope conversion and waste before linking Roof Deck cost items.*
 
-For pricing, link these quantities to Items or Assemblies in the contractor's pricing database. Configure wall assemblies for the actual heights, stud spacing, and plate layers; price engineered wood beams, opening reinforcement, sheathing, and connectors by specification. The Quotr.ai Agent can help prepare Estimation entries, while the estimator verifies price sources, units, waste, and labor before linking quantities. The measured takeoff then becomes a direct pricing basis, reducing the need to re-enter quantities in a separate pricing sheet.
+For pricing, link these quantities to Items or Assemblies in the contractor's pricing database. Configure wall assemblies for the actual heights, stud spacing, and plate layers; price engineered wood beams, opening reinforcement, sheathing, and connectors by specification. The Quotr.ai Agent can help create assemblies and items for your estimate, which you review, while the estimator verifies price sources, units, waste, and labor before linking quantities. The measured takeoff then becomes a direct pricing basis, reducing the need to re-enter quantities in a separate pricing sheet.
 
-Before delivery, follow the Quotr.ai markups to check gable end sheathing, eave and rake subfascia, blocking, shear walls, and anchorage. The takeoff includes 136.8 LF of S-1 shear wall and 8 EA of STHD14/RJ hold-downs. These items require checks of panel requirements, nail spacing, and installation configuration; ordinary wall-length allowances alone do not cover them. The marked takeoff contains two summary pages and ten measured sheets, providing traceable quantity support. Once pricing and supply responsibilities are reviewed, the same estimate can generate a Proposal and be delivered with marked drawings and quantity records.
+Before delivery, follow the Quotr.ai markups to check gable end sheathing, eave and rake subfascia, blocking, shear walls, and anchorage. The takeoff counts shear wall in linear feet (LF) and hold-downs as individual units (EA). These items require checks of panel requirements, nail spacing, and installation configuration; ordinary wall-length allowances alone do not cover them. The marked takeoff pairs summary pages with measured sheets, providing traceable quantity support. Once pricing and supply responsibilities are reviewed, the same estimate can generate a Proposal and be delivered with marked drawings and quantity records.
 
 ## Review and deliverables
 
@@ -188,13 +188,13 @@ Before delivery, follow the Quotr.ai markups to check gable end sheathing, eave 
 
 A targeted Quotr.ai Agent request might be: "Check the framing scope list for gable walls, overhangs, blocking, connectors, and truss installation, and identify items that need verification against the details." The estimator then checks the original drawings and cost items to make the final assessment. Pricing review should also confirm unit conversions, waste, labor, and supply responsibilities, and check for duplication between Assemblies and separate Items.
 
-Quotr.ai can generate a Proposal from the completed estimate and export marked drawings and quantity records. State the material and installation scope, client-supplied items, truss responsibilities, sheathing scope, Finish Carpentry exclusions, and unresolved conditions in the proposal. A complete package allows the general contractor to understand the scope and the framing contractor to explain the quantity and pricing basis.
+Quotr.ai can generate a Proposal from the completed estimate and export takeoff data or marked-up plan PDFs. State the material and installation scope, client-supplied items, truss responsibilities, sheathing scope, Finish Carpentry exclusions, and unresolved conditions in the proposal. A complete package allows the general contractor to understand the scope and the framing contractor to explain the quantity and pricing basis.
 
 ## Frequently asked questions
 
 ### Which Quotr.ai tools are used for framing takeoff?
 
-Line, Area, and Count measure linear components, areas, and individual units. Symbol Detection helps identify consistent symbols. The Quotr.ai Agent supports drawing interpretation, scope organization, and estimate item preparation; the estimator verifies the details and final quantities.
+In Quotr.ai, AI counts symbols, measures lengths, and calculates areas across the plan set, and the Quotr AI Agent reads your plans and answers questions about symbol counts, room dimensions, and openings; every extracted quantity stays editable, so the estimator verifies the final quantities.
 
 ### Which wall framing items are commonly missed?
 
@@ -212,7 +212,7 @@ Import the pricing template into Quotr.ai, verify specifications, units, and inc
 
 ## References
 
-[1] International Code Council (ICC). [2018 International Residential Code (IRC), R602.3 Design and Construction](https://codes.iccsafe.org/s/IRC2018P4/chapter-6-wall-construction/IRC2018P4-Ch06-SecR602.3). 2018. Reference for wood wall framing, opening details, and the Nailing Schedule.
+[1] International Code Council (ICC). [2018 International Residential Code (IRC), R602.3 Design and Construction](https://codes.iccsafe.org/s/IRC2018P4/chapter-6-wall-construction/IRC2018P4-Ch06-SecR602.3). 2018. Reference for wood-frame exterior wall design and construction and the Table R602.3(1) fastening schedule.
 
 [2] American Wood Council (AWC). [2018 Wood Frame Construction Manual (WFCM) for One- and Two-Family Dwellings](https://awc.org/resources/2018-wfcm/). 2018. Reference for wall, floor, roof, and connection requirements.
 

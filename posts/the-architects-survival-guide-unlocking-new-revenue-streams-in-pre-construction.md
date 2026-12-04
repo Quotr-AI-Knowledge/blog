@@ -5,7 +5,7 @@ description: How AI-powered pre-construction services are helping architecture
   firms capture new revenue, eliminate value engineering surprises, and position
   themselves as strategic project leaders in 2026.
 pubDate: 2026-04-14T14:07:00-07:00
-updatedDate: 2026-07-24T19:38:09.766Z
+updatedDate: 2026-12-03T00:00:00.000Z
 authors:
   - quotr-ai
 tags:
@@ -29,7 +29,7 @@ postBannerImageAlt: Architect desk with samples; laptop shows Quotr.ai plan plus
 ---
 Authors: [Quotr.ai](../authors/quotr-ai.md)
 
-*Insights from the [AIA East Bay webinar featuring Hanyang Liu, Co-Founder & CEO of Quotr.ai](https://www.youtube.com/watch?v=0Y15UbLBMOk) — March 26, 2026*
+*Insights from the [AIA East Bay webinar featuring Hanyang Liu, CEO of Quotr.ai](https://www.youtube.com/watch?v=0Y15UbLBMOk)*
 
 - - -
 
@@ -45,7 +45,7 @@ Fees are compressed on every project type. Clients demand cost certainty earlier
 
 The architects who will own the next decade are not waiting for the market to correct this dynamic. They are restructuring how they participate in the value chain altogether.
 
-This post draws from an [AIA East Bay webinar presented by Hanyang Liu, Co-Founder & CEO of Quotr.ai](https://www.youtube.com/watch?v=0Y15UbLBMOk), on March 26, 2026 — a session that delivered a clear, tactical argument: moving into pre-construction services is not optional innovation. For architecture firms in 2026, it is a survival imperative.
+This post draws from an [AIA East Bay webinar presented by Hanyang Liu, CEO of Quotr.ai](https://www.youtube.com/watch?v=0Y15UbLBMOk) — a session that delivered a clear, tactical argument: moving into pre-construction services is not optional innovation. For architecture firms in 2026, it is a survival imperative.
 
 - - -
 
@@ -81,7 +81,7 @@ Material price volatility is real and consequential. Steel, concrete, envelope s
 
 Without real-time cost data embedded in the design phase, architects are designing blind. They produce well-coordinated drawings based on historical cost assumptions that may be meaningfully wrong by bid day. When bids come in over budget, the default contractor response is VE — and the architect absorbs the reputational and relational cost of a design that could not be built as intended.
 
-AI-powered tools like [Quotr.ai](https://quotr.ai/) address this directly. By automating quantity takeoffs from drawings and normalizing cost data across global manufacturer networks, Quotr.ai reduces estimating time from **days to minutes** — up to a **90% reduction in estimating time** — and enables up to **50% savings on material costs** by connecting buyers directly to manufacturers rather than through distributor markups. Cost alignment throughout design, rather than after it, eliminates the conditions that produce VE.
+AI-powered tools like [Quotr.ai](https://quotr.ai/) address this directly. Quotr.ai automates quantity takeoffs from drawings, and Quotr says its procurement program prices materials factory-direct with no distributor markups. Cost alignment throughout design, rather than after it, eliminates the conditions that produce VE.
 
 ### 2. Execution Risk: Scope Gaps and Sequencing Errors
 
@@ -108,11 +108,11 @@ Before going further, one framing note is essential: **AI is a tool for the "bor
 ### What AI Handles Well
 
 * **Automated quantity takeoffs** directly from drawings, eliminating hours of manual counting ([Quotr.ai](https://quotr.ai/))
-* Unstructured data organization and cost normalization across global supplier networks
+* Unstructured data organization from plan sets and supplier quotes
 * **Site massing and financial modeling** — real-time yield on cost, net rentable area, parking ratios, zoning analysis (TestFit)
 * Construction documentation and progress verification via 360° site walkthroughs, enabling remote quality assurance and dispute prevention (OpenSpace)
 
-These are tasks that require precision, speed, and data integration. AI performs them faster and more accurately than any human team. Deploying AI here frees the architect to focus on the work that actually requires professional judgment.
+These are tasks that require precision, speed, and data integration. AI can speed them up, but a professional should still review the output. Deploying AI here frees the architect to focus on the work that actually requires professional judgment.
 
 ### What AI Cannot Do
 
@@ -125,7 +125,7 @@ The critical framing from Liu's presentation: *"A design decision cannot ultimat
 
 AI relocates risk — it concentrates risk at the moment the professional interprets the result. The architect who understands this is categorically more powerful with AI than without it. The architect who abdicates judgment to the model has not gained capability; they have transferred liability without retaining control.
 
-[Quotr.ai](https://quotr.ai/)'s capabilities make this practical: up to **90% reduction in estimating time**, and **40% savings on procurement** by connecting builders directly to global manufacturers — bypassing the distributor markups that have historically been invisible to design teams. (Quotr.ai has validated this model with a $3.5 million Seed round led by Lava Ventures, a signal of institutional confidence in the platform's underlying economics.) Explore [Quotr.ai's tutorials](https://quotr.ai/tutorials) to see these workflows in action.
+[Quotr.ai](https://quotr.ai/)'s capabilities make this practical: for procurement, [Quotr.ai](https://quotr.ai/) says its program prices materials factory-direct with no distributor markups. (According to Quotr.ai, its investors include the Berkeley SkyDeck Fund and Llama Ventures.) Explore [Quotr.ai's tutorials](https://quotr.ai/tutorials) to see these workflows in action.
 
 - - -
 
@@ -147,7 +147,7 @@ Charging for pre-design feasibility is the foundation of everything that follows
 
 **Target Value Design (TVD)** inverts the traditional design sequence. Instead of designing a project and then estimating its cost, the cost target is established first — and design is iterated continuously to stay within it.
 
-TVD has been a theoretical best practice for years. AI-powered estimating makes it operationally viable by making cost feedback instantaneous rather than requiring a separate estimating cycle. As design decisions are made, their cost implications are visible in near real time.
+TVD has been a theoretical best practice for years. AI-powered estimating makes it more practical by shortening the cost-feedback loop instead of requiring a separate estimating cycle. As design decisions are made, their cost implications can be checked much sooner.
 
 The result: no late-stage VE surprises. Clients get the cost certainty they have been demanding. Architects protect the design intent they have been losing to contractor-driven value engineering. TVD, enabled by AI estimating, is arguably the single highest-leverage change a firm can make to its pre-construction practice.
 
@@ -155,11 +155,11 @@ The result: no late-stage VE surprises. Clients get the cost certainty they have
 
 Once a firm has cost intelligence in-house, procurement partnerships become a natural extension.
 
-By helping clients source materials at better prices — through platforms that connect directly to global manufacturers rather than through distributor networks — architects can capture a margin that previously went entirely to contractors and material distributors. This is fee income that the architect's design work directly enables.
+By helping clients source materials at better prices — through factory-direct sourcing programs rather than through distributor networks — architects can capture a margin that previously went entirely to contractors and material distributors. This is fee income that the architect's design work directly enables.
 
 The structure matters: this is not about architects becoming material suppliers. It is about the architect exercising the specification authority they already hold, and being compensated for the procurement value that authority creates.
 
-[Quotr.ai](https://quotr.ai/service)'s direct-to-manufacturer network is the enabling infrastructure here, providing the pricing intelligence and supplier connections that make procurement partnerships viable without requiring the architect to build that network independently.
+[Quotr.ai](https://quotr.ai/service)'s procurement program, [Quotr Procurement](https://quotr.ai/procurement/), which Quotr describes as factory-direct with one door-to-door price covering factory cost, export packing, ocean freight, US customs clearance and delivery to the jobsite, is the enabling infrastructure here, so the architect does not have to build that supplier network independently.
 
 ### Phase 4: Move Toward Joint Ventures or Self-Performing Design-Build
 
@@ -180,7 +180,6 @@ In high-end residential projects:
 * **The architect's taste and judgment is the product.** Clients in this market hired the architect specifically for their design authority. The integrated model formalizes what the client relationship already assumes.
 * **Budgets are fixed and clients want cost predictability from day one.** The demand for early cost certainty is highest precisely where the ALDB model delivers it most clearly.
 
-During the AIA East Bay webinar, Liu highlighted a San Jose high-end residential project as a real-world illustration of this model in practice — a project where early cost intelligence and procurement involvement protected both design intent and project margins throughout delivery. While the specific financial metrics of that project are not disclosed here, the structure is instructive: early pre-construction engagement changed the architect's role from design vendor to project co-investor, with corresponding changes in both accountability and financial participation.
 
 High-end residential gives firms a contained, relationship-driven environment to test the ALDB model, build the internal competency, and document the ROI story before scaling to commercial or mixed-use projects.
 
@@ -206,8 +205,8 @@ The firms that act on this in 2026 will own the next decade.
 
 ## About the Webinar
 
-This post is based on the **AIA East Bay** practice innovation webinar presented on **March 26, 2026**, featuring **Hanyang Liu**, Co-Founder & CEO of **[Quotr.ai](https://quotr.ai/)**. Quotr.ai is an AI-powered pre-construction platform that automates quantity takeoffs, normalizes material cost data, and connects builders directly to global manufacturers. Quotr.ai has raised a **$3.5 million Seed round** led by **Lava Ventures**.
+This post is based on the **AIA East Bay** practice innovation webinar featuring **Hanyang Liu**, CEO of **[Quotr.ai](https://quotr.ai/)**. Quotr.ai is an AI-powered pre-construction platform that automates quantity takeoffs from PDF and image plan sets, with in-app quote requests and side-by-side bid comparison. According to Quotr.ai, its investors include the Berkeley SkyDeck Fund and Llama Ventures.
 
-*Published on the Quotr.ai blog. Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in San Francisco.*
+*Published on the Quotr.ai blog. Quotr.ai is an AI-powered construction estimation, takeoff, and procurement platform based in the San Francisco Bay Area.*
  
 ***
