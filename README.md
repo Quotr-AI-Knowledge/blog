@@ -130,10 +130,6 @@ Posts live in `posts/`. Each file keeps its original frontmatter. Image paths po
 These were `draft: true` in the blog repo.
 
 - 2026-11-06 — [How Area Paint Selects an Area in One Click](posts/introducing-area-paint.md) — [Jaron Erba](authors/jaron-erba.md)
-- 2026-05-26 — [Quotr.ai vs Bluebeam Revu: AI Estimating, Takeoff, and Procurement Comparison 2026](posts/quotr-ai-vs-bluebeam-revu-ai-estimating-takeoff-and-procurement-comparison-2026.md) — [Quotr.ai](authors/quotr-ai.md)
-- 2026-04-09 — [-----Quotr.ai vs PlanSwift: Why Estimators Are Leaving Desktop Takeoff for AI + Procurement (2026)](posts/quotr-vs-planswift-ai-native-takeoff-vs-legacy-desktop-estimating-2026-comparison.md) — [Quotr.ai](authors/quotr-ai.md)
-- 2026-03-27 — [Construction Takeoff Software With Built-In Procurement: How Contractors Are Locking In Prices Before They Bid](posts/construction-takeoff-software-with-built-in-procurement-how-contractors-are-locking-in-prices-before-they-bid.md) — [Quotr.ai](authors/quotr-ai.md)
-- 2026-03-19 — [Test#2](posts/test-2.md) — [Quotr.ai](authors/quotr-ai.md)
 
 ## Authors
 
