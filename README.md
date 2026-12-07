@@ -4,10 +4,12 @@ A read-only copy of the Quotr blog so the articles can be read in this repo. Not
 
 Posts live in `posts/`. Each file keeps its original frontmatter. Image paths point at `images/` (copied from the blog's `public/images`), and the author line under the frontmatter points at `authors/`. The `authors` ids in frontmatter use the same filenames. Links to other articles still go to the published pages on quotr.ai.
 
-116 published posts, 5 drafts, 12 authors, 257 images.
+118 published posts, 5 drafts, 12 authors, 273 images.
 
 ## Posts
 
+- 2026-12-07 — [Storm-Season Roof Repair Pricing in Southern California: What Roofers Need to Know for El Niño](posts/storm-season-roof-repair-pricing-southern-california.md) — [Quotr.ai](authors/quotr-ai.md)
+- 2026-12-07 — [The State of AI Construction Takeoff Going Into 2027](posts/state-of-ai-construction-takeoff-2027.md) — [Ruishan Gao](authors/ruishan-gao.md)
 - 2026-12-07 — [How to Speed Up Multifamily HVAC Takeoffs in Quotr](posts/how-to-speed-up-multifamily-hvac-takeoffs-in-quotr.md) — [Quotr.ai](authors/quotr-ai.md)
 - 2026-12-02 — [How to Test AI Electrical Takeoff Accuracy on Your Own Drawings](posts/test-ai-takeoff-accuracy-electrical-drawings.md) — [Hanyang Liu](authors/hanyang-liu.md)
 - 2026-11-27 — [How to Bid Electrical Jobs: A Commercial Estimator's Guide](posts/how-to-bid-electrical-jobs.md) — [Xian Li](authors/xian-li.md)
