@@ -21,7 +21,7 @@ postBannerImage: ../images/posts/storm-roofing-banner.jpg
 postBannerImageAlt: "Painting of Southern California tile roofs behind the title How to Price El Niño Storm Roofing Jobs in SoCal, with three figures: divide direct cost by 0.65, multiplying prices a 25-square re-roof $2,197 too low in our model, and the Penal Code 396 10% cap"
 shareImage: ../images/posts/storm-roofing-banner.jpg
 ---
-Authors: [Quotr.ai](../authors/quotr-ai.md)
+Authors: [Xian Li](../authors/xian-li.md)
 
 **Short answer:** price a Southern California storm job like any other job. Add up direct cost (materials and tax, labor with overtime, truck, disposal, permit and weather days), then divide by one minus overhead and profit. At 25% overhead and 10% profit, **divide by 0.65; don't multiply by 1.35.**
 

@@ -23,7 +23,7 @@ postBannerImage: ../images/posts/ai-takeoff-2027-banner.jpg
 postBannerImageAlt: The State of AI Construction Takeoff Going Into 2027, December 2026, with stats showing 12% used AI takeoff, 57% named AI accuracy as a concern, and $828 to $25K+ posted yearly prices
 shareImage: ../images/posts/ai-takeoff-2027-banner.jpg
 ---
-Authors: [Ruishan Gao](../authors/ruishan-gao.md)
+Authors: [Tianyi Zong](../authors/tianyi-zong.md)
 
 Few contractors use [AI takeoff](https://quotr.ai/dictionary/ai-takeoff/) yet, and accuracy is the main reason. In a [Dodge and CMiC survey of 235 US contractors](https://consupt.com/wp-content/uploads/2026/02/AI-for-Contractors.pdf), 12% of those with project-management duties used AI quantity takeoff. More than half, 57%, named AI accuracy or reliability as a concern. In 2026, older software vendors added AI and startups raised large rounds. Posted prices ran from $828 a year for self-serve software to $25,000 or more for a managed service. The question for 2027 is not whether AI can do a takeoff. It is whether you can trust its quantities on a bid.
 
