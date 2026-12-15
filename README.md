@@ -4,14 +4,14 @@ A read-only copy of the Quotr blog so the articles can be read in this repo. Not
 
 Posts live in `posts/`. Each file keeps its original frontmatter. Image paths point at `images/` (copied from the blog's `public/images`), and the author line under the frontmatter points at `authors/`. The `authors` ids in frontmatter use the same filenames. Links to other articles still go to the published pages on quotr.ai.
 
-121 published posts, 2 drafts, 12 authors, 299 images.
+121 published posts, 4 drafts, 16 authors, 314 images.
 
 ## Posts
 
 - 2026-12-07 — [Data Center Construction Outlook 2027: Spending, Costs and Contractor Opportunities](posts/data-center-construction-2027-outlook.md) — [Hanyang Liu](authors/hanyang-liu.md)
 - 2026-12-07 — [Free Construction Estimating Software: Quotr's 30-Day Free Trial (Holiday Offer)](posts/free-construction-estimating-software.md) — [Quotr.ai](authors/quotr-ai.md)
-- 2026-12-07 — [Storm-Season Roof Repair Pricing in Southern California: What Roofers Need to Know for El Niño](posts/storm-season-roof-repair-pricing-southern-california.md) — [Quotr.ai](authors/quotr-ai.md)
-- 2026-12-07 — [The State of AI Construction Takeoff Going Into 2027](posts/state-of-ai-construction-takeoff-2027.md) — [Ruishan Gao](authors/ruishan-gao.md)
+- 2026-12-07 — [Storm-Season Roof Repair Pricing in Southern California: What Roofers Need to Know for El Niño](posts/storm-season-roof-repair-pricing-southern-california.md) — [Xian Li](authors/xian-li.md)
+- 2026-12-07 — [The State of AI Construction Takeoff Going Into 2027](posts/state-of-ai-construction-takeoff-2027.md) — [Tianyi Zong](authors/tianyi-zong.md)
 - 2026-12-07 — [How to Speed Up Multifamily HVAC Takeoffs in Quotr](posts/how-to-speed-up-multifamily-hvac-takeoffs-in-quotr.md) — [Quotr.ai](authors/quotr-ai.md)
 - 2026-12-02 — [How to Test AI Electrical Takeoff Accuracy on Your Own Drawings](posts/test-ai-takeoff-accuracy-electrical-drawings.md) — [Hanyang Liu](authors/hanyang-liu.md)
 - 2026-11-27 — [How to Bid Electrical Jobs: A Commercial Estimator's Guide](posts/how-to-bid-electrical-jobs.md) — [Xian Li](authors/xian-li.md)
@@ -137,16 +137,20 @@ These were `draft: true` in the blog repo.
 
 ## Authors
 
+- [Dahan Xiong](authors/dahan-xiong.md)
 - [Hanyang Liu](authors/hanyang-liu.md) — Co-Founder & CEO @ Quotr.ai
 - [Jaron Erba](authors/jaron-erba.md)
 - [Jati Ibloguen](authors/jati-ibloguen.md) — Growth @ Quotr.ai
+- [Jia Long](authors/jia-long.md)
 - [Johnny You](authors/johnny-you.md) — Procurement Manager
 - [Junzhe Shi, PhD](authors/junzhe-shi.md) — CTO @ Quotr.ai
 - [Lvping Yang](authors/lvping-yang.md)
 - [Quotr.ai](authors/quotr-ai.md)
 - [Ruishan Gao](authors/ruishan-gao.md)
 - [Shunjiang Liu](authors/shunjiang-liu.md)
+- [Siya Liang](authors/siya-liang.md)
 - [Tianyi Zong](authors/tianyi-zong.md) — COO @ Quotr.ai
+- [Wenjing Lin](authors/wenjing-lin.md)
 - [Xian Li](authors/xian-li.md) — Cost Estimator
 - [Yu Wang](authors/yu-wang.md)
 

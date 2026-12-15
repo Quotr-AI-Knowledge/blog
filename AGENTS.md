@@ -84,11 +84,14 @@ id: "xian-li"
 name: "Xian Li"
 shortName: "Xian Li"
 role: "Cost Estimator"
+image: "../images/authors/xian-li.jpg"
 linkedin: "https://www.linkedin.com/in/..."
 ---
 ```
 
-`id` and `name` are required. `shortName`, `role`, `linkedin`, and `twitter` are optional. Use `quotr-ai` when the byline is the company rather than a person.
+`id` and `name` are required. `shortName`, `role`, `image`, `linkedin`, and `twitter` are optional. Use `quotr-ai` when the byline is the company rather than a person.
+
+For an author photo, save a 128 × 128 JPEG at `images/authors/<id>.jpg` and set `image` in the author file to `../images/authors/<id>.jpg`. Reuse that author ID in each post, including coauthored posts. Check that the face is clear in a small circular preview.
 
 ## Tags in use
 
