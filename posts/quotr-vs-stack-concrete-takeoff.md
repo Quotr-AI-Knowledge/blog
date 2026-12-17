@@ -4,7 +4,7 @@ description: I used Quotr and STACK to take off concrete footings. Here's where 
 slug: quotr-vs-stack-concrete-takeoff
 pubDate: 2026-12-17
 authors:
-  - quotr-ai
+  - shunjiang-liu
 tags:
   - concrete
   - takeoff
@@ -21,7 +21,7 @@ bannerImageAlt: STACK vs. Quotr.ai
 postBannerImage: ../images/posts/stack-vs-quotr.ai.jpg
 postBannerImageAlt: STACK vs. Quotr.ai
 ---
-Authors: [Quotr.ai](../authors/quotr-ai.md)
+Authors: [Shunjiang Liu](../authors/shunjiang-liu.md)
 
 I finished this concrete takeoff much faster in Quotr than in STACK. The biggest difference came before I had a company cost library. To get from a set of drawings to an estimate I could review, I spent less time looking up materials, setting up formulas, and linking measurements to line items.
 
