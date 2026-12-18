@@ -1,7 +1,7 @@
 ---
-title: "I Added a Foot of Duct. What Changed in My Estimate? | Quotr vs. STACK for HVAC Takeoff"
-description: I priced the same room in Quotr and STACK, then added a foot of duct
-  in Quotr to see what changed in the sheet metal, insulation, and hanger costs.
+title: "Quotr vs. STACK for HVAC Takeoff: I Added a Foot of Duct. What Changed in My Estimate?"
+description: I priced the same room in Quotr and STACK, then extended a duct run
+  by about a foot in both tools to compare duct, wrap, and hanger costs.
 slug: quotr-vs-stack-hvac-takeoff
 pubDate: 2026-12-17
 authors:
@@ -24,245 +24,355 @@ postBannerImageAlt: Marked supply duct runs and the formulas for sheet metal, wr
 ---
 Authors: [Yu Wang](../authors/yu-wang.md)
 
-One thing I dread about pricing ductwork is entering the same length three times. I need it for the weight of the sheet metal, again for the square footage of duct wrap, and once more for the hanger count. Then a revised drawing comes in, and I get to do it all over again.
+I’m an estimator at Quotr. While pricing the room below, I extended the supply duct on the right by about a foot. I knew I’d need more sheet metal and duct wrap. But would I have to buy another hanger?
 
-This time, I had Quotr’s AI Agent read the plans and build my line items. I used one length in three formulas. When I stretched a run of duct by a foot, the material and labor costs for both the duct and the wrap updated together. I never opened Excel or remeasured the insulation.
+It’s easy to miss something on a change this small. I price sheet metal by the pound and wrap by the square foot. For hangers, I check the spacing. One line changed on the plan, but I had three line items to check.
 
-## One room, three diffusers, two ways to do the takeoff
+## Same diffuser, different run
 
-Look at the two ceiling diffusers at the bottom of the plan. Both are rated at 200 CFM. A short, straight run feeds the one on the left. To reach the one on the right, the duct branches off the main, runs diagonally, then turns a corner. Counting the diffusers is easy. What’s each branch going to cost?
+This room has three supply diffusers. Look at the two in the close-up. Both deliver 200 CFM. The one on the left has a short, straight run. The branch on the right comes off the main at an angle, then turns through an elbow. The diffusers cost the same. The ductwork serving them doesn’t.
 
-![Figure 1. The full room plan (left) and a closer look at the two 200 CFM branches (right).](../images/posts/quotr-vs-stack-hvac-takeoff-room-plan.png)
+![Room plan and enlarged views of two 200 CFM branches](../images/posts/quotr-vs-stack-hvac-takeoff-room-plan.png)
 
-*Figure 1. The full room plan (left) and a closer look at the two 200 CFM branches (right).*
+*Figure 1. The room at left and a closer look at the two 200 CFM branches at right.*
 
-I took off the same room in Quotr and STACK to see how much I’d have to do by hand. I had two questions going in. How much work would it take to turn the plan into a list of line items? And if I changed a measurement, how much of the estimate would I have to update myself?
+I worked through the same room in Quotr and STACK, from finding the right sheet to measuring ductwork and building the estimate. Then I extended the diagonal in each tool to see which costs changed.
 
-## Finding the right mechanical plan in Quotr
+## Finding the right sheet by room number
 
-The same room shows up three times in the mechanical set. Finding the right floor only gets me so far. I need a view where I can read the duct sizes and follow each branch.
+The same room shows up three times in the mechanical set. I wanted the view where I could read the duct sizes and follow each branch.
 
-I gave Quotr’s AI Agent the room name and number and asked where to find the air device legend and equipment schedules. It found the room on the floor plan, the enlarged plan, and the composite plan.
+I gave Quotr’s AI Agent the room name and number and asked where to find the air device legend and equipment schedules.
 
-![Figure 2. Of the three views the Agent found, the enlarged plan gave me the clearest look at both runs.](../images/posts/quotr-vs-stack-hvac-takeoff-sheet-search.png)
+![Quotr AI Agent finds the enlarged plan on PDF page 15](../images/posts/quotr-vs-stack-hvac-takeoff-sheet-search.png)
 
-*Figure 2. Of the three views the Agent found, the enlarged plan gave me the clearest look at both runs.*
+*Figure 2. The Agent found the floor plan, the enlarged plan, and the composite plan.*
 
-The floor plan showed me where the room was. To measure the duct runs, I needed the enlarged plan. Normally, I’d start with the sheet index and follow the callout on the floor plan. The Agent gave me the page number, so I went straight to page 15.
+Normally I’d start with the sheet index, find the room on the floor plan, then follow the callout to the enlarged view. The Agent pointed me straight to page 15. I could even see where the branch on the right turned.
 
-That gave me a head start in STACK. Since I’d done the takeoff in Quotr first, I already knew which page to open.
+By the time I opened STACK, I already knew to go to page 15.
 
-On a new set of plans, my next question would be, “If both diffusers are 200 CFM, why does the one on the right need so much more ductwork?” In Quotr, the Agent is right beside the drawing. I can grab a screenshot of that corner and ask while I’m looking at it.
+The lobby is right next door. Before I started tracing, I wanted to make sure I was picking up only the ductwork serving this room.
 
-## What do I need to measure in this room?
+## What goes in the takeoff?
 
-I drew a box around the room and asked the Agent, “Trace the outside air, supply air, and return air runs. What should I measure in linear feet? What should I count? What do I need to check against the equipment schedule?”
+I boxed in the room and asked the Agent, “Follow the outside air, supply air, and return air serving just this room. What do I measure, what do I count, and what do I need to look up in the equipment schedules?”
 
-![Figure 3. Quotr grouped the components by system and flagged what to measure, count, or look up.](../images/posts/quotr-vs-stack-hvac-takeoff-scope-checklist.png)
+![Agent takeoff checklist for outside, supply, and return air](../images/posts/quotr-vs-stack-hvac-takeoff-scope-checklist.png)
 
-*Figure 3. Quotr grouped the components by system and flagged what to measure, count, or look up.*
+*Figure 3. The Agent grouped the work by system and flagged what to measure, count, or look up.*
 
-### One damper callout, three dampers
+### Three branches, one damper callout
 
-The Agent broke out three supply branches. The upper one feeds a 300 CFM diffuser. The two below it each serve a 200 CFM diffuser. Along with rigid duct and flex duct, the Agent listed volume dampers separately.
+The Agent identified three supply branches and flagged the volume dampers. I could find only one V.D. (TYP.) callout, next to the 200 CFM diffuser at the lower right.
 
-There’s just one V.D. callout in the lower right corner. The easy part to miss is the tiny “TYP.” next to it. That told me to check the other branches for the same detail. Sure enough, I counted three dampers.
+The abbreviations on the first mechanical sheet confirmed that V.D. means volume damper and TYP. means typical. Did that include the other two branches? I checked the general notes on the same sheet.
 
-In STACK, I created a Count called Volume Damper and clicked once on each branch near the diffuser. The list on the left showed 3 EA. If I’d just clicked where I saw the letters V.D., I might have moved on after the first one.
+Note 11 calls for a volume damper in each branch serving a diffuser or register.
 
-That’s why I like having Quotr read the plan first. Seeing dampers on their own line prompted me to ask, “What about the other two branches?”
+![Mechanical General Note 11 requires a volume damper in every branch serving a diffuser or register](../images/posts/quotr-vs-stack-hvac-takeoff-damper-note.png)
 
-## How I had Quotr build the estimate
+The Agent can count dampers by branch. Before I send out a bid, I verify the count on the plan.
 
-Once the Agent had identified the three branches, I told it how I wanted to price the work and asked it to create the line items in Estimate.
+## What would two missed dampers cost?
 
-![Figure 4. The Agent created 32 line items. It split round duct by size, measured in feet and priced by the pound.](../images/posts/quotr-vs-stack-hvac-takeoff-initial-items.png)
+I traced back from each diffuser. The 300 CFM diffuser at the top has its own 9-inch branch. Each of the two 200 CFM diffusers below has an 8-inch branch. That’s three branches, one damper apiece.
 
-*Figure 4. The Agent created 32 line items. It split round duct by size, measured in feet and priced by the pound.*
+![Three numbered supply branches and the original V.D. (TYP.) callout](../images/posts/quotr-vs-stack-hvac-takeoff-three-dampers.png)
 
-### My pricing instructions for the Agent
+*Figure 3A. Orange marks the original V.D. (TYP.) callout. I numbered the three branches in green.*
 
-> Break out rigid duct by system, shape, and size. Price it by the pound, flex duct by the foot, and elbows, transitions, and diffusers by the piece. List insulation and hangers separately. For the fan coil unit and outside air fan, include installation labor only. Leave out the cost of the equipment.
+In STACK, I created a Count takeoff called Volume Damper and clicked once on each branch. The takeoff list showed 3 EA.
 
-![Figure 5. The two diffuser sizes have separate rows. The 1 in each quantity field is a placeholder.](../images/posts/quotr-vs-stack-hvac-takeoff-estimate-lines.png)
+At $124.77 for material and $48.69 for installation per damper, counting only the one callout would have left $346.92 out of my bid for this room alone, before markup.
 
-*Figure 5. The two diffuser sizes have separate rows. The 1 in each quantity field is a placeholder.*
+I’d leave all three marks on the client’s PDF. Next to the 3 EA in the estimate, I’d add “One per supply branch per Mechanical General Note 11.” That way, the client can check the count against the drawing.
 
-I made a few edits to the Agent’s 32 line items and ended up with 31. That was a lot quicker than typing in every duct size, airflow, and unit of measure from the plans.
+## How I asked the Agent to build the estimate
 
-I opened STACK to an empty Takeoffs list and figured I’d start with the three diffusers. Three clicks, right? First I had to decide what to call the two different sizes.
+Once I’d confirmed the scope, I stayed in the same chat and asked the Agent to create the line items in Estimate using my pricing rules.
 
-## What it took to count three diffusers in STACK
+![Quotr estimate with 32 initial HVAC line items](../images/posts/quotr-vs-stack-hvac-takeoff-initial-items.png)
 
-I clicked New Takeoff, chose Count, and renamed Count 1 to include the diffuser type, airflow (200 CFM), and neck size (8 inches). Then I clicked Start Measuring and marked the two lower diffusers. The upper one was a 300 CFM diffuser with a 9-inch flex connection, so I created a second Count.
+*Figure 4. The Agent started with 32 line items. It split the round rigid duct by diameter, measured in linear feet (LF) and priced by the pound.*
 
-| Count settings | Takeoff list |
-| --- | --- |
-| ![STACK Count settings for a 200 CFM ceiling diffuser with an 8-inch neck.](../images/posts/quotr-vs-stack-hvac-takeoff-count-settings.png) | ![STACK takeoff list showing 7 linear takeoffs and 17 counts.](../images/posts/quotr-vs-stack-hvac-takeoff-takeoffs.png) |
+### By the pound, by the foot, or by the piece?
 
-On the left is the setup for the first diffuser. On the right is my takeoff list for the room. I set up 7 linear takeoffs and 17 counts, then drew 15 line segments and marked 22 locations.
+I asked for rigid duct by system, shape, and size, priced by the pound. I wanted flex by the foot, elbows, transitions, and diffusers by the piece, and separate lines for wrap and hangers. For the fan coil unit and outside air fan, I included installation labor only.
 
-The names matter even more with ductwork. Two lines could both say “8-inch duct,” but I price rigid duct by the pound and flex by the foot. I put the system, size, and duct type in each name so I can pick the right one at a glance. Quotr had already filled in those details for me.
+![Two separate diffuser sizes before measurements are linked](../images/posts/quotr-vs-stack-hvac-takeoff-estimate-lines.png)
 
-## Three sections of duct, one measurement
+*Figure 5. Before I linked the measurements, the two diffuser sizes were already separate. The 1s in the quantity column are placeholders.*
 
-With my list ready, I calibrated the plan scale and started tracing. Follow the orange lines below. There’s a diagonal run and a horizontal run on the right, plus a short straight piece on the left. All three are 8-inch rigid supply duct. In Quotr, I used one measurement, L6, for all three.
+After review, I had 31 items. Once I confirmed the outside air duct and elbow were both 7 inches, I kept the 7-inch entries and deleted the two with sizes marked TBD. I also gave the 8-inch supply duct its own wrap and hanger lines so I could track those costs.
 
-![Figure 6. Orange marks 8-inch rigid supply duct and purple marks flex. All three formulas on the right use L6.](../images/posts/quotr-vs-stack-hvac-takeoff-duct-markup.png)
+In STACK, I started with the three diffusers. Before I could count them, I had to separate the two sizes.
 
-*Figure 6. Orange marks 8-inch rigid supply duct and purple marks flex. All three formulas on the right use L6.*
+## How many takeoffs do I need for three diffusers?
 
-### How do I add that short piece on the left?
+I chose Count under New Takeoff, renamed Count 1 to Ceiling Diffuser, and added 200 CFM and the 8-inch neck size. I clicked Start Measuring and marked the two lower diffusers. The 300 CFM diffuser has a 9-inch neck, so I created a second Count.
 
-I linked L6 to the 8-inch supply duct line in my estimate. After tracing the right side, I used the same Mark for the short piece on the left. Quotr added it to L6 and updated all three formulas. I didn’t have to find the line item again or link it a second time.
+![STACK diffuser count settings and takeoff list, side by side](../images/posts/quotr-vs-stack-hvac-takeoff-diffuser-count-takeoffs.png)
 
-At the purple section, I switched to flex. It’s also 8 inches in diameter, but I buy it by the foot. Keeping it separate means only the orange runs count toward the sheet metal weight.
+*The setup for the first diffuser size is on the left; the room’s takeoff list is on the right. I set up 7 Linear and 17 Count takeoffs, traced 15 segments, and marked 22 locations.*
 
-I used one Linear takeoff in STACK for all three sections, too. The short piece on the left went right into the same total. The tricky part was the turn on the right.
+With ductwork, the names matter even more. If the list just says “8-inch,” am I picking rigid duct priced by the pound or flex priced by the foot? In Quotr, the Agent had already made that distinction in the item names.
 
-When I zoomed in, I saw that one end of my diagonal line had snapped to the edge of the duct. I turned off snapping and redrew the runs along the centerline, stopping on either side of the elbow. Since I price elbows by the piece, I switched from Linear to Count, selected the 8-inch elbow, and clicked the bend.
+## Three duct segments, one measurement
 
-What slows me down is having to stop and set up a new size as I go. In Quotr, when I get to that elbow, its line item is already there.
+After setting the scale, I traced the 8-inch rigid supply duct in orange. There’s a diagonal run and a horizontal run on the right, plus a short piece on the left. In Quotr, all three feed the same measurement, L6.
 
-## One length gives me sheet metal, duct wrap, and hangers
+![Three orange duct segments feed L6 for duct, insulation, and hangers](../images/posts/quotr-vs-stack-hvac-takeoff-duct-markup.png)
 
-I measure duct in feet and price it by the pound. I’d usually do that conversion in Excel. This time Quotr’s AI Agent had already worked out the factor. The formula for the 8-inch supply duct was L6 × 1.9.
+*Figure 6. Orange marks the 8-inch rigid supply duct; purple marks flex. All three formulas on the right use L6.*
 
-![Figure 7. The red boxes show L6 in the formulas for duct weight, hanger count, and insulation area.](../images/posts/quotr-vs-stack-hvac-takeoff-duct-formulas.png)
+### What about that short piece on the left?
 
-*Figure 7. The red boxes show L6 in the formulas for duct weight, hanger count, and insulation area.*
+I linked L6 to the estimate, traced the two pieces on the right, then used the same markup tool on the left. Quotr added the short piece to L6 and updated all three formulas. I only had to link them once.
+
+The purple flex is also 8 inches in diameter. I measured it separately so it wouldn’t count toward the sheet metal weight.
+
+In STACK, one Linear takeoff also covered all three pieces. The elbow on the right took a little more care.
+
+On my first pass, the endpoint snapped to the duct wall. I didn’t see the line was off until I zoomed in. I turned off snapping and retraced the centerline, stopping on either side of the elbow. To count the fitting, I switched from Linear to Count, picked the 8-inch elbow, and clicked the bend.
+
+In Quotr, the Agent had already listed the elbows by size. When I got to the bend, I could pick the right line item and keep going.
+
+## One length gives me duct weight, wrap, and hangers
+
+I used to enter the footage in Excel to get the sheet metal weight. When I opened the formula bar in Quotr, the Agent had already filled in L6 × 1.9. Where did the 1.9 come from?
+
+![L6 linked to the Quotr duct, wrap, and hanger formulas](../images/posts/quotr-vs-stack-hvac-takeoff-duct-formulas.png)
+
+*Figure 7. The duct weight formula is at the top. The hanger and wrap formulas below use the same L6.*
 
 ### How much sheet metal is in a foot of duct?
 
-I checked the Agent’s math using the circumference of the 8-inch duct. For every foot of duct, I get π × 8 ÷ 12 ≈ 2.09 square feet of wrap. The 26-gauge metal in this example weighs 0.906 lb per square foot. That gives me π × 8 ÷ 12 × 0.906 ≈ 1.90 lb per linear foot, just as the Agent calculated.
+A foot of 8-inch round duct has about 2.09 square feet of surface area (π × 8 ÷ 12). That’s my wrap factor. The 26-gauge sheet metal I used here weighs 0.906 lb per square foot, which works out to about 1.90 lb per linear foot of duct.
 
-### Same length, different math for hangers
+### How many hangers do I need?
 
-At one hanger every 8 feet, 12.6 ÷ 8 = 1.575. I rounded up to two hangers.
+At one hanger every 8 feet, a 12.6-foot run gives me 12.6 ÷ 8 = 1.575. I round up to two hangers.
 
-In STACK, I entered a coverage rate for each of three Items in my library. For rigid duct, I set 100 linear feet equal to 190 pounds. For wrap, I used 2.09 square feet per linear foot. For hangers, I used one per 8 feet. Then I attached all three Items to the same Linear takeoff.
+In STACK, I set up three library items and linked them to the same Linear takeoff. I entered 190 lb per 100 feet for duct, 2.09 square feet per foot for wrap, and one hanger per 8 feet.
 
-![STACK converts 11.83 linear feet to 1.48 hangers, 24.73 square feet of wrap, and 22.48 pounds of sheet metal.](../images/posts/quotr-vs-stack-hvac-takeoff-stack-worksheet.png)
+![STACK item setup, using one hanger per eight feet and 11.83 feet before waste](../images/posts/quotr-vs-stack-hvac-takeoff-stack-initial-linear.png)
 
-*My STACK worksheet shows 1.48 hangers. I’d need to round that up to place an order.*
+*STACK initially showed 11.83 feet of duct. Dividing by 8 gives 1.48 hangers before waste.*
 
-## What changed when I added a foot of duct?
+## An extra foot of duct added $49.26
 
-I stretched the diagonal run on the right from 5′ 6″ to 6′ 6″ and left the horizontal run at 4′ 5″. I moved one line on the plan and left every unit price alone.
+I dragged the endpoint of the diagonal. Its label went from 5′6″ to 6′6″. The horizontal run stayed at 4′5″, and the unit prices didn’t change.
 
-![Figure 8. The red boxes show the length of the diagonal run before and after the change.](../images/posts/quotr-vs-stack-hvac-takeoff-revised-run.png)
+![Quotr before and after: diagonal duct label changes from 5 feet 6 inches to 6 feet 6 inches](../images/posts/quotr-vs-stack-hvac-takeoff-revised-run.png)
 
-*Figure 8. The red boxes show the length of the diagonal run before and after the change.*
+*Figure 8. Only the diagonal changed. The horizontal run and short piece on the left stayed put.*
 
-Back in Quotr, the sheet metal weight and the area of duct wrap had both changed. So had the material and labor costs on each line.
+Divide the added 1.95 lb by 1.9 lb per foot and you get about 1.03 feet. The extra 2.13 sq ft of wrap works out to 1.02 feet. The plan shows whole inches, and the estimate displays rounded figures, so the last digit can vary.
 
-![Figure 9. Before (top) and after (bottom). Each subtotal at the upper right covers just the duct and wrap.](../images/posts/quotr-vs-stack-hvac-takeoff-cost-change.png)
+![Quotr duct and duct wrap cost details before and after the revision](../images/posts/quotr-vs-stack-hvac-takeoff-cost-change.png)
 
-*Figure 9. Before (top) and after (bottom). Each subtotal at the upper right covers just the duct and wrap.*
+*Figure 9. Duct and wrap went from $559.00 to $608.26. Quantities below are net. Costs include waste.*
 
 | Line item | Before | After | Increase |
-| --- | ---: | ---: | ---: |
-| 8″ supply duct | 22.14 lb / $393.39 | 24.09 lb / $428.13 | $34.74 |
-| Duct wrap | 24.27 ft² / $165.61 | 26.40 ft² / $180.13 | $14.52 |
+| --- | --- | --- | --- |
+| 8″ supply duct | 22.14 lb $393.39 | 24.09 lb $428.13 | $34.74 |
+| Duct wrap | 24.27 ft² $165.61 | 26.40 ft² $180.13 | $14.52 |
 
-The two lines went up by $49.26. Did I need another hanger, too? The run was between 8 and 16 feet long both before and after the change, so I still needed two hangers before adding a waste allowance.
+For the wrap, about 12.63 feet × 2.09 gives me 26.40 sq ft. Adding 10% waste brings that to 29.04 sq ft. At $0.92 per square foot, that’s $26.72 in material. With $153.41 in labor, the total comes to $180.13, up $14.52.
 
-In STACK, the same three Items were tied to a single run. My worksheet priced 1.48 hangers, so I’d still have to round up to figure out how many to order. In Quotr, I could read the rounded quantity right off the estimate and see the waste allowance separately.
+The duct added $7.18 in material and $27.56 in labor. With the $14.52 for wrap, that brings the increase to $49.26.
 
-## What do those two diffusers cost to furnish and install?
+I still needed two hangers. So why did STACK add $5.42 for hangers? I opened the estimate to see what changed.
 
-Remember those two 200 CFM ceiling diffusers? I marked them on the plan and the quantity in my estimate went to two. At $93.98 each, that’s $187.96 in material. I allowed half an hour per diffuser for installation, so the pair takes one labor hour.
+## Can I check the price without leaving the plan?
 
-![Figure 10. Quotr’s markup settings (left) and the cost breakdown for both diffusers from the Excel export (right).](../images/posts/quotr-vs-stack-hvac-takeoff-diffuser-cost.png)
+In Quotr, I selected the diagonal on the left. The estimate on the right highlighted the line items tied to that run.
 
-*Figure 10. Quotr’s markup settings (left) and the cost breakdown for both diffusers from the Excel export (right).*
+![Quotr shows marked duct and highlights related estimate rows on the same screen](../images/posts/quotr-vs-stack-hvac-takeoff-quotr-plan-estimate.png)
 
-### Same diffuser price, different branch costs
+*Figure 9A. The plan and estimate share one screen. Row 6 is hangers. Row 8 is wrap.*
 
-I can use the same unit price for both diffusers. The extra duct and elbow on the right have their own line items. If that branch changes, I can update it without repricing the whole diffuser installation.
+Rows 7 and 8 both say duct insulation. The highlight tells me the 8-inch run is on row 8, at $180.13. I can check the size and length without losing my place.
 
-On other sheet metal jobs, I’ve counted the fittings, converted them to weight, added waste, and priced them by the pound. Here I priced elbows, wyes, and transitions by the piece. You can see that choice right in the estimate.
+### In STACK, I switch to the Worksheet
 
-### What if I get a new labor rate right before the bid is due?
+![STACK plan beside the project Totals panel showing $5,954 in base costs](../images/posts/quotr-vs-stack-hvac-takeoff-stack-plan-totals.jpg)
 
-I carried installation labor only for the fan coil unit and outside air fan. Before I send out a bid, I also check my waste factors and labor rates. If a new rate comes in, I can ask Quotr’s Agent to make the change in plain English.
+*Figure 9B. The same supply duct in STACK. The $5,954 in the Totals panel is the base cost for the entire project.*
 
-> “Set waste to 10% for rigid supply duct and duct wrap. Change the labor cost for rigid supply duct to $13 per pound. Leave material prices, diffuser counts, and equipment installation costs as they are.”
+Cost Types breaks out material and labor for the project. To see the wrap for this run, I clicked Go to Estimate, opened the Worksheet, and found the insulation line under the 8-inch supply duct.
 
-That’s a sample request. I’d check the 8-inch duct line to make sure the labor cost per pound changed, then confirm I still had two 200 CFM diffusers.
+![Go to Estimate button in STACK](../images/posts/quotr-vs-stack-hvac-takeoff-stack-go-to-estimate.jpg)
 
-In the STACK Worksheet, I’d look for Waste % and the Unit Cost column under Labor. One row is easy to find. Across several sizes, I have to pick out the rigid supply duct rows from the wrap and hangers listed alongside them. That’s when I appreciate being able to say, “Just the rigid supply duct.”
+I found it at $180.11, just two cents less than in Quotr. The bigger difference for me came when I wanted to adjust the endpoint again. In STACK, I had to switch back to Plans & Takeoffs and zoom in on the elbow. In Quotr, the elbow was still right there.
 
-## I’ve counted the diffusers. Where do the prices come from?
+## Does one more foot mean another hanger?
 
-In STACK, the count for my 200 CFM diffusers showed 2 EA. I opened that Count, clicked the plus sign next to Items and Assemblies, and searched the standard library for “diffuser.” I got one hit. It was the diffuser on a fluorescent light fixture.
+I allowed one hanger every 8 feet and rounded up to whole hangers in Quotr. At just under 12 feet, I needed two. At nearly 13 feet, I still needed two. My hanger cost stayed the same.
 
-![My search for “diffuser” in the STACK library turned up a match under Electrical.](../images/posts/quotr-vs-stack-hvac-takeoff-library-search.png)
+![The STACK diagonal run before and after the endpoint moved](../images/posts/quotr-vs-stack-hvac-takeoff-stack-duct-before-after.png)
 
-*My search for “diffuser” in the STACK library turned up a match under Electrical.*
+*Figure 9C. STACK, sheet MS2-301, scale ¼″ = 1′. I extended only the diagonal.*
 
-I set up a new library called HVAC Blog Demo. Luckily, I already had the list Quotr’s Agent had put together. I used my edited version of that list to fill in the airflow, connection sizes, conversion factors, and unit prices.
+In STACK, I set the item to one hanger per 8 feet. The measured duct length went from 11.63 to 12.64 feet. With 10% waste, STACK priced 1.74 hangers instead of 1.60. That added $5.42.
 
-![With a one-to-one coverage rate, two clicks on the plan translate to two diffusers to order.](../images/posts/quotr-vs-stack-hvac-takeoff-item-coverage.png)
+**Before: 11.63 LF**
 
-*With a one-to-one coverage rate, two clicks on the plan translate to two diffusers to order.*
+![STACK before: 11.63 feet, 10% waste, 1.60 priced hangers at $62.86, $621.54 group subtotal](../images/posts/quotr-vs-stack-hvac-takeoff-stack-hanger-pricing-before.png)
 
-Once I’d saved the Item, I went back to the Count, searched for the diffuser again, selected it, and clicked Add. Now those two diffusers had a price. At $93.98 in material and $67.93 in labor per diffuser, the pair came to $323.82.
+**After: 12.64 LF**
 
-The next time I see that diffuser, I can pull it straight from the library. If the next job calls for a different size, I may have to add it. My projects vary quite a bit, so I like that Quotr starts me off with line items tailored to the plans I’m looking at.
+![STACK after: 12.64 feet, 10% waste, 1.74 priced hangers at $68.28, $675.17 group subtotal](../images/posts/quotr-vs-stack-hvac-takeoff-stack-hanger-pricing-after.png)
+
+*Figure 9D. Below each group subtotal are hangers, wrap, and duct. The table shows net weight and area.*
+
+| Before → after | Quotr | STACK | Unit |
+| --- | --- | --- | --- |
+| Net duct weight | 22.14 → 24.09 | 22.10 → 24.02 | lb |
+| Net wrap area | 24.27 → 26.40 | 24.31 → 26.41 | ft² |
+| Hangers needed | 2 → 2 | 2 → 2 | EA |
+| Duct + wrap increase | +$49.26 | +$48.22 | USD |
+| Hanger cost increase | $0.00 | +$5.42 | USD |
+| Total increase | +$49.26 | +$53.63 | USD |
+
+*STACK’s group subtotal rose from $621.54 to $675.17. The individual line increases add up to a penny more.*
+
+The endpoints differed slightly. STACK’s increase was $1.04 lower for duct and wrap alone, but $4.37 higher (about 9%) with hangers.
+
+The estimate added hanger cost by the foot, even though the crew needed no extra hanger or labor.
+
+## What goes into the price of two diffusers?
+
+The two 200 CFM diffusers cost $93.98 each in material, or $187.96 for the pair. At half an hour apiece, I allowed one hour of installation labor.
+
+![Quotr markup settings and material and labor figures for two diffusers](../images/posts/quotr-vs-stack-hvac-takeoff-diffuser-cost.png)
+
+*Figure 10. Quotr’s markup settings at left and the exported cost breakdown for both diffusers at right.*
+
+### I count the diffusers together and price the branches separately
+
+I priced the extra length on the right under rigid duct and the elbow under fittings. That way, I can revise the branch without touching the labor to install the diffuser.
+
+On other jobs, I’ve converted fitting counts to sheet metal weight, added waste, and priced the fittings by the pound. Here I priced elbows, branch fittings, and transitions by the piece. If a fitting changes, I know which line to check.
+
+### What if the labor rate changes before bid day?
+
+Say I get a new labor price for rigid supply duct. I can tell the Quotr Agent exactly where to apply it and what to leave alone.
+
+> “Set waste to 10% for rigid supply duct and duct wrap. Change the labor rate for rigid supply duct to $13 per pound. Leave material prices, diffuser counts, and equipment installation costs alone.”
+
+I’d spot-check the 8-inch duct, then verify the diffuser counts and equipment installation costs stayed the same.
+
+In the STACK Worksheet, I edit Waste % and the Unit Cost column under Labor. One row is quick. To change every diameter, I have to pick out the rigid supply duct rows among the wrap and hanger lines.
+
+## Putting a price on those two diffusers in STACK
+
+The STACK takeoff list showed 2 EA. I opened the Count, clicked the plus sign next to Items and Assemblies, and searched the standard library for “diffuser.” The only hit was a light fixture. The word “diffuser” referred to the fixture’s lens.
+
+![STACK standard library search for diffuser returns a light fixture](../images/posts/quotr-vs-stack-hvac-takeoff-library-search.png)
+
+*My search for “diffuser” turned up a result under Electrical.*
+
+I created an HVAC library and used the item list I’d reviewed in Quotr to enter the airflow, neck sizes, conversion factors, and unit costs.
+
+![Custom 200 CFM diffuser item with one unit purchased per diffuser counted](../images/posts/quotr-vs-stack-hvac-takeoff-item-coverage.png)
+
+*For a diffuser, one count on the plan equals one unit to purchase.*
+
+Once I’d created the item, I went back to the Count and added it. At $93.98 for material and $67.93 for labor per diffuser, the pair came to $323.82.
+
+I can reuse that item on the next job. If the specs change, I’ll need to fill in any gaps in the library. When I’m looking at an unfamiliar system, I’d rather have Quotr’s Agent start the list from the plans.
 
 ## Which runs make up those 12.6 feet?
 
-Page 2 of the Quotr PDF shows the marked-up plan with the lengths and counts for that sheet right underneath. Follow the orange lines and you can pick out the diagonal and horizontal runs on the right and the short piece on the left.
+Page 2 of Quotr’s marked-up PDF has the plan above the quantities. I can follow the orange lines from the diagonal to the horizontal run and pick out the short piece on the left.
 
-![Figure 11. Two details from the same PDF page. The legend shows 12.6 LF of rigid duct and 3.8 LF of flex.](../images/posts/quotr-vs-stack-hvac-takeoff-quotr-pdf.png)
+![Quotr export with the plan and matching quantities: 12.6 LF of rigid duct and 3.8 LF of flex](../images/posts/quotr-vs-stack-hvac-takeoff-quotr-pdf.png)
 
-*Figure 11. Two details from the same PDF page. The legend shows 12.6 LF of rigid duct and 3.8 LF of flex.*
+*Figure 11. Two details from the same page. Orange is 12.6 LF of rigid duct. Purple is 3.8 LF of flex.*
 
-In STACK, I selected Full Sheet and checked Takeoffs and Annotations. The one-page color PDF showed the diffusers and duct runs without a quantity table. I could also add a Legend before printing to show quantities on the plan.
+In STACK, I chose Full Sheet and checked Takeoffs and Annotations. The color PDF showed the two diffusers and all three duct segments. The PDF didn’t include a quantity table. To show quantities on the drawing itself, I could add a Legend before printing.
 
-![STACK PDF detail. Dark blue marks rigid duct, green marks flex, and the teal checks mark the diffusers.](../images/posts/quotr-vs-stack-hvac-takeoff-stack-pdf.png)
+![STACK color takeoff export with duct segments and counted diffusers](../images/posts/quotr-vs-stack-hvac-takeoff-stack-pdf.png)
 
-*STACK PDF detail. Dark blue marks rigid duct, green marks flex, and the teal checks mark the diffusers.*
+*Detail from STACK’s PDF. Navy is rigid duct, green is flex, and the dark teal checks mark the diffusers.*
 
-To get the quantities, I opened Takeoff Quantity under Reports and downloaded a separate PDF. The 8-inch row showed 11.83 feet. I’d placed the endpoints a little differently on the two takeoffs. To check my work, I opened the STACK plan and report side by side. In Quotr, I had both on one page.
+I opened the quantity report from STACK’s Reports tab beside the plan. It shows my original 11.83 feet. I adjusted the endpoints to 11.63 feet before extending the run. Quotr’s PDF shows the revised length of 12.6 feet.
 
-![These rows from the STACK quantity report show lengths. The hanger and wrap calculations are in the estimate.](../images/posts/quotr-vs-stack-hvac-takeoff-quantity-report.png)
+![STACK quantity report showing 11.83 feet of 8-inch rigid round duct on the initial takeoff](../images/posts/quotr-vs-stack-hvac-takeoff-quantity-report.png)
 
-*These rows from the STACK quantity report show lengths. The hanger and wrap calculations are in the estimate.*
+*STACK’s quantity report shows length. The wrap and hanger calculations are in the estimate.*
 
 ## Why does $323.82 show up twice in Excel?
 
-If I just need quantities, STACK’s Takeoff Quantity report exports neatly to Excel. I get one row for each of the 24 takeoffs, ready to drop into my own template. To check costs, I exported the estimate as well.
+For quantities alone, I’d use STACK’s Takeoff Quantity export. It gives me one row per takeoff, 24 in all, ready for my template. To check costs, I also exported the Worksheet from Estimate.
 
-I looked for the two 200 CFM diffusers in the Worksheet tab of the STACK export. There they were on row 3, then again on row 4. Both rows showed a quantity of two and $323.82 in the last column.
+I looked up the two 200 CFM diffusers. There they were on row 3, and again on row 4. Both rows showed a quantity of two and a subtotal of $323.82.
 
-Look at where the name falls. On row 3 it’s under Group. On row 4 it’s under Item Name. The group total already includes the item below it. If I summed the entire Subtotal column, I’d charge for four diffusers instead of two.
+Look at the column headers. Row 3 is the Group subtotal. Row 4 lists the same pair under Item Name. If I summed the entire Subtotal column, I’d charge for four diffusers.
 
-| STACK row | Group | Item Name | Qty. | Subtotal |
-| --- | --- | --- | ---: | ---: |
+| STACK row | Group | Item Name | Qty | Subtotal |
+| --- | --- | --- | --- | --- |
 | 3 | 200 CFM diffuser |  | 2 EA | $323.82 |
 | 4 |  | 200 CFM diffuser | 2 EA | $323.82 |
 
-Before I copy the data into my template, I filter out rows with a blank Item Name. That leaves me with 34 detail rows across 24 groups. For 8-inch rigid duct alone, I can see what I’m paying for hangers, wrap, and sheet metal.
+I filter for rows with an Item Name before moving anything into my template. This room had 24 group rows and 34 detail rows. Under the 8-inch duct alone, I found separate charges for hangers, wrap, and sheet metal.
 
-### What if the client wants material and labor broken out?
+### What if the client wants labor and material broken out?
 
-The STACK export gives me the unit cost for each. To get separate totals, I’d multiply the purchase quantity by each unit cost. In the Current View tab of Quotr’s export, I can read both totals on the same row.
+My STACK export gives me unit costs. To get separate totals, I multiply the purchase quantity by each rate. In Quotr’s Current View export, both totals are already on the same row.
 
-| Quotr line item | Qty. | Labor hrs. | Material | Labor | Total |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 200 CFM diffuser | 2 EA | 1.00 | $187.96 | $135.86 | $323.82 |
+| Quotr item | Qty | Hours | Material | Labor | Total |
+| --- | --- | --- | --- | --- | --- |
+| 200 CFM diffuser | 2 EA | 1.00 h | $187.96 | $135.86 | $323.82 |
 
-The unit prices match, and both estimates come to $323.82 for the pair. When a client asks for the breakdown, I reach for the Quotr export. It saves me a round of filtering and two columns of formulas.
+The diffuser prices match down to the penny. I’d send the Quotr breakdown because I can skip the filtering and two extra formulas.
 
-## Why I’d start my next HVAC takeoff in Quotr
+## How much time would I set aside for this room?
 
-Doing the takeoff in Quotr first gave me a head start in STACK. I knew to turn to page 15, and when it came time to build the library, I already had a list broken out by airflow, duct size, and pricing unit.
+I traced 15 segments and marked 22 locations. I’d allow three minutes for that in either tool. Most of the work is looking up prices, setting up items, and linking them to lengths and counts.
 
-Give me a fresh set of plans and I’d still open Quotr first. If I spot a tiny note like V.D. (TYP.), I can send a screenshot to the Agent right next to the drawing and check the other branches while I’m there. That beats remembering the dampers halfway through the takeoff and having to double back.
+From plan review through final checks and export, I’d budget 10 to 15 minutes in Quotr. In STACK, I’d allow 25 to 35 minutes with a stocked library or 40 to 60 minutes starting from scratch.
 
-What sold me, though, was that extra foot. I changed one line on the plan. The duct went up $34.74 and the wrap went up $14.52. How many times did I have to reenter that length? Not once.
+| Time budget (minutes) | Quotr | STACK New library | STACK Existing library |
+| --- | --- | --- | --- |
+| Review plans and scope | 1–2 | 3–5 | 3–5 |
+| Set up items and check sizes | 2–3 | 5–8 | 5–8 |
+| Build library and set conversions | — | 15–25 | — |
+| Trace runs and count items | 3 | 3 | 3 |
+| Check and enter prices; link formulas | 2–4 | 10–13 | 10–13 |
+| Extend duct and check costs | 1 | 1–2 | 1–2 |
+| Review and export PDF and Excel | 1–2 | 3–4 | 3–4 |
+| Total (minutes) | 10–15 | 40–60 | 25–35 |
+
+### How much work can I reuse on the next bid?
+
+Even one 8-inch run needs three calculations. Duct goes by weight, wrap by area, and hangers by spacing. Each has its own material and labor rates.
+
+Quotr’s Agent builds the list with suggested unit prices. The two to three minutes I allow for setup include reviewing the first 32 items and trimming the list to 31. I’d give myself another two to four minutes to verify prices and link the formulas.
+
+I built 30 items in STACK for this room. Allowing 30 to 50 seconds per item for names, units, and conversions puts setup at 15 to 25 minutes. I can skip that step the next time the specs match.
+
+I did the Quotr takeoff first, so I already had the page number and reviewed item list when I opened STACK. The table assumes I’d start on the same sheet with unit prices handy in either tool. I’d budget extra time for supplier quotes.
+
+## Doing your own HVAC takeoff?
+
+The next time a revised set lands on my desk, I’ll open Quotr first. When the plans have changed a few times and the bid is due soon, I want the plan and the estimate side by side.
+
+In [Quotr Software for HVAC](https://quotr.ai/software/trades/hvac/), draw a box around one room and ask the Agent to list the branches and suggest unit prices. Check the rates and conversion factors, then link the duct, wrap, and hangers to one length.
+
+Drag an endpoint and watch which lines change. Here, the duct and wrap added $49.26, and the crew still needed two hangers. If the client asks about the increase, I can point to the run and walk through each charge.
+
+## Bid due soon and everyone’s tied up?
+
+Send the latest plans and your bid deadline to [Quotr Estimating Service](https://quotr.ai/service/). If you only need a partial takeoff update, include the revised sheet numbers and tell us which areas or systems to cover.
+
+Before we send the estimate back, we check the scope against the drawings. Take the lone V.D. (TYP.) callout. Checking all three branches against Note 11 keeps two dampers from slipping out of the bid.
+
+We also check for double counting. Those two $323.82 rows covered the same pair of diffusers. Only one belongs in the total.
+
+You’ll get a marked-up PDF, an Excel estimate with quantities and costs, and an editable Quotr project. When the next revision comes in, you can pick up where we left off.
 
 ## References
 
