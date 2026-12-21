@@ -1,7 +1,7 @@
 ---
 title: Quotr vs STACK for Flooring Estimates
-description: A Quotr estimator compares flooring takeoffs, waste, labor costs, and
-  scope changes in Quotr and STACK using a hotel guest room as an example.
+description: A Quotr estimator compares how Quotr and STACK handle flooring changes
+  and shows how review time can vary across 200 hotel rooms.
 slug: quotr-vs-stack-for-flooring-estimates
 pubDate: 2026-12-18
 authors:
@@ -16,18 +16,18 @@ category:
   - software
 showOn:
   - industry-insights
-bannerImage: ../images/posts/quotr-vs-stack-for-flooring-estimates-03-quotr-ai-agent.jpg
-bannerImageAlt: Quotr AI Agent beside a color-coded guest room flooring takeoff
-postBannerImage: ../images/posts/quotr-vs-stack-for-flooring-estimates-03-quotr-ai-agent.jpg
-postBannerImageAlt: Quotr AI Agent beside a color-coded guest room flooring takeoff
+bannerImage: ../images/posts/quotr-vs-stack-for-flooring-estimates-10b-quotr-revision-costs.jpg
+bannerImageAlt: Quotr compares five flooring costs before and after a tile layout change
+postBannerImage: ../images/posts/quotr-vs-stack-for-flooring-estimates-10b-quotr-revision-costs.jpg
+postBannerImageAlt: Quotr compares five flooring costs before and after a tile layout change
 ---
 Authors: [Quotr.ai](../authors/quotr-ai.md)
 
-**How one extra row of tile changes a bid**
+**One more row of tile. Which costs change?**
 
-Suppose the designer extends the entry tile one row farther into a hotel guest room. How many line items change? More tile and less carpet are easy to spot. The acoustic underlayment and carpet pad are easier to miss. And if the metal transition strip moves, does it get any longer?
+Suppose the designer extends the entry tile one row farther into a hotel guest room. That means more tile and less carpet. What happens to the acoustic underlayment and carpet pad? If the metal transition strip moves, does it get any longer?
 
-As an estimator at Quotr, I start by selecting the area that changed on the plan. Quotr shows me which line items use that measurement. When a colleague asks how I got a quantity, I can follow the formula back to the drawing and show them exactly what I included.
+As an estimator at Quotr, I start by selecting the area that changed on the plan. I can see which line items use that measurement. When I review the bid, I can also follow a line item’s formula back to the drawing and show exactly what the quantity covers.
 
 ## Using one measurement in several line items
 
@@ -43,17 +43,33 @@ In both Quotr and STACK, I set the drawing scale, measure carpet and tile by are
 
 *Figure 2. STACK shows each takeoff in a different color.*
 
-## Drafting and revising the flooring scope with Quotr AI
+## Drafting the scope and splitting carpet costs with Quotr AI
 
-I ask the Quotr AI Agent to review the finish schedule, floor plan, and threshold details. It can list materials and installation tasks and flag gaps in the supply scope. I check the draft against the drawings. Did we miss the carpet pad or count a transition twice?
+Even before I have a matching assembly in my library, I can ask [Quotr AI](https://quotr.ai/prompt-library) to list materials and installation tasks from the finish schedule and threshold details. If the owner wants to supply the carpet, I can follow up in plain English and ask AI to split the installed price into carpet, pad and labor without changing the total.
 
-![An unsent draft in the Quotr AI Agent beside the finish plan](../images/posts/quotr-vs-stack-for-flooring-estimates-03-quotr-ai-agent.jpg)
+![Use the finish schedule and threshold details to draft the flooring scope for this guest room. List carpet, pad, tile, acoustic underlayment, and transitions separately. Include installation steps for each item. If the drawings don’t say who supplies an item, flag it for review.](../images/posts/quotr-vs-stack-for-flooring-estimates-03a-quotr-scope-prompt-en.jpg)
 
-*Figure 3. An unsent draft in the Quotr AI Agent beside the finish plan. See the Quotr Prompt Library for more examples.*
+*Figure 3a. A draft prompt for the flooring scope.*
 
-Suppose the owner decides to supply the carpet, but my estimate groups carpet and pad together. I ask Quotr AI, “Split this line item. Remove only the cost of the carpet. Keep the pad and installation labor. Flag handling costs for review.” I can reuse the takeoff and check the revised scope against the contract.
+![The sent message asks Quotr AI to split the installed carpet price into carpet, pad and labor without changing the total.](../images/posts/quotr-vs-stack-for-flooring-estimates-03b-quotr-sent-instruction.jpg)
 
-In STACK, I can group material and labor Items into reusable Assemblies and attach them to a takeoff. Setup takes longer if the library lacks a matching carpet. I have to create or copy an item, enter or adjust its name, units, and coverage by hand, then add it to the estimate.
+*Figure 3b. The request I sent to split the installed price.*
+
+![The Quotr AI approval card shows 233.7 SF of carpet installation, 3.9 hours and $233.70.](../images/posts/quotr-vs-stack-for-flooring-estimates-03-quotr-ai-agent.jpg)
+
+*Figure 3c. I check labor hours and cost before approval.*
+
+![Quotr AI splits $1,168.50 into $701.10 of carpet, $233.70 of pad and $233.70 of labor.](../images/posts/quotr-vs-stack-for-flooring-estimates-03b-quotr-carpet-cost-split.jpg)
+
+*Figure 3d. The three lines add up to the original price.*
+
+Figure 3 uses sample rates. Before clicking Approve, I checked the pad cost and the 3.9 hours allowed for installation. The three lines still totaled $1,168.50. I could now deduct $701.10 for the owner-supplied carpet while keeping the pad and labor in my bid.
+
+![Quotr’s Cost details now lists carpet, pad and installation separately in the five-line example.](../images/posts/quotr-vs-stack-for-flooring-estimates-03c-quotr-applied-costs.jpg)
+
+*Figure 3e. Quotr’s Cost details now lists carpet, pad and installation separately in the five-line example.*
+
+In STACK, I can reuse [Assemblies](https://support.stackct.com/hc/en-us/articles/47345427117715-What-is-an-Assembly) that already separate material and labor Items. If my library has only a bundled price, I split it manually. I [create or copy items](https://support.stackct.com/hc/en-us/articles/47345418272019-Create-Edit-or-Delete-Custom-Items), enter their units, prices and coverage, then attach them to the takeoff.
 
 ![STACK’s Company Library lets estimators choose existing Items and Assemblies.](../images/posts/quotr-vs-stack-for-flooring-estimates-04-stack-company-library.jpg)
 
@@ -61,40 +77,62 @@ In STACK, I can group material and labor Items into reusable Assemblies and atta
 
 ## Tracing a quantity back to the drawing
 
-Quotr’s Cost details view shows the formula, net quantity, waste allowance, and unit side by side. For carpet, I check the measured area, then account for roll width, seam layout, and cutting waste. I multiply the order quantity by the supplier’s unit price. If the crew bills by the square foot installed, I apply the labor rate to the net area. That keeps cutting waste out of the labor estimate.
+In Quotr’s Cost details view, I check the formula, net quantity, waste allowance and unit side by side. For example, 233.70 SF of carpet plus 10% waste gives me 257.07 SF before I check roll width, seams and ordering units. If the crew charges by installed area, I price labor on the original 233.70 SF.
 
-![The highlighted carpet and pad line in Quotr shows the measurement ID, net area, and waste allowance.](../images/posts/quotr-vs-stack-for-flooring-estimates-05-quotr-cost-details.jpg)
+![Quotr’s Cost details shows net quantities, waste and units. The carpet and pad line is highlighted.](../images/posts/quotr-vs-stack-for-flooring-estimates-05-quotr-cost-details.jpg)
 
-*Figure 5. The highlighted carpet and pad line in Quotr shows the measurement ID, net area, and waste allowance.*
+*Figure 5. Quotr’s Cost details shows net quantities, waste and units. The carpet and pad line is highlighted.*
 
-Why do the bathroom tile and the underlayment cover different areas? I click the link icon next to the tile quantity in Quotr. The formula includes the bathroom floor and the shower curb. I follow the page references back to the drawings and check both measurements. The underlayment formula should include the entry and bathroom floors and exclude the curb.
+Why don’t bathroom tile and underlayment match? I click the link beside the tile quantity and follow the two page references to the bathroom floor and shower curb. The curb gets tile, but the acoustic underlayment stops at the floor. I check that its formula adds just the entry and bathroom floor areas.
 
-![Quotr shows both measurements in the tile formula, with quantities and links to the drawing pages.](../images/posts/quotr-vs-stack-for-flooring-estimates-06-quotr-quantity-bindings.jpg)
+![Quotr’s Bindings panel shows the two areas included in the tile quantity.](../images/posts/quotr-vs-stack-for-flooring-estimates-06-quotr-quantity-bindings.jpg)
 
-*Figure 6. Quotr shows both measurements in the tile formula, with quantities and links to the drawing pages.*
+*Figure 6. Quotr’s Bindings panel shows the two areas included in the tile quantity.*
 
-STACK uses a coverage rate to convert measurements into purchase quantities. I can set separate formulas for materials and labor. If a replacement tile covers fewer square feet per carton, I need to change the rate by hand or I risk ordering too few cartons. A rate change in the Estimate Worksheet applies only to that estimate. To reuse the new rate on future bids, I also have to update the library item separately.
+STACK uses a [coverage rate](https://support.stackct.com/hc/en-us/articles/47345394808851-What-is-an-Item-TE) to convert measured area to purchase units. Materials and labor can have separate formulas. If a new tile covers fewer square feet per carton, I have to adjust that rate manually. An edit in the [Estimate Worksheet](https://support.stackct.com/hc/en-us/articles/47345589406739-Estimate-Worksheet-Overview-TE) affects the current estimate. To reuse the rate, I also update the library item.
 
 ![The carpet item in STACK converts measured square meters to square feet for purchasing.](../images/posts/quotr-vs-stack-for-flooring-estimates-07-stack-coverage.jpg)
 
 *Figure 7. The carpet item in STACK converts measured square meters to square feet for purchasing.*
 
-## Finding the line items affected by a plan revision
+## What updates automatically when the plan changes?
 
-To check that extra row of tile, I open Quotr’s Measurement panel and click the link icon beside the entry floor measurement. Figure 8 shows the tile, underlayment, and setting materials I expected. The item that catches my eye is tile demolition.
+When the plan changes, I select the entry floor in Quotr’s Measurement panel and click the link on the right to see which line items use that area. I do the same for the carpet. That gives me the materials and labor to review on both sides of the transition.
 
-![Quotr links the entry floor measurement to underlayment, demolition, tile, and setting materials.](../images/posts/quotr-vs-stack-for-flooring-estimates-08-quotr-linked-items.jpg)
+![Quotr lists linked estimate items with their quantities and units.](../images/posts/quotr-vs-stack-for-flooring-estimates-08-quotr-linked-items.jpg)
 
-*Figure 8. Quotr links the entry floor measurement to underlayment, demolition, tile, and setting materials.*
+*Figure 8. Quotr lists linked estimate items with their quantities and units.*
 
-If the new tile extends into a carpeted area, the amount of old tile to remove stays the same. I check that the demolition formula still uses the original tile area. Then I review the carpet, pad, and labor for the smaller carpeted area. If the transition simply shifts over, its length stays the same too.
+Once I update the boundaries, both Quotr and STACK recalculate linked quantities using their existing formulas. The tile and acoustic underlayment areas grow. The carpet, pad and installation quantities fall. If the transition strip simply shifts position, its length stays the same.
 
-STACK recalculates quantities when I change an area. Switching from a straight tile layout to a diagonal one takes more work. I have to review the waste allowance, manually adjust the assembly inputs or formulas as needed, and check the labor rate. If only some rooms change, I also need to verify which ones use the new rules.
+I check new flooring against the finish plan and removals against the demolition plan. If the removal scope and rates stay the same, so does the demolition cost. I also check how the measured area converts to the supplier’s purchase units.
 
-![STACK shows the measured unit, purchase unit, and coverage rate for the entry tile.](../images/posts/quotr-vs-stack-for-flooring-estimates-09-stack-tile-item.jpg)
+![STACK shows the measured unit, purchase unit and coverage rate for the tile.](../images/posts/quotr-vs-stack-for-flooring-estimates-09-stack-tile-item.jpg)
 
-*Figure 9. STACK shows the measured unit, purchase unit, and coverage rate for the entry tile.*
+*Figure 9. STACK shows the measured unit, purchase unit and coverage rate for the tile.*
+
+## How I save time on flooring revisions with Quotr
+
+**1. Find affected items on the plan.** When the entry tile extends one row farther, I open the links for both tile and carpet. I can see the materials and labor on each side of the boundary without searching the entire estimate.
+
+**2. Update related items in one request.** For the five fixed quantities in Figure 3e, I asked Quotr AI to add 12 SF each to tile and underlayment and deduct 12 SF each from carpet, pad and installation. If the pattern changes to diagonal and STACK has no matching assembly, I manually [adjust the assembly inputs](https://support.stackct.com/hc/en-us/articles/47345624179347-Add-or-Remove-Items-and-Assemblies-in-the-Estimate-Worksheet). In Quotr, I ask AI to update both waste and labor rates at once.
+
+**3. Review quantities and costs together.** Before approval, I check all five proposed quantities against the originals on one card. After approval, AI shows how each line contributes to the $132 increase per room. I can skip building a separate comparison table.
+
+![Tile and underlayment gain 12 SF each. Carpet, pad and installation each lose 12 SF.](../images/posts/quotr-vs-stack-for-flooring-estimates-10a-quotr-revision-approval.jpg)
+
+*Figure 10a. Five edits on one approval card.*
+
+![Quotr shows the five costs before and after the change, from $2,058.80 to $2,190.80.](../images/posts/quotr-vs-stack-for-flooring-estimates-10b-quotr-revision-costs.jpg)
+
+*Figure 10b. Replacing 12 SF of carpet with tile adds $132 per room.*
+
+![After approval, the subtotal in Cost details rises from $2,058.80 to $2,190.80.](../images/posts/quotr-vs-stack-for-flooring-estimates-10c-quotr-updated-costs.jpg)
+
+*Figure 10c. Sample rates include waste. Each square foot adds $14 for installed tile and $2 for underlayment, less $5 for carpet, pad and labor. The subtotal rises from $2,058.80 to $2,190.80 per room, an increase of $26,400 across 200 rooms before markup.*
+
+Suppose revising a typical guest room estimate takes **10 minutes** less in Quotr than in STACK. If 200 rooms share five layouts and I revise one estimate per layout, I save **50 minutes**. If all 200 rooms require individual revisions, I save **33 hours 20 minutes**.
 
 ## The takeaway
 
-STACK’s reusable assemblies save time when the flooring system stays the same. When plans or supply responsibilities change often, I prefer Quotr. AI helps me split costs, and the links between the plan and the estimate show me which lines to check. I can explain why that extra row of tile calls for more underlayment without adding a square foot of tile demolition.
+STACK’s standard assemblies save time when the work repeats and the library is ready. When plans or supply responsibilities change often, I prefer Quotr. AI helps me draft the scope and separate material and labor costs. I can find the affected items on the plan, check each formula, then ask AI to update the items together and show the price difference.
