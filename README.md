@@ -4,10 +4,11 @@ A read-only copy of the Quotr blog so the articles can be read in this repo. Not
 
 Posts live in `posts/`. Each file keeps its original frontmatter. Image paths point at `images/` (copied from the blog's `public/images`), and the author line under the frontmatter points at `authors/`. The `authors` ids in frontmatter use the same filenames. Links to other articles still go to the published pages on quotr.ai.
 
-121 published posts, 2 drafts, 12 authors, 299 images.
+122 published posts, 2 drafts, 13 authors, 299 images.
 
 ## Posts
 
+- 2026-12-18 — [Quotr vs. STACK for Electrical Takeoff: How I Checked Lighting Across 70 Apartments](posts/quotr-vs-stack-for-electrical-takeoff-how-i-checked-lighting-across-70-apartments.md) — [Wenjing Lin](authors/wenjing-lin.md)
 - 2026-12-07 — [Data Center Construction Outlook 2027: Spending, Costs and Contractor Opportunities](posts/data-center-construction-2027-outlook.md) — [Hanyang Liu](authors/hanyang-liu.md)
 - 2026-12-07 — [Free Construction Estimating Software: Quotr's 30-Day Free Trial (Holiday Offer)](posts/free-construction-estimating-software.md) — [Quotr.ai](authors/quotr-ai.md)
 - 2026-12-07 — [Storm-Season Roof Repair Pricing in Southern California: What Roofers Need to Know for El Niño](posts/storm-season-roof-repair-pricing-southern-california.md) — [Quotr.ai](authors/quotr-ai.md)
@@ -147,6 +148,7 @@ These were `draft: true` in the blog repo.
 - [Ruishan Gao](authors/ruishan-gao.md)
 - [Shunjiang Liu](authors/shunjiang-liu.md)
 - [Tianyi Zong](authors/tianyi-zong.md) — COO @ Quotr.ai
+- [Wenjing Lin](authors/wenjing-lin.md)
 - [Xian Li](authors/xian-li.md) — Cost Estimator
 - [Yu Wang](authors/yu-wang.md)
 
