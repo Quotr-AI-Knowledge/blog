@@ -26,7 +26,9 @@ When I start a tile takeoff, I usually go straight to the finish schedule. It gi
 
 When the same tile shows up in several rooms across multiple floors, how do I make sure I haven’t missed a location? And how do I check that the quantities I took off the plans and elevations made it into the estimate correctly?
 
-I worked from the same Rev 3 drawings for a senior living project in Quotr and STACK. After locating every instance of FL-04, I narrowed the scope to one restroom and one fireplace. I took off five items, priced them and traced each estimate line item back to the drawings.
+I priced five items for one restroom and one fireplace using the same Rev 3 drawings for a senior living project. My total was \$2,748.62 in Quotr and \$2,798.18 in STACK, a difference of \$49.56 (1.8%).
+
+With the drawings uploaded, I’d budget 16–27 minutes in Quotr and 27–43 minutes in STACK for this scope.
 
 ## 1. How I found all six locations for FL-04
 
@@ -80,7 +82,7 @@ In STACK, I set up four Area takeoffs and one Linear takeoff. Once I’d traced 
 
 ## 4. Where do the floor tile and tile base stop at the doorway?
 
-In Quotr, I zoomed in on the north wall, the wet wall in this restroom. Following the short line by the sink would have put a jog in the base. I moved that segment back to the face of the wall and checked both door jambs. My estimate carried 57.35 square feet (SF) of floor tile from S4 and 27.06 linear feet (LF) of tile base from L3.
+In Quotr, I straightened the jog by the sink so the base followed the north wall. I checked that the base stopped at both door jambs, leaving the opening clear. My final takeoff was 57.35 SF of floor tile and 27.06 LF of base.
 
 In STACK, I used Detect → Rooms to find the restroom. By the time I checked about 43 seconds later, the room outline and full perimeter were visible. I traced the floor tile and base separately because they stop at different points.
 
@@ -108,7 +110,7 @@ Using the full perimeter would have added about \$43 in direct costs for this re
 
 ID-1.40 shows WB-03 on every wall. Using the full base run to calculate wall tile would pick up walls that don’t get TL-06. I measured straight along the face of the wet wall, then followed the TL-06 leader on Elevation 6 on ID-2.10. The tile runs from the top of WD-03 to the ceiling.
 
-In Quotr, I opened S5 and checked that the pink area the AI Agent had drawn stopped at the ceiling and didn’t extend down into WD-03. I assumed the tile ran continuously behind the mirror and kept the full 26.15 SF.
+In Quotr, I checked that the pink area the AI Agent drew ran from the top of WD-03 to the ceiling. I assumed the tile continued behind the mirror and kept the full 26.15 SF.
 
 In STACK, I selected New Measurement → Area on Elevation 6 of ID-2.10. From the upper left corner, I traced the ceiling line and both sides of the band, then closed the outline along the joint between TL-06 and WD-03. With the same allowance for tile behind the mirror, I measured 26.35 SF.
 
@@ -139,7 +141,7 @@ Figure 6. The inner surround and plinth measure 10.20 SF in Quotr (blue, left) a
 
 ### Where I check for gaps and overlaps
 
-Quotr’s AI Agent had already excluded the firebox opening. I followed the blue outline to both ends of the plinth and kept the net area of 10.20 SF for S7. The outer mosaic surround, S6, measured 8.35 SF.
+Quotr’s AI Agent had already excluded the firebox opening. I checked that the blue outline included both ends of the plinth. The inner surround and plinth came to 10.20 SF, and the outer mosaic measured 8.35 SF.
 
 In STACK, I used New Measurement → Area to trace TL-04 and TL-01 separately. I then used a rectangular Cutout to remove the firebox opening from TL-01. That left 10.15 SF for the inner surround and plinth and 8.48 SF for the outer mosaic.
 
@@ -147,24 +149,26 @@ I zoom in where the arch meets each vertical edge to check for gaps or overlaps 
 
 ## 7. From five measurements to five priced items
 
-I reviewed the work in Quotr in two passes. When I approved the AI Agent’s request to save the five measurements, I checked the outlines on the drawings. Once the AI Agent had created the five estimate line items and linked the quantities, I checked the material, unit and measurement ID on each line.
+After I approved the five measurements in Quotr, I checked the outlines against the drawings. The AI Agent then created five line items and linked the quantities. I checked the material, unit and measurement ID on each line.
 
 | ![Quotr approval details for measurements L3 and S5.](../images/posts/quotr-vs-stack-tile-takeoff-quotr-review-details.png) | ![Selected FL-04 measurement on the restroom plan.](../images/posts/quotr-vs-stack-tile-takeoff-quotr-floor-estimate-link.png) |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 Figure 7. In the AI Agent’s approval details (left), L3 excludes the doorway and S5 notes the mirror assumption. Selecting FL-04 in the estimate brings up the corresponding floor area (right).
 
-After moving the north wall segment, I reopened FL-04 and WB-03 in the estimate to verify that both links reflected the change. S4 showed 57.35 SF of floor tile and L3 showed 27.06 LF of tile base.
+I checked the two items affected by the north wall adjustment first. S4 showed 57.35 SF of FL-04 floor tile and L3 showed 27.06 LF of WB-03 base. I traced S5 to the wet wall, S6 to the outer mosaic and S7 to the inner surround and plinth.
+
+I gave the AI Agent the project ZIP code and asked it to look up suggested local material prices and labor rates and fill them in on the estimate.
 
 ![Quotr estimate showing five measurement IDs, net quantities, units, material costs, labor costs and a direct cost of $2,112.43.](../images/posts/quotr-vs-stack-tile-takeoff-quotr-estimate.png)
 
 Figure 8. Quotr shows the linked measurement ID, quantity, unit, material cost and labor cost for each tile item. The five items total \$2,112.43 in direct costs.
 
-In STACK, attaching a library item to each takeoff automatically carried the quantity over to the estimate worksheet. I checked the product description, unit costs and waste factor on each line. For TL-06, I used a 4″ × 4″ library item as a placeholder for the 5″ × 5″ tile shown on the drawings. Before bidding, I’d price the specified tile and installation method.
+In STACK, I attached a library item to each takeoff. The quantities carried over to the worksheet, where I checked the specs, unit costs and waste factors. For TL-06, I used a 4″ × 4″ library item as a placeholder for the 5″ × 5″ tile on the drawings. Before bidding, I’d verify pricing in both estimates against the specified tile and installation details.
 
 ## 8. If I order 10% extra tile, does labor go up too?
 
-In STACK, I used the same reference material prices, target labor rates per installed unit and waste factors as in Quotr. I kept each takeoff’s net quantities so I could see how differences in the measured scope affected the price.
+I entered Quotr’s material prices in STACK and matched the labor cost per installed SF or LF. I used the same waste percentages in both estimates and kept each takeoff’s net quantities.
 
 | **Finish**   | **Unit** | **Waste** | **Quotr net** | **STACK net** | **Quotr cost** | **STACK cost** |
 |--------------|----------|-----------|---------------|---------------|----------------|----------------|
@@ -182,7 +186,9 @@ Figure 9. In STACK, the FL-04 group total and the item directly below it both sh
 
 ### Why are there two labor rates for the same floor tile?
 
-On the FL-04 item row in Figure 9, STACK applies \$6.60/SF to the purchase quantity of 64.40 SF. The group row shows the equivalent rate of \$7.26/SF for 58.55 SF installed. Using the unrounded quantities from the export, I get \$425.07 in labor either way. Dividing \$7.26 by 1.10 gives \$6.60, so the 10% waste allowance didn’t increase my labor cost.
+Suppose I install 100 SF and order 110 SF to allow for cuts and breakage. At \$7.26 per installed SF, I budget \$726 for labor. To get the same \$726 on a worksheet that uses all 110 SF, I enter \$6.60 per purchased SF. If I change the waste allowance, I need to recalculate that rate.
+
+That’s why Figure 9 shows two labor rates for FL-04. With 10% waste, the item row shows \$6.60/SF for 64.40 SF purchased, and the group row shows \$7.26/SF for 58.55 SF installed. Using the unrounded quantities from the STACK export, both give \$425.07 in labor.
 
 I divided the labor cost for each of the other four items by its net installed quantity. All four rates matched my targets to the nearest cent.
 
@@ -217,7 +223,7 @@ The Quotr test project already included all four charges. I verified the rates a
 
 Figure 10. STACK’s Basis Amount column shows \$2,150.59 for the three charges on direct cost and \$1,099.46 for material tax.
 
-I labeled the insurance allowance “Insurance Tax” in STACK to match the amount covered by “Insurance” in Quotr. Using unrounded figures, the four STACK charges total \$647.59. The displayed amounts add up to a penny more.
+In STACK, I named the line “Insurance Tax” and applied the same 5% insurance allowance as in Quotr. The four STACK charges total \$647.59 before rounding each line to cents. Adding the displayed amounts gives a penny more.
 
 STACK came in 1.80% higher. Of the \$49.56 difference, \$38.16 came from direct costs and \$11.40 from the four additional charges.
 
@@ -237,7 +243,7 @@ With the same test rates in both estimates, I still need the drawings to judge w
 
 ## 10. How much time would I allow from plan review to export?
 
-With all eight sheets uploaded, reference prices on hand and usable items in the STACK library, I’d budget 14 to 24 minutes in Quotr and 24 to 38 minutes in STACK. These are my estimates for one person, including wait time. I didn’t time either workflow from start to finish.
+With eight sheets uploaded, I’d budget 16–27 minutes in Quotr and 27–43 minutes in STACK for one estimator, including processing time. In STACK, I used existing library items and allowed time to enter Quotr’s reference prices. I didn’t need a separate price search.
 
 ### Estimated time by task (minutes)
 
@@ -247,16 +253,19 @@ With all eight sheets uploaded, reference prices on hand and usable items in the
 | Measure or review three restroom finishes    | 3–5       | 6–9       |
 | Trace or check both surrounds and the cutout | 2–4       | 4–7       |
 | Set up or review five estimate line items    | 3–5       | 5–8       |
+| Look up or enter rates and check pricing     | 2–3       | 3–5       |
 | Check charges and export the estimate        | 2–4       | 4–6       |
-| **Total minutes**                            | **14–24** | **24–38** |
+| **Total minutes**                            | **16–27** | **27–43** |
 
 I leave time to try a second search term. In STACK, FIREPLACE didn’t bring up the elevation I needed. LIBRARY took me to the right room.
 
-In STACK, I’d allow 2–3 minutes for each of the three restroom finishes. That covers setting up the takeoff, reading the detail and tracing the finish once. In Quotr, I’d spend that part of the review checking the AI Agent’s wall line, the door opening and the height of the tile on the wet wall.
+In STACK, I’d allow 2–3 minutes per restroom finish to set up the takeoff, read the detail and trace it once. In Quotr, I’d check the wall line, the door opening and the height of the tile on the wet wall.
 
-I’d allow 1 to 1½ minutes per item in STACK to find it in the library and attach it to the takeoff. In Quotr, I’d review the five line items together, checking the materials, units and linked measurements.
+In Quotr, I’d allow 3–5 minutes to review the five line items and their links, plus 2–3 minutes for the ZIP code lookup and a quick check of the rates.
 
-A STACK template with the items and charges already in place would save setup time. In Quotr, I’d allow more time if the AI Agent’s outlines needed substantial adjustments. These ranges cover only this restroom and fireplace.
+In STACK, I’d allow 1 to 1½ minutes per item to find and attach it, plus 3–5 minutes across all five to enter prices, set waste factors and check the labor rate conversions.
+
+With an established company library in STACK, I could reuse current prices, labor rates and waste factors and focus my pricing checks on missing items, outdated rates and specialty finishes. A template with the charges already set up could also save time. In Quotr, I’d allow more time if the outlines needed extensive corrections.
 
 ## 11. Tile takeoff in Quotr and STACK, side by side
 
@@ -270,10 +279,10 @@ A STACK template with the items and charges already in place would save setup ti
 | TL-06 wall       | Check the edges of S5 and the mirror assumption.                       | Trace the upper band on the north elevation.                                              |
 | TL-04 mosaic     | Check the curve the AI Agent traced.                                   | Trace the outer mosaic along the arch.                                                    |
 | TL-01 inner tile | Verify the firebox opening and plinth.                                 | Trace the inner tile and use Cutout for the opening.                                      |
-| Price the work   | Review the five line items and measurement links the AI Agent created. | Attach library items to carry quantities into the worksheet. Set rates and waste factors. |
+| Price the work   | Review linked quantities. Have the AI Agent look up and enter rates by ZIP code. | Attach library items to bring in quantities. Enter Quotr’s reference rates, set waste and adjust labor rates. |
 | Add charges      | Verify existing rates and cost bases.                                  | Add four rows and select a cost basis for each.                                           |
 | Check the export | Trace line items back to their IDs and check costs.                    | Check item quantities and avoid counting group totals twice.                              |
 
-Before I submit an estimate, I go back to my location list. I found FL-04 in six places, so why am I pricing just one? I check the agreed scope to confirm that I left the other five out deliberately. Then I trace the FL-04 line item back to ID-1.30 and make sure the outline is in the restroom next to the library.
+In STACK, I traced all five finishes myself. In Quotr, I started with five outlines to review. That gave me more time to check details that could change my price. I caught the jog by the sink and still had to decide whether to include tile behind the mirror. Before bidding, I’d check the mounting detail. If it’s unclear, I’d state in my bid that I included tile behind the mirror.
 
-For TL-06, I go back to Elevation 6 on ID-2.10 to check the top and bottom of the tile band. Then I use ID-1.40 to verify that the wet wall belongs to that same restroom. On your next tile takeoff in Quotr, ask the AI Agent to list every location for one finish code by floor. Once you’ve priced the work, trace each quantity back to the drawings and account for every location on the list.
+I found FL-04 in six locations and priced just one. Before I submit the bid, I want to be able to point to the restroom next to the library on ID-1.30 and explain why the other five locations were outside my scope.
