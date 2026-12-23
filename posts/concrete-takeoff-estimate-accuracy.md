@@ -248,35 +248,111 @@ I ask the Agent to list exceptions, then follow the linked marks to verify dimen
 
 Save the original, compare it with the revision, and check for missing or duplicate lines. Then hand-check a line. For slab finishing, I want to know whether material waste also increased labor cost.
 
-## 08 · What explains the $11,527.51 increase in the bid?
+## 08 · What changed between $28,437.32 and $39,964.83?
 
-New items shift row numbers. I match the original and revised estimates by element, measurement ID and unit. For S2, I start with net quantity and work through materials, labor and waste.
+The first place I’d look is the connection between the existing concrete and the new foundation. The original estimate had no separate lines for drilling and injecting dowels, preparing the old surface, installing anchors or inspecting those connections. Together, those four lines cost $4,406.12 in the revised estimate.
+
+### Trace the bid through four project records
+
+With my approval, Quotr’s AI Agent added 14 lines and corrected three. Figure 5c shows the resulting $37,817.82 bid. Figure 5b starts the labor review at $37,853.91. The direct costs match, so I checked the $36.09 difference in markup and taxes.
+
+| Project record | Direct cost | Markup and taxes | Bid total |
+| --- | ---: | ---: | ---: |
+| Original (Figure 2) | $21,783.78 | $6,653.54 | $28,437.32 |
+| After additions and fixes | $29,098.31 | $8,719.51 | $37,817.82 |
+| Before labor edits (5b) | $29,098.31 | $8,755.60 | $37,853.91 |
+| After labor edits (5b) | $30,787.03 | $9,177.80 | $39,964.83 |
+
+![Quotr records a Type B stem wall formula correction, two finishing corrections and 14 added lines.](../images/posts/concrete-accuracy-05c-corrections.png)
+
+![After the update, direct cost is $29,098.31 and the bid is $37,817.82.](../images/posts/concrete-accuracy-05c-totals.png)
+
+*Figure 5c. Two excerpts from the same Quotr update. The first lists the edits. The second gives the totals before the labor review.*
+
+### What accounts for the first $9,416.59?
+
+The 14 additions and three corrections raised direct cost by $7,314.53. Markup and taxes rose by $2,065.97. Together they account for $9,380.50. The remaining $36.09 brings the increase before the labor edits to $9,416.59.
+
+| Change | Direct cost | Markup and taxes | Bid increase |
+| --- | ---: | ---: | ---: |
+| 14 additions, 3 fixes | +$7,314.53 | +$2,065.97 | +$9,380.50 |
+| Markup and tax gap | $0.00 | +$36.09 | +$36.09 |
+| 16 labor edits | +$1,688.72 | +$422.20 | +$2,110.92 |
+| **Total increase** | **+$9,003.25** | **+$2,524.26** | **+$11,527.51** |
+
+![10% material tax of $1,444.87 and a $39,928.74 bid.](../images/posts/concrete-accuracy-05d-tax-10.png)
+
+![10.25% material tax of $1,480.99 and a $39,964.83 bid.](../images/posts/concrete-accuracy-05d-tax-1025.png)
+
+*Figure 5d. Both screenshots use the revised labor rates. Compare the Material Tax and Overhead & Profit rows, then check the bid at the bottom of each panel.*
+
+> **How I checked the $36.09 difference**
+>
+> The material tax rose by $36.12 while overhead and profit fell by $0.03. The net increase was $39,964.83 − $39,928.74 = $36.09. That matches the earlier gap. These later screenshots provide a cross-check. They don’t establish which settings changed in the earlier version.
+
+I count the $36.09 once. The paired totals in Figure 5b isolate the labor edits at $2,110.92. Adding that to $9,416.59 reconciles the full $11,527.51 increase.
+
+> **What I’d still check on Sheet S-2**
+>
+> The Agent left the plan marks unchanged. The estimate still uses four Type A pads and five Type B pads. The Agent suggested two of each. I’d recount both types, verify the five Type C locations and measure the provisional 50 LF of continuous footing before submitting the bid.
+
+The $39,964.83 figure records a working estimate. To judge accuracy, I’d check the quantities against the drawings and compare costs with independent records for the same scope.
+
+### What did the 14 added lines cover?
+
+A footing can appear on the plan while the estimate still leaves out its forms, reinforcing steel or connection to the existing structure. I matched the Agent’s list of additions to the revised 51-line estimate by description and unit.
+
+### What the added work costs at the revised rates
+
+| Work added | Lines | Direct cost |
+| --- | ---: | ---: |
+| Anchor bolts, dowels, surface prep and inspection | 4 | $4,406.12 |
+| Formwork for Type C pads, their stem walls and the continuous footing | 3 | $1,873.15 |
+| Rebar for the same three elements | 3 | $295.96 |
+| Concrete for those elements and HFX hold-down footings | 4 | $925.01 |
+| **Added lines at revised rates** | **14** | **$7,500.24** |
+
+**Where did the $4,406.12 come from?** Anchor bolts, surface prep, dowels and inspections are rows 1, 2, 3 and 6. Subtract the existing short-load and pump charges from the group total.
+
+![Concrete General names and totals. Rows 4 and 5 show $400 for short loads and $1,900 for pumping.](../images/posts/concrete-accuracy-05e-connections.png)
+
+*Figure 5e. Name and Total columns from the revised estimate. $6,706.12 − $400.00 − $1,900.00 = $4,406.12 in added work.*
+
+### Why the two totals differ
+
+The $7,500.24 prices only the added work, using the later labor rates. The earlier $7,314.53 measures the net change across the entire estimate, including three corrections. The available records don’t give a separate pre-labor price for every added line.
+
+The Agent corrected the concrete volume formula for the 6-inch stem wall on Type B pads and removed a 5% waste allowance from two labor-only finishing lines. Those finishing corrections reduced direct cost by $34.95.
+
+### Why did slab costs rise $656.39 with no change in area?
+
+Figures 2 and 6 show the same two slabs before and after the full review. Their combined direct cost rose from $4,657.17 to $5,313.56. I can match every line in this group by its measurement ID and unit, even though the row numbers changed.
 
 ![Revised estimate showing S2 quantities, Type C stem wall items and a $39,964.83 total with markup.](../images/posts/concrete-accuracy-06-reviewed-estimate.png)
 
-*Figure 6. Revised line items and bid with markup.*
+*Figure 6. Revised slab items and bid total.*
 
-The 4-inch slab moves from row 18 to row 29. Volume stays at 8.62 CY and finishing stays at 697.75 SF. The two costs move in opposite directions.
+I follow the S2 measurement from row 18 to row 29. The 4-inch slab still takes 8.62 CY of concrete and 697.75 SF of finishing.
 
-Using Figure 5a, I get 697.75 ÷ 70.78 × $59.55 ≈ $587.04. That matches the revised finishing cost.
+Using the finishing inputs in Figure 5a, I get 697.75 ÷ 70.78 × $59.55 ≈ $587.04. That matches the revised amount.
 
-Multiplying the unrounded result by 1.05 gives about $616.40, the original amount.
+Multiplying the unrounded result by 1.05 gives $616.40, the original amount. The Agent’s update confirms it removed the 5% allowance from finishing labor.
 
-I’d check the finishing line for a waste allowance. Matching the arithmetic alone can’t establish what caused the change.
+#### Check the Slabs on Grade subtotal
 
-*Estimate comparison. The first three items are included in direct cost. The last row includes markup.*
-
-| Item | Original | Revised | Change |
+| Slab group item | Original | Revised | Change |
 | --- | ---: | ---: | ---: |
 | 4-inch slab concrete | $1,783.37 | $2,036.25 | +$252.88 |
 | 4-inch slab finishing | $616.40 | $587.04 | −$29.36 |
+| 3½-inch slab concrete | $297.56 | $339.75 | +$42.19 |
+| 3½-inch slab finishing | $117.49 | $111.90 | −$5.59 |
 | Aggregate base | $340.79 | $737.06 | +$396.27 |
-| Direct cost | $21,783.78 | $30,787.03 | +$9,003.25 |
-| **Bid with markup** | **$28,437.32** | **$39,964.83** | **+$11,527.51** |
+| Rebar and vapor barrier | $1,501.56 | $1,501.56 | $0.00 |
+| **Slabs on Grade** | **$4,657.17** | **$5,313.56** | **+$656.39** |
 
-**The labor changes in Figure 5b explain $2,110.92 of the bid increase.** Direct cost rose from $29,098.31 to $30,787.03, an increase of $1,688.72. The bid went from $37,853.91 to $39,964.83. The remaining $9,416.59 changed earlier, and these screenshots don’t show enough detail to allocate it line by line.
+The biggest change was under the slabs. Aggregate base alone rose by $396.27. The two concrete lines rose by $295.07, while finishing fell by $34.95. That brings the net increase to $656.39.
 
-The finishing cost checks out against the inputs. Figure 6 also shows formwork and concrete for the Type C stem walls. I’d still verify the five pads and their steel. To measure any gain in accuracy, I need to compare both versions with the same independent records.
+**This check spans both stages.** It is already part of the $9,003.25 direct cost increase. Adding it again would double count the slab changes. To see whether the revised estimate was closer, I’d compare both versions with the same final job costs.
 
 ## 09 · Did the revised estimate hold up at closeout?
 
