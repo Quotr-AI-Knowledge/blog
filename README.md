@@ -8,7 +8,7 @@ Posts live in `posts/`. Each file keeps its original frontmatter. Image paths po
 
 ## Posts
 
-- 2026-12-18 — [Quotr vs. STACK for Electrical Takeoff Lighting in a 70 Unit Building](posts/quotr-vs-stack-electrical-takeoff-lighting-70-unit-building.md) — [Wenjing Lin](authors/wenjing-lin.md)
+- 2026-12-18 — [Quotr vs. STACK for Electrical Takeoff: How I Checked Lighting Across 70 Apartments](posts/quotr-vs-stack-electrical-takeoff-lighting-70-unit-building.md) — [Wenjing Lin](authors/wenjing-lin.md)
 - 2026-12-07 — [Data Center Construction Outlook 2027: Spending, Costs and Contractor Opportunities](posts/data-center-construction-2027-outlook.md) — [Hanyang Liu](authors/hanyang-liu.md)
 - 2026-12-07 — [Free Construction Estimating Software: Quotr's 30-Day Free Trial (Holiday Offer)](posts/free-construction-estimating-software.md) — [Quotr.ai](authors/quotr-ai.md)
 - 2026-12-07 — [Storm-Season Roof Repair Pricing in Southern California: What Roofers Need to Know for El Niño](posts/storm-season-roof-repair-pricing-southern-california.md) — [Quotr.ai](authors/quotr-ai.md)
