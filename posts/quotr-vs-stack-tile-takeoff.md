@@ -164,7 +164,7 @@ I gave the AI Agent the project ZIP code and asked it to look up suggested local
 
 Figure 8. Quotr shows the linked measurement ID, quantity, unit, material cost and labor cost for each tile item. The five items total \$2,112.43 in direct costs.
 
-In STACK, I attached a library item to each takeoff. The quantities carried over to the worksheet, where I checked the specs, unit costs and waste factors. For TL-06, I used a 4″ × 4″ library item as a placeholder for the 5″ × 5″ tile on the drawings. Before bidding, I’d verify pricing in both estimates against the specified tile and installation details.
+In STACK, I attached a library item to each takeoff. The quantities carried over to the worksheet, where I checked the specs, unit costs and waste factors. For TL-06, I used a 4″ × 4″ library item as a placeholder for the 5″ × 5″ tile on the drawings. I also used a 4″-high wall base item in STACK as a placeholder for WB-03. The finish schedule on ID-7.10 specifies a 3″ × 12″ porcelain bullnose base. In both estimates, I used \$5.08/LF for material and an effective labor rate of \$10.80 per installed LF. Before bidding, I’d verify pricing in both estimates against the specified tile and installation details.
 
 ## 8. If I order 10% extra tile, does labor go up too?
 
