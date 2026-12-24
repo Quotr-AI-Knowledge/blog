@@ -5,7 +5,7 @@ description: A Quotr estimator compares how Quotr and STACK handle flooring chan
 slug: quotr-vs-stack-for-flooring-estimates
 pubDate: 2026-12-18
 authors:
-  - quotr-ai
+  - siya-liang
 tags:
   - flooring
   - takeoff
@@ -21,7 +21,7 @@ bannerImageAlt: Quotr compares five flooring costs before and after a tile layou
 postBannerImage: ../images/posts/quotr-vs-stack-for-flooring-estimates-10b-quotr-revision-costs.jpg
 postBannerImageAlt: Quotr compares five flooring costs before and after a tile layout change
 ---
-Authors: [Quotr.ai](../authors/quotr-ai.md)
+Authors: [Siya Liang](../authors/siya-liang.md)
 
 **One more row of tile. Which costs change?**
 
